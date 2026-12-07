@@ -228,6 +228,44 @@ def _source_badge_cls(src: str) -> str:
     return mapping.get(src, "src-default")
 
 
+def _render_ipa_html(ipa: str) -> str:
+    """Render IPA string, masking any inline Chinese disambiguation notes in recitation mode."""
+    parts = re.split(r"(\([^)]*[\u4e00-\u9fff][^)]*\))", str(ipa))
+    out = []
+    for p in parts:
+        if not p:
+            continue
+        if re.search(r"[\u4e00-\u9fff]", p):
+            out.append(f'<span class="zh-mask zh-mask-chip" tabindex="0">{esc(p)}</span>')
+        else:
+            out.append(esc(p))
+    return "".join(out)
+
+
+def _split_collocation(coll: str) -> tuple[str, str]:
+    """Split an English+Chinese collocation chip into (en_part, zh_part)."""
+    m = re.search(r"(?:（(?=[\u4e00-\u9fff])|……(?=[\u4e00-\u9fff])|[\u4e00-\u9fff])", coll)
+    if not m:
+        return coll.strip(), ""
+    idx = m.start()
+    return coll[:idx].strip(), coll[idx:].strip()
+
+
+def _render_coll_chip(coll: str) -> str:
+    """Render a collocation chip with masked Chinese translation for recitation mode."""
+    en_part, zh_part = _split_collocation(coll)
+    if en_part and zh_part:
+        return (
+            f'<span class="coll-chip">'
+            f'<span class="coll-en">{esc(en_part)}</span> '
+            f'<span class="coll-zh zh-mask zh-mask-chip" tabindex="0">{esc(zh_part)}</span>'
+            f'</span>'
+        )
+    if zh_part:
+        return f'<span class="coll-chip"><span class="coll-zh zh-mask zh-mask-chip" tabindex="0">{esc(zh_part)}</span></span>'
+    return f'<span class="coll-chip"><span class="coll-en">{esc(en_part)}</span></span>'
+
+
 def _render_word_card_html(entry: dict, janus: bool = False) -> str:
     sources = entry.get("sources", [])
     sources_attr = esc(",".join(sources))
@@ -241,28 +279,25 @@ def _render_word_card_html(entry: dict, janus: bool = False) -> str:
     if janus:
         poles_html = (
             '<div class="janus-poles">'
-            f'<div class="pole pole-a"><span class="pole-label">极 A</span>{esc(entry.get("pole_a", ""))}</div>'
-            f'<div class="pole pole-b"><span class="pole-label">极 B</span>{esc(entry.get("pole_b", ""))}</div>'
+            f'<div class="pole pole-a"><span class="pole-label">极 A</span><span class="zh-mask zh-mask-line" tabindex="0">{esc(entry.get("pole_a", ""))}</span></div>'
+            f'<div class="pole pole-b"><span class="pole-label">极 B</span><span class="zh-mask zh-mask-line" tabindex="0">{esc(entry.get("pole_b", ""))}</span></div>'
             "</div>"
         )
 
     senses_html = []
     for idx, sense in enumerate(entry.get("senses", []), 1):
-        colls = "".join(
-            f'<span class="coll-chip">{esc(c)}</span>'
-            for c in sense.get("collocations", [])
-        )
+        colls = "".join(_render_coll_chip(c) for c in sense.get("collocations", []))
         senses_html.append(
             f'<div class="sense-block">'
             f'  <div class="sense-head">'
             f'    <span class="sense-idx">{idx}</span>'
             f'    <span class="sense-pos">{esc(sense.get("pos", ""))}</span>'
-            f'    <span class="sense-cn">{esc(sense.get("cn", ""))}</span>'
+            f'    <span class="sense-cn zh-mask zh-mask-line" tabindex="0">{esc(sense.get("cn", ""))}</span>'
             f'  </div>'
             f'  <div class="sense-collins"><strong>Collins:</strong> {esc(sense.get("collins", ""))}</div>'
             f'  <div class="sense-example">'
             f'    <div class="ex-en">{esc(sense.get("en", ""))}</div>'
-            f'    <div class="ex-zh">{esc(sense.get("zh", ""))}</div>'
+            f'    <div class="ex-zh zh-mask zh-mask-line" tabindex="0">{esc(sense.get("zh", ""))}</div>'
             f'  </div>'
             f'  <div class="sense-colls">{colls}</div>'
             f'</div>'
@@ -275,12 +310,16 @@ def _render_word_card_html(entry: dict, janus: bool = False) -> str:
         f'    <div class="word-title-row">'
         f'      <h4 class="word-headword">{esc(entry.get("word", ""))}</h4>'
         f'      <span class="word-pos">{esc(entry.get("pos", ""))}</span>'
-        f'      <span class="word-ipa">{esc(entry.get("ipa", ""))}</span>'
+        f'      <span class="word-ipa">{_render_ipa_html(entry.get("ipa", ""))}</span>'
         f'    </div>'
-        f'    <div class="badge-row">{badges}</div>'
+        f'    <div class="badge-row">'
+        f'      {badges}'
+        f'      <button type="button" class="reveal-btn" onclick="toggleContainerMask(this, \'.word-card\')">👁 中文</button>'
+        f'      <button type="button" class="ctx-btn" onclick="toggleContext(this, \'.word-card\')">▾ 语境</button>'
+        f'    </div>'
         f'  </header>'
-        f'  <div class="familiar-row"><span class="label-muted">熟义</span> {esc(entry.get("familiar", ""))}</div>'
-        f'  <div class="summary-row"><span class="label-accent">僻义核心</span> {esc(entry.get("summary", ""))}</div>'
+        f'  <div class="familiar-row"><span class="label-muted">熟义</span> <span class="zh-mask zh-mask-line" tabindex="0">{esc(entry.get("familiar", ""))}</span></div>'
+        f'  <div class="summary-row"><span class="label-accent">僻义核心</span> <span class="zh-mask zh-mask-line" tabindex="0">{esc(entry.get("summary", ""))}</span></div>'
         f'  {poles_html}'
         f'  <div class="senses-list">{"".join(senses_html)}</div>'
         f'</article>'
@@ -300,19 +339,25 @@ def _render_trap_group_html(group: dict) -> str:
             it.get("zh", ""),
             " ".join(it.get("collocations", [])),
         ])
-        colls = "".join(f'<span class="coll-chip">{esc(c)}</span>' for c in it.get("collocations", []))
+        colls = "".join(_render_coll_chip(c) for c in it.get("collocations", []))
         items_html.append(
             f'<div class="trap-item">'
             f'  <div class="trap-item-head">'
-            f'    <span class="trap-word">{esc(it.get("word", ""))}</span>'
-            f'    <span class="word-pos">{esc(it.get("pos", ""))}</span>'
-            f'    <span class="word-ipa">{esc(it.get("ipa", ""))}</span>'
+            f'    <div class="trap-head-left">'
+            f'      <span class="trap-word">{esc(it.get("word", ""))}</span>'
+            f'      <span class="word-pos">{esc(it.get("pos", ""))}</span>'
+            f'      <span class="word-ipa">{_render_ipa_html(it.get("ipa", ""))}</span>'
+            f'    </div>'
+            f'    <div class="item-actions">'
+            f'      <button type="button" class="reveal-btn reveal-btn-sm" onclick="toggleContainerMask(this, \'.trap-item\')">👁</button>'
+            f'      <button type="button" class="ctx-btn" onclick="toggleContext(this, \'.trap-item\')">▾ 语境</button>'
+            f'    </div>'
             f'  </div>'
-            f'  <div class="trap-meaning">{esc(it.get("meaning", ""))}</div>'
-            f'  <div class="trap-warn"><strong>易混点：</strong>{esc(it.get("trap", ""))}</div>'
+            f'  <div class="trap-meaning zh-mask zh-mask-line" tabindex="0">{esc(it.get("meaning", ""))}</div>'
+            f'  <div class="trap-warn"><strong>易混点：</strong><span class="zh-mask zh-mask-line" tabindex="0">{esc(it.get("trap", ""))}</span></div>'
             f'  <div class="sense-example">'
             f'    <div class="ex-en">{esc(it.get("en", ""))}</div>'
-            f'    <div class="ex-zh">{esc(it.get("zh", ""))}</div>'
+            f'    <div class="ex-zh zh-mask zh-mask-line" tabindex="0">{esc(it.get("zh", ""))}</div>'
             f'  </div>'
             f'  <div class="sense-colls">{colls}</div>'
             f'</div>'
@@ -325,9 +370,13 @@ def _render_trap_group_html(group: dict) -> str:
         f'      <span class="group-id">{esc(group.get("id", "").upper())}</span>'
         f'      <h4 class="trap-title">{esc(group.get("title", ""))}</h4>'
         f'    </div>'
-        f'    <div class="badge-row"><span class="badge {_source_badge_cls(src)}">{esc(src)}</span></div>'
+        f'    <div class="badge-row">'
+        f'      <span class="badge {_source_badge_cls(src)}">{esc(src)}</span>'
+        f'      <button type="button" class="reveal-btn" onclick="toggleContainerMask(this, \'.trap-card\')">👁 整组</button>'
+        f'      <button type="button" class="ctx-btn" onclick="toggleContext(this, \'.trap-card\')">▾ 总纲</button>'
+        f'    </div>'
         f'  </header>'
-        f'  <div class="core-diff"><strong>辨析总纲：</strong>{esc(group.get("core_diff", ""))}</div>'
+        f'  <div class="core-diff"><strong>辨析总纲：</strong><span class="zh-mask zh-mask-line" tabindex="0">{esc(group.get("core_diff", ""))}</span></div>'
         f'  <div class="trap-items-grid">{"".join(items_html)}</div>'
         f'</article>'
     )
@@ -346,12 +395,16 @@ def _render_phrase_family_html(fam: dict) -> str:
             f'<div class="phrase-row">'
             f'  <div class="phrase-head">'
             f'    <span class="phrase-expr">{esc(p.get("expr", ""))}</span>'
-            f'    <span class="badge {_source_badge_cls(psrc)}">{esc(psrc)}</span>'
+            f'    <div class="item-actions">'
+            f'      <span class="badge {_source_badge_cls(psrc)}">{esc(psrc)}</span>'
+            f'      <button type="button" class="reveal-btn reveal-btn-sm" onclick="toggleContainerMask(this, \'.phrase-row\')">👁</button>'
+            f'      <button type="button" class="ctx-btn" onclick="toggleContext(this, \'.phrase-row\')">▾ 例句</button>'
+            f'    </div>'
             f'  </div>'
-            f'  <div class="phrase-meaning">{esc(p.get("meaning", ""))}</div>'
+            f'  <div class="phrase-meaning zh-mask zh-mask-line" tabindex="0">{esc(p.get("meaning", ""))}</div>'
             f'  <div class="sense-example">'
             f'    <div class="ex-en">{esc(p.get("en", ""))}</div>'
-            f'    <div class="ex-zh">{esc(p.get("zh", ""))}</div>'
+            f'    <div class="ex-zh zh-mask zh-mask-line" tabindex="0">{esc(p.get("zh", ""))}</div>'
             f'  </div>'
             f'</div>'
         )
@@ -363,7 +416,11 @@ def _render_phrase_family_html(fam: dict) -> str:
         f'    <div class="word-title-row">'
         f'      <span class="group-id">{esc(fam.get("id", ""))}</span>'
         f'      <h4 class="word-headword">{esc(fam.get("anchor", ""))}</h4>'
-        f'      <span class="familiar-inline">熟义：{esc(fam.get("familiar", ""))}</span>'
+        f'      <span class="familiar-inline">熟义：<span class="zh-mask zh-mask-line" tabindex="0">{esc(fam.get("familiar", ""))}</span></span>'
+        f'    </div>'
+        f'    <div class="badge-row">'
+        f'      <button type="button" class="reveal-btn" onclick="toggleContainerMask(this, \'.phrase-card\')">👁 整组</button>'
+        f'      <button type="button" class="ctx-btn" onclick="toggleContext(this, \'.phrase-card\')">▾ 全例句</button>'
         f'    </div>'
         f'  </header>'
         f'  <div class="phrase-list">{"".join(rows_html)}</div>'
@@ -451,19 +508,25 @@ def _render_tem4_100_html(parts: list, groups: list) -> str:
                     w["word"], w["pos"], w["ipa"], w["gloss"],
                     w["collins"], w["en"], w["zh"], " ".join(w["collocations"]),
                 ])
-                colls = "".join(f'<span class="coll-chip">{esc(c)}</span>' for c in w["collocations"])
+                colls = "".join(_render_coll_chip(c) for c in w["collocations"])
                 items_html.append(
                     f'<div class="trap-item">'
                     f'  <div class="trap-item-head">'
-                    f'    <span class="trap-word">{esc(w["word"])}</span>'
-                    f'    <span class="word-pos">{esc(w["pos"])}</span>'
-                    f'    <span class="word-ipa">{esc(w["ipa"])}</span>'
+                    f'    <div class="trap-head-left">'
+                    f'      <span class="trap-word">{esc(w["word"])}</span>'
+                    f'      <span class="word-pos">{esc(w["pos"])}</span>'
+                    f'      <span class="word-ipa">{_render_ipa_html(w["ipa"])}</span>'
+                    f'    </div>'
+                    f'    <div class="item-actions">'
+                    f'      <button type="button" class="reveal-btn reveal-btn-sm" onclick="toggleContainerMask(this, \'.trap-item\')">👁</button>'
+                    f'      <button type="button" class="ctx-btn" onclick="toggleContext(this, \'.trap-item\')">▾ 语境</button>'
+                    f'    </div>'
                     f'  </div>'
-                    f'  <div class="trap-meaning">{esc(w["gloss"])}</div>'
+                    f'  <div class="trap-meaning zh-mask zh-mask-line" tabindex="0">{esc(w["gloss"])}</div>'
                     f'  <div class="sense-collins"><strong>Collins:</strong> {esc(w["collins"])}</div>'
                     f'  <div class="sense-example">'
                     f'    <div class="ex-en">{esc(w["en"])}</div>'
-                    f'    <div class="ex-zh">{esc(w["zh"])}</div>'
+                    f'    <div class="ex-zh zh-mask zh-mask-line" tabindex="0">{esc(w["zh"])}</div>'
                     f'  </div>'
                     f'  <div class="sense-colls">{colls}</div>'
                     f'</div>'
@@ -476,9 +539,13 @@ def _render_tem4_100_html(parts: list, groups: list) -> str:
                 f'      <span class="group-id">{esc(g["code"])}</span>'
                 f'      <h4 class="trap-title">{esc(g["title"])}</h4>'
                 f'    </div>'
-                f'    <div class="badge-row"><span class="badge {_source_badge_cls(src)}">{esc(src)} · {len(g["words"])}词</span></div>'
+                f'    <div class="badge-row">'
+                f'      <span class="badge {_source_badge_cls(src)}">{esc(src)} · {len(g["words"])}词</span>'
+                f'      <button type="button" class="reveal-btn" onclick="toggleContainerMask(this, \'.trap-card\')">👁 整组</button>'
+                f'      <button type="button" class="ctx-btn" onclick="toggleContext(this, \'.trap-card\')">▾ 总纲</button>'
+                f'    </div>'
                 f'  </header>'
-                f'  <div class="core-diff"><strong>辨析总纲：</strong>{esc(g["core_diff"])}</div>'
+                f'  <div class="core-diff"><strong>辨析总纲：</strong><span class="zh-mask zh-mask-line" tabindex="0">{esc(g["core_diff"])}</span></div>'
                 f'  <div class="trap-items-grid">{"".join(items_html)}</div>'
                 f'</article>'
             )
@@ -515,23 +582,25 @@ def _render_tem4_50_html(parts: list, groups: list) -> str:
                         s["pos"], s["gloss"], s["collins"], s["en"], s["zh"],
                         " ".join(s["collocations"]),
                     ])
-                    colls = "".join(f'<span class="coll-chip">{esc(c)}</span>' for c in s["collocations"])
+                    colls = "".join(_render_coll_chip(c) for c in s["collocations"])
                     head_html = ""
+                    block_cls = "sense-block sense-single"
                     if multi:
+                        block_cls = "sense-block"
                         head_html = (
                             f'<div class="sense-head">'
                             f'  <span class="sense-idx">{s["num"]}</span>'
                             f'  <span class="sense-pos">{esc(s["pos"])}</span>'
-                            f'  <span class="sense-cn">{esc(s["gloss"])}</span>'
+                            f'  <span class="sense-cn zh-mask zh-mask-line" tabindex="0">{esc(s["gloss"])}</span>'
                             f'</div>'
                         )
                     senses_html.append(
-                        f'<div class="sense-block">'
+                        f'<div class="{block_cls}">'
                         f'  {head_html}'
                         f'  <div class="sense-collins"><strong>Collins:</strong> {esc(s["collins"])}</div>'
                         f'  <div class="sense-example">'
                         f'    <div class="ex-en">{esc(s["en"])}</div>'
-                        f'    <div class="ex-zh">{esc(s["zh"])}</div>'
+                        f'    <div class="ex-zh zh-mask zh-mask-line" tabindex="0">{esc(s["zh"])}</div>'
                         f'  </div>'
                         f'  <div class="sense-colls">{colls}</div>'
                         f'</div>'
@@ -539,11 +608,17 @@ def _render_tem4_50_html(parts: list, groups: list) -> str:
                 items_html.append(
                     f'<div class="trap-item">'
                     f'  <div class="trap-item-head">'
-                    f'    <span class="trap-word">{esc(w["word"])}</span>'
-                    f'    <span class="word-pos">{esc(w["pos"])}</span>'
-                    f'    <span class="word-ipa">{esc(w["ipa"])}</span>'
+                    f'    <div class="trap-head-left">'
+                    f'      <span class="trap-word">{esc(w["word"])}</span>'
+                    f'      <span class="word-pos">{esc(w["pos"])}</span>'
+                    f'      <span class="word-ipa">{_render_ipa_html(w["ipa"])}</span>'
+                    f'    </div>'
+                    f'    <div class="item-actions">'
+                    f'      <button type="button" class="reveal-btn reveal-btn-sm" onclick="toggleContainerMask(this, \'.trap-item\')">👁</button>'
+                    f'      <button type="button" class="ctx-btn" onclick="toggleContext(this, \'.trap-item\')">▾ 语境</button>'
+                    f'    </div>'
                     f'  </div>'
-                    f'  <div class="trap-meaning">{esc(w["gloss"])}</div>'
+                    f'  <div class="trap-meaning zh-mask zh-mask-line" tabindex="0">{esc(w["gloss"])}</div>'
                     f'  <div class="tem4-senses-list">{"".join(senses_html)}</div>'
                     f'</div>'
                 )
@@ -571,9 +646,13 @@ def _render_tem4_50_html(parts: list, groups: list) -> str:
                 f'      <span class="group-id">{esc(g["code"])}</span>'
                 f'      <h4 class="trap-title">{esc(g["title"])}</h4>'
                 f'    </div>'
-                f'    <div class="badge-row"><span class="badge {_source_badge_cls(src)}">{esc(src)} · {s_cnt}义项 · {len(g["quizzes"])}题</span></div>'
+                f'    <div class="badge-row">'
+                f'      <span class="badge {_source_badge_cls(src)}">{esc(src)} · {s_cnt}义项 · {len(g["quizzes"])}题</span>'
+                f'      <button type="button" class="reveal-btn" onclick="toggleContainerMask(this, \'.trap-card\')">👁 整组</button>'
+                f'      <button type="button" class="ctx-btn" onclick="toggleContext(this, \'.trap-card\')">▾ 总纲/例题</button>'
+                f'    </div>'
                 f'  </header>'
-                f'  <div class="core-diff"><strong>辨析总纲：</strong>{esc(g["core_diff"])}</div>'
+                f'  <div class="core-diff"><strong>辨析总纲：</strong><span class="zh-mask zh-mask-line" tabindex="0">{esc(g["core_diff"])}</span></div>'
                 f'  <div class="trap-items-grid">{"".join(items_html)}</div>'
                 f'  <div class="mini-quiz-box">'
                 f'    <div class="mini-quiz-hdr">随堂辨析例题 · {esc(g["code"])}（{len(g["quizzes"])}题 · 点击选项即时判分）</div>'
@@ -645,6 +724,9 @@ CSS_STYLES = """
   --red-bg: #fee2e2;
   --amber: #b45309;
   --amber-bg: #fef3c7;
+  --mask-bg: #e2e8f0;
+  --mask-border: #94a3b8;
+  --mask-revealed-bg: rgba(79, 70, 229, 0.08);
   --sidebar-w: 280px;
   --shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
 }
@@ -665,6 +747,9 @@ CSS_STYLES = """
   --red-bg: rgba(239, 68, 68, 0.16);
   --amber: #fbbf24;
   --amber-bg: rgba(245, 158, 11, 0.16);
+  --mask-bg: #1e293b;
+  --mask-border: #475569;
+  --mask-revealed-bg: rgba(129, 140, 248, 0.14);
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
 }
 
@@ -918,15 +1003,22 @@ body.sidebar-hidden .main-wrap { margin-left: 0; }
 [data-theme="dark"] .src-tem4-50 { background: rgba(139, 92, 246, 0.18); color: #a78bfa; }
 .src-default { background: var(--surface-alt); color: var(--text-muted); }
 
-.familiar-row, .summary-row { font-size: 0.88rem; margin-bottom: 6px; }
+.familiar-row, .summary-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 0.88rem;
+  margin-bottom: 6px;
+}
 .label-muted, .label-accent {
   display: inline-block;
   font-size: 0.74rem;
   font-weight: 700;
   padding: 1px 6px;
   border-radius: 4px;
-  margin-right: 4px;
+  flex-shrink: 0;
 }
+.familiar-row .zh-mask-line, .summary-row .zh-mask-line { flex: 1; }
 .label-muted { background: var(--surface-alt); color: var(--text-muted); }
 .label-accent { background: var(--accent-soft); color: var(--accent-text); }
 
@@ -1014,9 +1106,138 @@ body.sidebar-hidden .main-wrap { margin-left: 0; }
   padding: 10px 12px;
   background: var(--bg);
 }
-.trap-word { font-weight: 800; font-size: 1rem; margin-right: 6px; }
-.trap-meaning { font-weight: 600; font-size: 0.88rem; margin: 4px 0; }
+.trap-item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.trap-head-left { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.item-actions { display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; }
+.trap-word { font-weight: 800; font-size: 1rem; }
+.trap-meaning { font-weight: 600; font-size: 0.88rem; margin: 5px 0; }
 .trap-warn { font-size: 0.82rem; color: var(--red); margin-bottom: 6px; }
+
+.btn-recite-on {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  border-color: var(--accent) !important;
+}
+.reveal-btn, .ctx-btn {
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 2px 7px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+.reveal-btn:hover, .ctx-btn:hover { border-color: var(--accent); color: var(--accent); }
+.reveal-btn.active, .ctx-btn.active { background: var(--accent-soft); color: var(--accent-text); border-color: var(--accent); }
+.reveal-btn-sm { padding: 1px 6px; font-size: 0.72rem; }
+[data-recite="show"] .reveal-btn,
+[data-recite="show"] #resetMaskBtn { display: none; }
+[data-layout="full"] .ctx-btn { display: none; }
+
+.recite-tip {
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px dashed var(--accent);
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+[data-recite="hide"] .zh-mask:not(.revealed) {
+  color: transparent !important;
+  background: var(--mask-bg) !important;
+  border: 1px dashed var(--mask-border);
+  border-radius: 6px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  position: relative;
+}
+[data-recite="hide"] .zh-mask:not(.revealed) * { color: transparent !important; }
+[data-recite="hide"] .zh-mask-line:not(.revealed) {
+  display: inline-block;
+  min-width: 112px;
+  max-width: 100%;
+  padding: 1px 8px;
+  vertical-align: middle;
+}
+[data-recite="hide"] div.zh-mask-line:not(.revealed) {
+  display: block;
+  min-height: 1.55em;
+}
+[data-recite="hide"] .zh-mask-line:not(.revealed)::after {
+  content: "点击查看中文";
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  pointer-events: none;
+  white-space: nowrap;
+}
+[data-recite="hide"] .zh-mask-chip:not(.revealed) {
+  display: inline-block;
+  min-width: 2.5em;
+  padding: 0 5px;
+  vertical-align: baseline;
+}
+[data-recite="hide"] .zh-mask-chip:not(.revealed)::after {
+  content: "···";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  pointer-events: none;
+  letter-spacing: 0.08em;
+}
+[data-recite="hide"] .zh-mask.revealed {
+  background: var(--mask-revealed-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1px 6px;
+  cursor: pointer;
+}
+
+[data-layout="recite"] .cards-grid {
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 10px;
+}
+[data-layout="recite"] .word-card:not(.ctx-open) .sense-collins,
+[data-layout="recite"] .word-card:not(.ctx-open) .sense-example,
+[data-layout="recite"] .word-card:not(.ctx-open) .sense-colls,
+[data-layout="recite"] .trap-item:not(.ctx-open) .sense-collins,
+[data-layout="recite"] .trap-item:not(.ctx-open) .sense-example,
+[data-layout="recite"] .trap-item:not(.ctx-open) .sense-colls,
+[data-layout="recite"] .trap-item:not(.ctx-open) .trap-warn,
+[data-layout="recite"] .trap-item:not(.ctx-open) .sense-single,
+[data-layout="recite"] .trap-card:not(.ctx-open) .core-diff,
+[data-layout="recite"] .trap-card:not(.ctx-open) .mini-quiz-box,
+[data-layout="recite"] .phrase-card:not(.ctx-open) .phrase-row:not(.ctx-open) .sense-example {
+  display: none;
+}
+[data-layout="recite"] .sense-block { margin-top: 6px; padding-top: 6px; }
+[data-layout="recite"] .word-card,
+[data-layout="recite"] .trap-card,
+[data-layout="recite"] .phrase-card { padding: 12px 14px; }
+
+@media (min-width: 760px) {
+  .trap-items-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 
 .trap-list, .phrase-grid { display: grid; gap: 16px; }
 .phrase-row {
@@ -1127,9 +1348,16 @@ body.sidebar-hidden .main-wrap { margin-left: 0; }
 }
 
 @media print {
-  .sidebar, .topbar, .backdrop, .btn-icon, .pill-bar { display: none !important; }
+  .sidebar, .topbar, .backdrop, .btn-icon, .pill-bar, .reveal-btn, .ctx-btn, .recite-tip { display: none !important; }
   .main-wrap { margin-left: 0 !important; }
   body { background: #fff; color: #000; }
+  [data-recite="hide"] .zh-mask:not(.revealed),
+  [data-recite="hide"] .zh-mask:not(.revealed) * {
+    color: #000 !important;
+    background: transparent !important;
+    border: none !important;
+  }
+  [data-recite="hide"] .zh-mask::after { display: none !important; }
   .word-card, .trap-card, .phrase-card, .quiz-card {
     break-inside: avoid;
     box-shadow: none;
@@ -1147,6 +1375,9 @@ JS_SCRIPT = """
   const backdrop = document.getElementById("backdrop");
   const toggleSidebarBtn = document.getElementById("toggleSidebar");
   const themeBtn = document.getElementById("themeToggle");
+  const reciteBtn = document.getElementById("reciteToggle");
+  const layoutBtn = document.getElementById("layoutToggle");
+  const resetMaskBtn = document.getElementById("resetMaskBtn");
   const searchInput = document.getElementById("searchInput");
   const pills = document.querySelectorAll(".pill");
   const filterCountEl = document.getElementById("filterCount");
@@ -1157,6 +1388,97 @@ JS_SCRIPT = """
   const savedTheme = localStorage.getItem("compendium_theme") || "light";
   root.setAttribute("data-theme", savedTheme);
   themeBtn.textContent = savedTheme === "dark" ? "☀️ 浅色" : "🌙 深色";
+
+  function applyReciteState(mode) {
+    root.setAttribute("data-recite", mode);
+    localStorage.setItem("compendium_recite", mode);
+    if (reciteBtn) {
+      if (mode === "hide") {
+        reciteBtn.textContent = "🙈 隐藏中文";
+        reciteBtn.classList.add("btn-recite-on");
+      } else {
+        reciteBtn.textContent = "👁️ 显示中文";
+        reciteBtn.classList.remove("btn-recite-on");
+      }
+    }
+  }
+
+  function applyLayoutState(layout) {
+    root.setAttribute("data-layout", layout);
+    localStorage.setItem("compendium_layout", layout);
+    if (layoutBtn) {
+      if (layout === "recite") {
+        layoutBtn.textContent = "🎴 简洁刷词";
+        layoutBtn.classList.add("btn-recite-on");
+      } else {
+        layoutBtn.textContent = "📖 完整精讲";
+        layoutBtn.classList.remove("btn-recite-on");
+      }
+    }
+  }
+
+  applyReciteState(localStorage.getItem("compendium_recite") || "hide");
+  applyLayoutState(localStorage.getItem("compendium_layout") || "full");
+
+  if (reciteBtn) {
+    reciteBtn.addEventListener("click", function () {
+      const next = root.getAttribute("data-recite") === "hide" ? "show" : "hide";
+      applyReciteState(next);
+    });
+  }
+  if (layoutBtn) {
+    layoutBtn.addEventListener("click", function () {
+      const next = root.getAttribute("data-layout") === "recite" ? "full" : "recite";
+      applyLayoutState(next);
+    });
+  }
+  if (resetMaskBtn) {
+    resetMaskBtn.addEventListener("click", function () {
+      document.querySelectorAll(".zh-mask.revealed").forEach(function (el) {
+        el.classList.remove("revealed");
+      });
+      document.querySelectorAll(".reveal-btn.active").forEach(function (b) {
+        b.classList.remove("active");
+      });
+    });
+  }
+
+  document.addEventListener("click", function (e) {
+    if (root.getAttribute("data-recite") !== "hide") return;
+    const mask = e.target.closest(".zh-mask");
+    if (!mask) return;
+    mask.classList.toggle("revealed");
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    if (root.getAttribute("data-recite") !== "hide") return;
+    const mask = e.target.closest(".zh-mask");
+    if (!mask) return;
+    e.preventDefault();
+    mask.classList.toggle("revealed");
+  });
+
+  window.toggleContainerMask = function (btn, selector) {
+    const container = btn.closest(selector);
+    if (!container) return;
+    const masks = container.querySelectorAll(".zh-mask");
+    if (!masks.length) return;
+    let allShown = true;
+    masks.forEach(function (m) {
+      if (!m.classList.contains("revealed")) allShown = false;
+    });
+    masks.forEach(function (m) {
+      m.classList.toggle("revealed", !allShown);
+    });
+    btn.classList.toggle("active", !allShown);
+  };
+
+  window.toggleContext = function (btn, selector) {
+    const container = btn.closest(selector);
+    if (!container) return;
+    const opened = container.classList.toggle("ctx-open");
+    btn.classList.toggle("active", opened);
+  };
 
   themeBtn.addEventListener("click", function () {
     const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
@@ -1382,7 +1704,7 @@ def build_html(data: dict) -> str:
     errata_html = _render_errata_html(data["errata_sections"])
 
     return f"""<!DOCTYPE html>
-<html lang="zh-CN" data-theme="light">
+<html lang="zh-CN" data-theme="light" data-recite="hide" data-layout="full">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -1400,6 +1722,9 @@ def build_html(data: dict) -> str:
           <input type="search" id="searchInput" placeholder="搜索单词、中文僻义、形近/近义辨析、短语或勘误关键字…">
         </div>
         <span class="filter-count" id="filterCount"></span>
+        <button type="button" class="btn-icon btn-recite-on" id="reciteToggle" title="隐藏或显示中文释义">🙈 隐藏中文</button>
+        <button type="button" class="btn-icon" id="layoutToggle" title="在完整精讲排版与简洁刷词卡之间切换">📖 完整精讲</button>
+        <button type="button" class="btn-icon" id="resetMaskBtn" title="重新遮盖本轮点开查看过的中文">↺ 恢复遮盖</button>
         <button type="button" class="btn-icon" id="themeToggle">🌙 深色</button>
         <button type="button" class="btn-icon" onclick="window.print()">🖨️ 打印</button>
       </div>
@@ -1420,6 +1745,7 @@ def build_html(data: dict) -> str:
           <div class="stat-card"><div class="stat-val">{st["quiz_count"] + st["tem4_50_quizzes_count"]} 题</div><div class="stat-lbl">随堂交互自测（{st["quiz_count"]}+{st["tem4_50_quizzes_count"]}题）</div></div>
           <div class="stat-card"><div class="stat-val">{st["errata_count"]} 条</div><div class="stat-lbl">28份笔记勘误对照</div></div>
         </div>
+        <div class="recite-tip">💡 <strong>背诵模式说明：</strong>默认已开启「🙈 隐藏中文」，看英文词条、音标、柯林斯释义与例句时不会直接看到中文；<strong>点击任意灰条</strong>可偷看单条释义（再点重新遮盖），点词条右上角 <strong>👁</strong> 可一键切换整词中文，点顶部 <strong>📖 完整精讲 / 🎴 简洁刷词</strong> 可切换为高密度极简背词卡排版。</div>
       </section>
 
       {"".join(parts_html)}
