@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import html
 import importlib
+import re
 import sys
 from pathlib import Path
 
@@ -26,6 +27,8 @@ SOURCE_FILTERS = [
     "TEM-4高频",
     "考研一高频",
     "复数裂变",
+    "TEM-4高频100组",
+    "TEM-4偏难50组",
 ]
 
 PARTS_SPEC = [
@@ -147,6 +150,18 @@ def load_all_data() -> dict:
     errata_sections = getattr(me, "ERRATA_SECTIONS")
     errata_count = sum(len(s.get("items", [])) for s in errata_sections)
 
+    mt100 = importlib.import_module("data_tem4_100")
+    tem4_100_parts = getattr(mt100, "TEM4_100_PARTS")
+    tem4_100_groups = getattr(mt100, "TEM4_100_GROUPS")
+    tem4_100_words_count = sum(len(g.get("words", [])) for g in tem4_100_groups)
+
+    mt50 = importlib.import_module("data_tem4_50")
+    tem4_50_parts = getattr(mt50, "TEM4_50_PARTS")
+    tem4_50_groups = getattr(mt50, "TEM4_50_GROUPS")
+    tem4_50_words_count = sum(len(g.get("words", [])) for g in tem4_50_groups)
+    tem4_50_senses_count = sum(len(w.get("senses", [])) for g in tem4_50_groups for w in g.get("words", []))
+    tem4_50_quizzes_count = sum(len(g.get("quizzes", [])) for g in tem4_50_groups)
+
     return {
         "parts": parts,
         "janus_entries": janus_entries,
@@ -154,6 +169,10 @@ def load_all_data() -> dict:
         "phrase_families": phrase_families,
         "quizzes": quizzes,
         "errata_sections": errata_sections,
+        "tem4_100_parts": tem4_100_parts,
+        "tem4_100_groups": tem4_100_groups,
+        "tem4_50_parts": tem4_50_parts,
+        "tem4_50_groups": tem4_50_groups,
         "stats": {
             "total_cards": total_cards,
             "total_senses": total_senses,
@@ -165,6 +184,12 @@ def load_all_data() -> dict:
             "quiz_count": quiz_count,
             "errata_sections_count": len(errata_sections),
             "errata_count": errata_count,
+            "tem4_100_groups_count": len(tem4_100_groups),
+            "tem4_100_words_count": tem4_100_words_count,
+            "tem4_50_groups_count": len(tem4_50_groups),
+            "tem4_50_words_count": tem4_50_words_count,
+            "tem4_50_senses_count": tem4_50_senses_count,
+            "tem4_50_quizzes_count": tem4_50_quizzes_count,
             "source_counts": source_counts,
         },
     }
@@ -197,6 +222,8 @@ def _source_badge_cls(src: str) -> str:
         "TEM-4高频": "src-tem4",
         "考研一高频": "src-kaoyan",
         "复数裂变": "src-plural",
+        "TEM-4高频100组": "src-tem4-100",
+        "TEM-4偏难50组": "src-tem4-50",
     }
     return mapping.get(src, "src-default")
 
@@ -344,40 +371,223 @@ def _render_phrase_family_html(fam: dict) -> str:
     )
 
 
+def _render_quiz_card_html(
+    qid: str,
+    qnum: int,
+    q_text: str,
+    options: list,
+    ans_letter: str,
+    explanation: str,
+    scope: str,
+    strip_prefix: bool = True,
+) -> str:
+    """Render an interactive quiz card shared across quiz scopes."""
+    letters = ("A", "B", "C", "D")
+    opts_html = []
+    for oidx, opt_text in enumerate(options):
+        letter = letters[oidx]
+        clean_opt = re.sub(r"^[A-D]\.\s*", "", str(opt_text)) if strip_prefix else str(opt_text)
+        opts_html.append(
+            f'<button type="button" class="quiz-opt" data-opt="{letter}" '
+            f'onclick="answerQuiz(this, \'{esc(ans_letter)}\')">'
+            f'<span class="opt-letter">{letter}.</span> '
+            f'<span class="opt-text">{esc(clean_opt)}</span>'
+            f'</button>'
+        )
+    return (
+        f'<div class="quiz-card" data-qid="{esc(qid)}" data-quiz-scope="{esc(scope)}" data-answered="false">'
+        f'  <div class="quiz-q"><span class="quiz-num">Q{qnum:02d}</span> {esc(q_text)}</div>'
+        f'  <div class="quiz-opts">{"".join(opts_html)}</div>'
+        f'  <div class="quiz-feedback" hidden>'
+        f'    <div class="quiz-status"></div>'
+        f'    <div class="quiz-exp"><strong>解析：</strong>{esc(explanation)}</div>'
+        f'  </div>'
+        f'</div>'
+    )
+
+
 def _render_quizzes_html(quizzes: dict) -> str:
     blocks = []
-    letters = ("A", "B", "C", "D")
     q_global = 0
     for key in ("P1", "P2", "P3", "P4", "P5", "P6"):
         qs = quizzes.get(key, [])
         q_cards = []
         for idx, q in enumerate(qs, 1):
             q_global += 1
-            ans = q.get("answer", "A")
-            opts_html = []
-            for oidx, opt_text in enumerate(q.get("options", [])):
-                letter = letters[oidx]
-                opts_html.append(
-                    f'<button type="button" class="quiz-opt" data-opt="{letter}" '
-                    f'onclick="answerQuiz(this, \'{esc(ans)}\')">'
-                    f'<span class="opt-letter">{letter}.</span> '
-                    f'<span class="opt-text">{esc(opt_text)}</span>'
-                    f'</button>'
-                )
             q_cards.append(
-                f'<div class="quiz-card" data-qid="q-{key}-{idx}" data-answered="false">'
-                f'  <div class="quiz-q"><span class="quiz-num">Q{q_global:02d}</span> {esc(q.get("q", ""))}</div>'
-                f'  <div class="quiz-opts">{"".join(opts_html)}</div>'
-                f'  <div class="quiz-feedback" hidden>'
-                f'    <div class="quiz-status"></div>'
-                f'    <div class="quiz-exp"><strong>解析：</strong>{esc(q.get("explanation", ""))}</div>'
-                f'  </div>'
-                f'</div>'
+                _render_quiz_card_html(
+                    f"q-{key}-{idx}",
+                    q_global,
+                    q.get("q", ""),
+                    q.get("options", []),
+                    q.get("answer", "A"),
+                    q.get("explanation", ""),
+                    "main",
+                    strip_prefix=False,
+                )
             )
         blocks.append(
             f'<div class="quiz-group" id="quiz-{key.lower()}">'
             f'  <h3 class="subpart-title">{esc(QUIZ_PART_NAMES.get(key, key))}（{len(qs)}题）</h3>'
             f'  <div class="quiz-grid">{"".join(q_cards)}</div>'
+            f'</div>'
+        )
+    return "".join(blocks)
+
+
+def _render_tem4_100_html(parts: list, groups: list) -> str:
+    """Render Part 7 (100 high-frequency TEM-4 discrimination groups, 394 words)."""
+    src = "TEM-4高频100组"
+    blocks = []
+    for p_idx, part in enumerate(parts, 1):
+        pid = part["id"]
+        pgroups = [g for g in groups if g["part"] == pid]
+        cards = []
+        for g in pgroups:
+            chunks = [g["code"], g["title"], g["core_diff"], src]
+            items_html = []
+            for w in g["words"]:
+                chunks.extend([
+                    w["word"], w["pos"], w["ipa"], w["gloss"],
+                    w["collins"], w["en"], w["zh"], " ".join(w["collocations"]),
+                ])
+                colls = "".join(f'<span class="coll-chip">{esc(c)}</span>' for c in w["collocations"])
+                items_html.append(
+                    f'<div class="trap-item">'
+                    f'  <div class="trap-item-head">'
+                    f'    <span class="trap-word">{esc(w["word"])}</span>'
+                    f'    <span class="word-pos">{esc(w["pos"])}</span>'
+                    f'    <span class="word-ipa">{esc(w["ipa"])}</span>'
+                    f'  </div>'
+                    f'  <div class="trap-meaning">{esc(w["gloss"])}</div>'
+                    f'  <div class="sense-collins"><strong>Collins:</strong> {esc(w["collins"])}</div>'
+                    f'  <div class="sense-example">'
+                    f'    <div class="ex-en">{esc(w["en"])}</div>'
+                    f'    <div class="ex-zh">{esc(w["zh"])}</div>'
+                    f'  </div>'
+                    f'  <div class="sense-colls">{colls}</div>'
+                    f'</div>'
+                )
+            search_attr = esc(" ".join(chunks).lower())
+            cards.append(
+                f'<article class="trap-card filter-item" data-kind="tem4-100" data-sources="{esc(src)}" data-search="{search_attr}">'
+                f'  <header class="card-header">'
+                f'    <div class="word-title-row">'
+                f'      <span class="group-id">{esc(g["code"])}</span>'
+                f'      <h4 class="trap-title">{esc(g["title"])}</h4>'
+                f'    </div>'
+                f'    <div class="badge-row"><span class="badge {_source_badge_cls(src)}">{esc(src)} · {len(g["words"])}词</span></div>'
+                f'  </header>'
+                f'  <div class="core-diff"><strong>辨析总纲：</strong>{esc(g["core_diff"])}</div>'
+                f'  <div class="trap-items-grid">{"".join(items_html)}</div>'
+                f'</article>'
+            )
+        w_cnt = sum(len(g["words"]) for g in pgroups)
+        blocks.append(
+            f'<div class="subpart-block" id="p7-g{p_idx}">'
+            f'  <h3 class="subpart-title">{esc(part["title"])}（{len(pgroups)}组 · {w_cnt}词）</h3>'
+            f'  <p class="section-desc">{esc(part["desc"])}</p>'
+            f'  <div class="trap-list">{"".join(cards)}</div>'
+            f'</div>'
+        )
+    return "".join(blocks)
+
+
+def _render_tem4_50_html(parts: list, groups: list) -> str:
+    """Render Part 8 (50 medium/low-freq TEM-4 groups, 200 words, 308 senses, 150 quizzes)."""
+    src = "TEM-4偏难50组"
+    letters = ("A", "B", "C", "D")
+    blocks = []
+    for p_idx, part in enumerate(parts, 1):
+        pid = part["id"]
+        pgroups = [g for g in groups if g["part"] == pid]
+        cards = []
+        for g in pgroups:
+            chunks = [g["code"], g["title"], g["core_diff"], src]
+            items_html = []
+            for w in g["words"]:
+                chunks.extend([w["word"], w["pos"], w["ipa"], w["gloss"]])
+                senses = w.get("senses", [])
+                multi = len(senses) > 1
+                senses_html = []
+                for s in senses:
+                    chunks.extend([
+                        s["pos"], s["gloss"], s["collins"], s["en"], s["zh"],
+                        " ".join(s["collocations"]),
+                    ])
+                    colls = "".join(f'<span class="coll-chip">{esc(c)}</span>' for c in s["collocations"])
+                    head_html = ""
+                    if multi:
+                        head_html = (
+                            f'<div class="sense-head">'
+                            f'  <span class="sense-idx">{s["num"]}</span>'
+                            f'  <span class="sense-pos">{esc(s["pos"])}</span>'
+                            f'  <span class="sense-cn">{esc(s["gloss"])}</span>'
+                            f'</div>'
+                        )
+                    senses_html.append(
+                        f'<div class="sense-block">'
+                        f'  {head_html}'
+                        f'  <div class="sense-collins"><strong>Collins:</strong> {esc(s["collins"])}</div>'
+                        f'  <div class="sense-example">'
+                        f'    <div class="ex-en">{esc(s["en"])}</div>'
+                        f'    <div class="ex-zh">{esc(s["zh"])}</div>'
+                        f'  </div>'
+                        f'  <div class="sense-colls">{colls}</div>'
+                        f'</div>'
+                    )
+                items_html.append(
+                    f'<div class="trap-item">'
+                    f'  <div class="trap-item-head">'
+                    f'    <span class="trap-word">{esc(w["word"])}</span>'
+                    f'    <span class="word-pos">{esc(w["pos"])}</span>'
+                    f'    <span class="word-ipa">{esc(w["ipa"])}</span>'
+                    f'  </div>'
+                    f'  <div class="trap-meaning">{esc(w["gloss"])}</div>'
+                    f'  <div class="tem4-senses-list">{"".join(senses_html)}</div>'
+                    f'</div>'
+                )
+            quiz_cards = []
+            for q in g["quizzes"]:
+                chunks.extend([q["q"], " ".join(q["options"]), q["explanation"]])
+                ans_letter = letters[q["answer"]]
+                quiz_cards.append(
+                    _render_quiz_card_html(
+                        f'q50-{g["code"]}-{q["num"]}',
+                        q["num"],
+                        q["q"],
+                        q["options"],
+                        ans_letter,
+                        q["explanation"],
+                        "tem4-50",
+                    )
+                )
+            s_cnt = sum(len(w["senses"]) for w in g["words"])
+            search_attr = esc(" ".join(chunks).lower())
+            cards.append(
+                f'<article class="trap-card filter-item" data-kind="tem4-50" data-sources="{esc(src)}" data-search="{search_attr}">'
+                f'  <header class="card-header">'
+                f'    <div class="word-title-row">'
+                f'      <span class="group-id">{esc(g["code"])}</span>'
+                f'      <h4 class="trap-title">{esc(g["title"])}</h4>'
+                f'    </div>'
+                f'    <div class="badge-row"><span class="badge {_source_badge_cls(src)}">{esc(src)} · {s_cnt}义项 · {len(g["quizzes"])}题</span></div>'
+                f'  </header>'
+                f'  <div class="core-diff"><strong>辨析总纲：</strong>{esc(g["core_diff"])}</div>'
+                f'  <div class="trap-items-grid">{"".join(items_html)}</div>'
+                f'  <div class="mini-quiz-box">'
+                f'    <div class="mini-quiz-hdr">随堂辨析例题 · {esc(g["code"])}（{len(g["quizzes"])}题 · 点击选项即时判分）</div>'
+                f'    <div class="mini-quiz-grid">{"".join(quiz_cards)}</div>'
+                f'  </div>'
+                f'</article>'
+            )
+        w_cnt = sum(len(g["words"]) for g in pgroups)
+        s_total = sum(len(w["senses"]) for g in pgroups for w in g["words"])
+        blocks.append(
+            f'<div class="subpart-block" id="p8-g{p_idx}">'
+            f'  <h3 class="subpart-title">{esc(part["title"])}（{len(pgroups)}组 · {w_cnt}词 · {s_total}义项）</h3>'
+            f'  <p class="section-desc">{esc(part["desc"])}</p>'
+            f'  <div class="trap-list">{"".join(cards)}</div>'
             f'</div>'
         )
     return "".join(blocks)
@@ -702,6 +912,10 @@ body.sidebar-hidden .main-wrap { margin-left: 0; }
 [data-theme="dark"] .src-kaoyan { background: rgba(236, 72, 153, 0.18); color: #f472b6; }
 .src-plural { background: #e0f2fe; color: #0369a1; }
 [data-theme="dark"] .src-plural { background: rgba(14, 165, 233, 0.18); color: #38bdf8; }
+.src-tem4-100 { background: #cffafe; color: #0e7490; }
+[data-theme="dark"] .src-tem4-100 { background: rgba(6, 182, 212, 0.18); color: #22d3ee; }
+.src-tem4-50 { background: #ede9fe; color: #6d28d9; }
+[data-theme="dark"] .src-tem4-50 { background: rgba(139, 92, 246, 0.18); color: #a78bfa; }
 .src-default { background: var(--surface-alt); color: var(--text-muted); }
 
 .familiar-row, .summary-row { font-size: 0.88rem; margin-bottom: 6px; }
@@ -859,6 +1073,26 @@ body.sidebar-hidden .main-wrap { margin-left: 0; }
   font-size: 0.84rem;
 }
 .quiz-status { font-weight: 700; margin-bottom: 4px; }
+.tem4-senses-list { margin-top: 6px; }
+.mini-quiz-box {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 2px dashed var(--border);
+}
+.mini-quiz-hdr {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--accent-text);
+  background: var(--accent-soft);
+  padding: 6px 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.mini-quiz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+}
 
 .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
 .errata-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
@@ -989,7 +1223,11 @@ JS_SCRIPT = """
     });
   });
 
-  searchInput.addEventListener("input", applyFilters);
+  let searchTimer = null;
+  searchInput.addEventListener("input", function () {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilters, 90);
+  });
   applyFilters();
 
   window.answerQuiz = function (btn, correctAns) {
@@ -1015,8 +1253,8 @@ JS_SCRIPT = """
     updateQuizScore();
   };
 
-  function updateQuizScore() {
-    const cards = document.querySelectorAll(".quiz-card");
+  function updateQuizScope(scope, elId) {
+    const cards = document.querySelectorAll('.quiz-card[data-quiz-scope="' + scope + '"]');
     let answered = 0;
     let correct = 0;
     cards.forEach(function (c) {
@@ -1025,14 +1263,20 @@ JS_SCRIPT = """
         if (c.querySelector(".quiz-opt.wrong") === null) correct += 1;
       }
     });
-    const el = document.getElementById("quizScore");
+    const el = document.getElementById(elId);
     if (el) el.textContent = "已答 " + answered + " / " + cards.length + " 题 · 正确 " + correct + " 题";
   }
 
-  const resetBtn = document.getElementById("resetQuiz");
-  if (resetBtn) {
-    resetBtn.addEventListener("click", function () {
-      document.querySelectorAll(".quiz-card").forEach(function (c) {
+  function updateQuizScore() {
+    updateQuizScope("main", "quizScore");
+    updateQuizScope("tem4-50", "quizScore50");
+  }
+
+  function bindResetQuiz(btnId, scope) {
+    const btn = document.getElementById(btnId);
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      document.querySelectorAll('.quiz-card[data-quiz-scope="' + scope + '"]').forEach(function (c) {
         c.setAttribute("data-answered", "false");
         c.querySelectorAll(".quiz-opt").forEach(function (o) {
           o.disabled = false;
@@ -1044,6 +1288,8 @@ JS_SCRIPT = """
       updateQuizScore();
     });
   }
+  bindResetQuiz("resetQuiz", "main");
+  bindResetQuiz("resetQuiz50", "tem4-50");
   updateQuizScore();
 })();
 """
@@ -1082,7 +1328,17 @@ def build_html(data: dict) -> str:
         f'     <a class="toc-link" href="#part6">Part 6 核心短语家族 ({st["phrase_families_count"]}组/{st["phrase_count"]}条)</a>'
         '    </div>'
         '    <div class="toc-group">'
-        f'     <a class="toc-link" href="#quizzes">随堂自测 ({st["quiz_count"]}题)</a>'
+        f'     <a class="toc-link" href="#part7">Part 7 专四高频辨析 ({st["tem4_100_groups_count"]}组/{st["tem4_100_words_count"]}词)</a>'
+        '     <a class="toc-sublink" href="#p7-g1">G01–50 形近词辨析</a>'
+        '     <a class="toc-sublink" href="#p7-g2">G51–100 近义词辨析</a>'
+        '    </div>'
+        '    <div class="toc-group">'
+        f'     <a class="toc-link" href="#part8">Part 8 专四偏难辨析 ({st["tem4_50_groups_count"]}组/{st["tem4_50_words_count"]}词/{st["tem4_50_quizzes_count"]}题)</a>'
+        '     <a class="toc-sublink" href="#p8-g1">G01–25 高难形近/同根</a>'
+        '     <a class="toc-sublink" href="#p8-g2">G26–50 书面/学术近义</a>'
+        '    </div>'
+        '    <div class="toc-group">'
+        f'     <a class="toc-link" href="#quizzes">熟词僻义自测 ({st["quiz_count"]}题)</a>'
         '    </div>'
         '    <div class="toc-group">'
         f'     <a class="toc-link" href="#errata">28份笔记勘误表 ({st["errata_count"]}条)</a>'
@@ -1120,6 +1376,8 @@ def build_html(data: dict) -> str:
     janus_cards = "".join(_render_word_card_html(e, janus=True) for e in data["janus_entries"])
     trap_cards = "".join(_render_trap_group_html(g) for g in data["trap_groups"])
     phrase_cards = "".join(_render_phrase_family_html(f) for f in data["phrase_families"])
+    tem4_100_html = _render_tem4_100_html(data["tem4_100_parts"], data["tem4_100_groups"])
+    tem4_50_html = _render_tem4_50_html(data["tem4_50_parts"], data["tem4_50_groups"])
     quizzes_html = _render_quizzes_html(data["quizzes"])
     errata_html = _render_errata_html(data["errata_sections"])
 
@@ -1139,7 +1397,7 @@ def build_html(data: dict) -> str:
       <div class="topbar-row">
         <button type="button" class="btn-icon" id="toggleSidebar">☰ 目录</button>
         <div class="search-box">
-          <input type="search" id="searchInput" placeholder="搜索单词、中文僻义、形近词、短语或勘误关键字…">
+          <input type="search" id="searchInput" placeholder="搜索单词、中文僻义、形近/近义辨析、短语或勘误关键字…">
         </div>
         <span class="filter-count" id="filterCount"></span>
         <button type="button" class="btn-icon" id="themeToggle">🌙 深色</button>
@@ -1151,13 +1409,15 @@ def build_html(data: dict) -> str:
     <main class="content">
       <section class="hero" id="overview">
         <h1>TEM-4 与考研英语一熟词僻义词汇全集</h1>
-        <p>融合 28 份课堂笔记、TEM-4 辨析册与考研英语一真题高频熟词僻义，配备柯林斯释义、双语真题例句、正反同词、形近辨析、核心短语家族、60 题随堂自测与完整笔记勘误。</p>
+        <p>融合 28 份课堂笔记、TEM-4 辨析册（高频 100 组 + 中低频偏难 50 组）与考研英语一真题高频熟词僻义，配备柯林斯释义、双语例句、正反同词、形近/近义精辨、核心短语家族、210 题随堂交互自测与完整笔记勘误。</p>
         <div class="stats-grid">
-          <div class="stat-card"><div class="stat-val">{st["total_cards"]}</div><div class="stat-lbl">精讲词条（含15正反同词）</div></div>
+          <div class="stat-card"><div class="stat-val">{st["total_cards"]}</div><div class="stat-lbl">僻义精讲词条（含15正反同词）</div></div>
           <div class="stat-card"><div class="stat-val">{st["total_senses"]}</div><div class="stat-lbl">深度僻义义项</div></div>
+          <div class="stat-card"><div class="stat-val">{st["tem4_100_words_count"]} 词</div><div class="stat-lbl">TEM-4 高频辨析（{st["tem4_100_groups_count"]}组）</div></div>
+          <div class="stat-card"><div class="stat-val">{st["tem4_50_words_count"]} 词</div><div class="stat-lbl">TEM-4 偏难辨析（{st["tem4_50_groups_count"]}组/{st["tem4_50_senses_count"]}义项）</div></div>
           <div class="stat-card"><div class="stat-val">{st["trap_groups_count"]} 组</div><div class="stat-lbl">高难形近辨析（{st["trap_items_count"]}词）</div></div>
           <div class="stat-card"><div class="stat-val">{st["phrase_families_count"]} 组</div><div class="stat-lbl">高频短语家族（{st["phrase_count"]}条）</div></div>
-          <div class="stat-card"><div class="stat-val">{st["quiz_count"]} 题</div><div class="stat-lbl">随堂即时判分自测</div></div>
+          <div class="stat-card"><div class="stat-val">{st["quiz_count"] + st["tem4_50_quizzes_count"]} 题</div><div class="stat-lbl">随堂交互自测（{st["quiz_count"]}+{st["tem4_50_quizzes_count"]}题）</div></div>
           <div class="stat-card"><div class="stat-val">{st["errata_count"]} 条</div><div class="stat-lbl">28份笔记勘误对照</div></div>
         </div>
       </section>
@@ -1185,6 +1445,26 @@ def build_html(data: dict) -> str:
           <p class="section-desc">按核心高频锚点词聚合 35 个短语家族，系统梳理一词多搭与固定习语。</p>
         </div>
         <div class="phrase-grid">{phrase_cards}</div>
+      </section>
+
+      <section class="part-section" id="part7">
+        <div class="part-header">
+          <h2>Part 7 TEM-4 高频词汇辨析全编（{st["tem4_100_groups_count"]}组 / {st["tem4_100_words_count"]}词）</h2>
+          <p class="section-desc">完整收录《英语专业四级高频词汇辨析全编（100组）》：50 组高频形近词辨析 + 50 组高频近义词辨析，含柯林斯自然语境释义、双语例句与专四常考搭配。</p>
+        </div>
+        {tem4_100_html}
+      </section>
+
+      <section class="part-section" id="part8">
+        <div class="part-header">
+          <h2>Part 8 TEM-4 中低频与偏难词汇辨析全编（{st["tem4_50_groups_count"]}组 / {st["tem4_50_words_count"]}词 / {st["tem4_50_senses_count"]}义项 / {st["tem4_50_quizzes_count"]}题）</h2>
+          <p class="section-desc">完整收录《英语专业四级中低频与偏难词汇辨析全编（50组）》：分义项柯林斯精解 + 每组 3 道随堂辨析例题（共 150 题即时判分）。</p>
+        </div>
+        <div class="quiz-toolbar">
+          <span class="quiz-score" id="quizScore50"></span>
+          <button type="button" class="btn-icon" id="resetQuiz50">↺ 重置50组随堂题</button>
+        </div>
+        {tem4_50_html}
       </section>
 
       <section class="part-section" id="quizzes">
@@ -1243,9 +1523,11 @@ def build_markdown(data: dict) -> str:
         "",
         f"- **精讲词条**：{st['total_cards']} 词（含 {st['janus_count']} 个正反同词）",
         f"- **深度僻义义项**：{st['total_senses']} 条",
+        f"- **TEM-4 高频辨析**：{st['tem4_100_groups_count']} 组（{st['tem4_100_words_count']} 词）",
+        f"- **TEM-4 中低频偏难辨析**：{st['tem4_50_groups_count']} 组（{st['tem4_50_words_count']} 词 / {st['tem4_50_senses_count']} 义项 / {st['tem4_50_quizzes_count']} 题）",
         f"- **高难形近辨析**：{st['trap_groups_count']} 组（{st['trap_items_count']} 词）",
         f"- **核心高频短语家族**：{st['phrase_families_count']} 组（{st['phrase_count']} 条）",
-        f"- **随堂自测**：{st['quiz_count']} 题",
+        f"- **随堂自测**：{st['quiz_count'] + st['tem4_50_quizzes_count']} 题（熟词僻义 {st['quiz_count']} 题 + 偏难辨析 {st['tem4_50_quizzes_count']} 题）",
         f"- **笔记勘误**：{st['errata_count']} 条（{st['errata_sections_count']} 类）",
         "",
     ]
@@ -1291,6 +1573,51 @@ def build_markdown(data: dict) -> str:
             lines.append(f"  - *例句*: {p.get('en', '')}")
             lines.append(f"  - *译文*: {p.get('zh', '')}")
         lines.append("")
+
+    lines.append(f"## Part 7 TEM-4 高频词汇辨析全编（{st['tem4_100_groups_count']}组 / {st['tem4_100_words_count']}词）")
+    lines.append("")
+    for part in data["tem4_100_parts"]:
+        lines.append(f"### {part['title']}")
+        lines.append("")
+        lines.append(part["desc"])
+        lines.append("")
+        for g in [x for x in data["tem4_100_groups"] if x["part"] == part["id"]]:
+            lines.append(f"#### {g['code']} · {g['title']}")
+            lines.append(f"> **辨析总纲**：{g['core_diff']}")
+            lines.append("")
+            for w in g["words"]:
+                lines.append(f"- **{w['word']}** `{w['pos']}` {w['ipa']} — {w['gloss']}")
+                lines.append(f"  - *Collins*: {w['collins']}")
+                lines.append(f"  - *例句*: {w['en']}（{w['zh']}）")
+                lines.append(f"  - *搭配*: {'；'.join(w['collocations'])}")
+            lines.append("")
+
+    lines.append(f"## Part 8 TEM-4 中低频与偏难词汇辨析全编（{st['tem4_50_groups_count']}组 / {st['tem4_50_words_count']}词 / {st['tem4_50_senses_count']}义项 / {st['tem4_50_quizzes_count']}题）")
+    lines.append("")
+    letters_md = ("A", "B", "C", "D")
+    for part in data["tem4_50_parts"]:
+        lines.append(f"### {part['title']}")
+        lines.append("")
+        lines.append(part["desc"])
+        lines.append("")
+        for g in [x for x in data["tem4_50_groups"] if x["part"] == part["id"]]:
+            lines.append(f"#### {g['code']} · {g['title']}")
+            lines.append(f"> **辨析总纲**：{g['core_diff']}")
+            lines.append("")
+            for w in g["words"]:
+                lines.append(f"- **{w['word']}** `{w['pos']}` {w['ipa']} — {w['gloss']}")
+                for s in w["senses"]:
+                    lines.append(f"  - **义项 {s['num']}** (`{s['pos']}`): {s['gloss']}")
+                    lines.append(f"    - *Collins*: {s['collins']}")
+                    lines.append(f"    - *例句*: {s['en']}（{s['zh']}）")
+                    lines.append(f"    - *搭配*: {'；'.join(s['collocations'])}")
+            lines.append("")
+            lines.append(f"**随堂辨析例题（{g['code']}）**")
+            lines.append("")
+            for q in g["quizzes"]:
+                lines.append(f"- **{q['num']}.** {q['q']} ({' / '.join(q['options'])})")
+                lines.append(f"  - **答案**：{letters_md[q['answer']]}｜**解析**：{q['explanation']}")
+            lines.append("")
 
     lines.append(f"## 随堂自测（{st['quiz_count']}题）")
     lines.append("")

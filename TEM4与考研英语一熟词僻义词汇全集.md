@@ -4,9 +4,11 @@
 
 - **精讲词条**：524 词（含 15 个正反同词）
 - **深度僻义义项**：651 条
+- **TEM-4 高频辨析**：100 组（394 词）
+- **TEM-4 中低频偏难辨析**：50 组（200 词 / 308 义项 / 150 题）
 - **高难形近辨析**：25 组（63 词）
 - **核心高频短语家族**：35 组（175 条）
-- **随堂自测**：60 题
+- **随堂自测**：210 题（熟词僻义 60 题 + 偏难辨析 150 题）
 - **笔记勘误**：207 条（4 类）
 
 ## Part 1 名动转化与具体到抽象（100词）
@@ -6949,6 +6951,4084 @@
 - **cut short** 【TEM-4高频】：提前结束，打断，使夭折
   - *例句*: An unexpected power failure cut short the symphony orchestra's encore performance.
   - *译文*: 一次意外停电使交响乐团的返场演出被迫提前结束。
+
+## Part 7 TEM-4 高频词汇辨析全编（100组 / 394词）
+
+### 第一篇：高频形近词辨析（Confusable Words · Group 01–50）
+
+聚焦拼写相近、同根异缀、同音异形或词形易混的 50 组专四选择题核心词汇，攻克词性与词义陷阱。
+
+#### G01 · adapt / adopt / adept
+> **辨析总纲**：词形仅一字母之差（a / o / e），专四高频考查动词搭配及形容词用法。
+
+- **adapt** `v.` /əˈdæpt/ — （使）适应；改编，改写
+  - *Collins*: If you adapt to a new situation or adapt yourself to it, you change your ideas or behaviour in order to deal with it successfully. If you adapt a book or play, you change it so that it can be made into a film or television programme.
+  - *例句*: It took the exchange students several weeks to adapt to the fast-paced academic environment.（交换生们花了好几周才适应这种快节奏的学术环境。）
+  - *搭配*: adapt (oneself) to sth. 适应某事；be adapted from 改编自……；be adapted for 为……而改编
+- **adopt** `v.` /əˈdɒpt/ — 采取，采纳；收养；正式通过
+  - *Collins*: If you adopt a new attitude, plan, or way of behaving, you begin to have it. If you adopt someone else's child, you take it into your own family and make it legally your son or daughter.
+  - *例句*: The committee decided to adopt a more flexible approach to evaluating student performance.（委员会决定采取更灵活的方法来评估学生表现。）
+  - *搭配*: adopt a policy / measure / attitude 采取政策/措施/态度；adopt a child 收养孩子；adopt a resolution 通过决议
+- **adept** `adj. / n.` /əˈdept/ — 熟练的，内行的；能手，行家
+  - *Collins*: Someone who is adept at something can do it skilfully and easily.
+  - *例句*: She is remarkably adept at resolving conflicts without alienating either side.（她非常擅长化解冲突，同时不疏远任何一方。）
+  - *搭配*: be adept at / in (doing) sth. 擅长做某事
+
+#### G02 · affect / effect / affection / defect
+> **辨析总纲**：词根 -fect-（做、起作用）派生词，常考词性混用及“影响/实现/喜爱/缺陷”辨析。
+
+- **affect** `v.` /əˈfekt/ — 影响；（疾病）侵袭；使感动；假装
+  - *Collins*: If something affects a person or thing, it influences them or causes them to change in some way.
+  - *例句*: Prolonged sleep deprivation can seriously affect both memory and decision-making.（长期睡眠不足会严重影响记忆力和决策能力。）
+  - *搭配*: be deeply / adversely affected by 深受……影响 / 受到不利影响
+- **effect** `n. / v.` /ɪˈfekt/ — 效果，影响，结果；v. 引起，实现（正式）
+  - *Collins*: The effect of one thing on another is the change that the first thing causes in the second thing. As a formal verb, to effect something means to cause it to happen.
+  - *例句*: The new traffic regulations will come into effect at the beginning of next month.（新的交通法规将于下月初正式生效。）
+  - *搭配*: have an effect on 对……有影响；come into / take effect 生效；put / bring sth. into effect 实施；in effect 实际上；生效中；effect a change / reform 促成变革
+- **affection** `n.` /əˈfekʃn/ — 喜爱，钟爱，深情
+  - *Collins*: If you have affection for someone or something, you have a feeling of liking and caring for them.
+  - *例句*: He always spoke of his childhood mentor with deep respect and affection.（他谈起童年的导师时总是充满敬意与深情。）
+  - *搭配*: have / feel affection for 喜爱某人/某物；with affection 深情地；win / gain sb.'s affection 赢得某人的喜爱
+- **defect** `n. / v.` /ˈdiːfekt/ (n.); /dɪˈfekt/ (v.) — 缺陷，毛病；v. 叛逃，背叛
+  - *Collins*: A defect is a fault or imperfection in a person or thing. If someone defects from a country or political party, they leave it and go to an opposing one.
+  - *例句*: The manufacturer recalled thousands of vehicles due to a minor braking defect.（由于轻微的刹车缺陷，制造商召回了数千辆汽车。）
+  - *搭配*: a genetic / birth / structural defect 遗传/先天/结构缺陷；free from defects 无缺陷；defect to 叛逃至……
+
+#### G03 · respectable / respectful / respective
+> **辨析总纲**：同根形容词后缀（-able / -ful / -ive）辨析，专四几乎每隔数年必考的经典考点。
+
+- **respectable** `adj.` /rɪˈspektəbl/ — 体面的，受人尊敬的；可观的，相当不错的
+  - *Collins*: Someone who is respectable behaves in a way that is considered socially acceptable and morally good. A respectable amount or quality is fairly large or good enough to be admired.
+  - *例句*: Despite starting late, the team achieved a respectable third place in the national tournament.（尽管起步较晚，该队在全国锦标赛中仍取得了体面的第三名。）
+  - *搭配*: a respectable family / profession 体面的家庭/职业；a respectable sum / score 可观的数额/不错的成绩
+- **respectful** `adj.` /rɪˈspektfl/ — 恭敬的，有礼貌的，尊重他人的
+  - *Collins*: If you are respectful, you show politeness and honour towards someone or something.
+  - *例句*: The audience listened in respectful silence as the veteran recounted his experiences.（老兵讲述经历时，听众们怀着敬意静静聆听。）
+  - *搭配*: be respectful of / to / towards sb./sth. 尊重某人/某物；keep a respectful distance 保持恭敬的距离
+- **respective** `adj.` /rɪˈspektɪv/ — 各自的，分别的（只作前置定语）
+  - *Collins*: Respective means relating or belonging separately to each of the people or things that have just been mentioned.
+  - *例句*: After the conference, the delegates returned to their respective countries to draft proposals.（会议结束后，代表们各自回国起草提案。）
+  - *搭配*: their respective fields / roles / countries 各自的领域/角色/国家
+
+#### G04 · considerable / considerate / consistent
+> **辨析总纲**：con- 前缀高频形容词，重点区分“数量可观”“体贴周到”与“前后一致”。
+
+- **considerable** `adj.` /kənˈsɪdərəbl/ — 相当大的，可观的，值得注意的
+  - *Collins*: Considerable means great in amount, degree, or importance.
+  - *例句*: The restoration of the historic library required considerable funding and patience.（修复这座历史悠久的图书馆需要大量资金和耐心。）
+  - *搭配*: considerable amount / effort / progress / expense 相当大的数量/努力/进展/费用；to a considerable extent 在很大程度上
+- **considerate** `adj.` /kənˈsɪdərət/ — 体贴的，替他人着想的，周到的
+  - *Collins*: If you are considerate, you pay attention to the needs, wishes, or feelings of other people.
+  - *例句*: It was very considerate of him to turn down the music while his roommate was studying.（室友学习时他把音乐声调小，真是非常体贴。）
+  - *搭配*: be considerate of / towards sb. 体贴某人；it is considerate of sb. to do sth. 某人做某事很周到
+- **consistent** `adj.` /kənˈsɪstənt/ — 一致的，吻合的；一贯的，持续的
+  - *Collins*: Someone who is consistent always behaves in the same way or has the same attitudes. If one fact or idea is consistent with another, they do not contradict each other.
+  - *例句*: Her recent testimony is not entirely consistent with the statement she gave earlier.（她最近的证词与早先所作的陈述并不完全一致。）
+  - *搭配*: be consistent with 与……一致；consistent effort / standard 持之以恒的努力/一贯标准
+
+#### G05 · compliment / complement / implement / supplement
+> **辨析总纲**：词尾均为 -plement，形音极近，考查“称赞”“互补”“实施”与“补充”。
+
+- **compliment** `n. / v.` /ˈkɒmplɪmənt/ (n.); /ˈkɒmplɪment/ (v.) — 赞美，恭维；致意；v. 称赞
+  - *Collins*: A compliment is a polite remark that you say to someone to show that you like their appearance, appreciate their qualities, or approve of what they have done.
+  - *例句*: The professor complimented the undergraduate on the clarity of her research paper.（教授称赞这位本科生的研究论文条理清晰。）
+  - *搭配*: pay sb. a compliment 赞美某人；compliment sb. on sth. 因某事称赞某人；with the compliments of ……谨赠
+- **complement** `v. / n.` /ˈkɒmplɪment/ (v.); /ˈkɒmplɪmənt/ (n.) — 补充，与……相辅相成；n. 补充物，补足语
+  - *Collins*: If one thing complements another, it goes well with the other thing and makes its good qualities more noticeable.
+  - *例句*: The crisp white wine is an ideal complement to lightly seasoned seafood.（这款清爽的白葡萄酒与清淡调味的海鲜堪称绝配。）
+  - *搭配*: complement each other 相辅相成；a complement to ……的补充/绝配
+- **implement** `v. / n.` /ˈɪmplɪment/ (v.); /ˈɪmplɪmənt/ (n.) — 实施，贯彻，执行；n. 工具，器具
+  - *Collins*: If you implement something such as a plan, system, or policy, you ensure that what has been planned is actually done. An implement is a tool or simple piece of equipment.
+  - *例句*: Local authorities have pledged to implement stricter waste-sorting rules next year.（地方当局承诺明年实施更严格的垃圾分类规定。）
+  - *搭配*: implement a policy / plan / reform 实施政策/计划/改革；agricultural / farming implements 农具
+- **supplement** `n. / v.` /ˈsʌplɪmənt/ (n.); /ˈsʌplɪment/ (v.) — 补充物，增刊，营养补充剂；v. 增补
+  - *Collins*: A supplement is something added to something else in order to improve it or make it complete, or a separate section added to a newspaper or book.
+  - *例句*: Many graduate students take part-time teaching jobs to supplement their stipends.（许多研究生做兼职助教以补贴生活费。）
+  - *搭配*: supplement sth. with sth. 用……补充……；dietary / vitamin supplement 膳食/维生素补充剂；a supplement to ……的增补/增刊
+
+#### G06 · conserve / preserve / reserve / deserve
+> **辨析总纲**：词根 -serve-（保持、服务）加不同前缀，常考“节约资源”“保存完好”“预订保留”和“值得”。
+
+- **conserve** `v.` /kənˈsɜːv/ — 节约，保护（自然资源、能源等）
+  - *Collins*: If you conserve a supply of something, you use it carefully so that it lasts for a long time and is not wasted.
+  - *例句*: Installing low-flow showerheads is a practical way to conserve household water.（安装低流量淋浴喷头是节约家庭用水的一种实用方法。）
+  - *搭配*: conserve energy / water / natural resources 节约能源/水/自然资源；conserve one's strength 保存体力
+- **preserve** `v. / n.` /prɪˈzɜːv/ — 保护，维护；保存（食物/文物使不变质）；n. 保护区
+  - *Collins*: If you preserve a situation or condition, you make sure that it remains as it is, and does not change or end. To preserve food means to treat it so that it does not decay.
+  - *例句*: Efforts are underway to preserve the ancient murals from moisture and fading.（人们正在努力保护这些古代壁画免受潮湿和褪色的侵害。）
+  - *搭配*: preserve sth. from / against 保护……免受……；well-preserved 保存完好的；nature preserve 自然保护区
+- **reserve** `v. / n.` /rɪˈzɜːv/ — 预订，预约；保留；n. 储备，保护区，矜持
+  - *Collins*: If something is reserved for a particular person or purpose, it is kept specially for that person or purpose. If you reserve a seat or table, you arrange for it to be kept for you.
+  - *例句*: We reserve the right to revise the schedule if severe weather occurs.（如遇恶劣天气，我们保留修改日程的权利。）
+  - *搭配*: reserve sth. for sb. 为某人保留/预订某物；reserve the right to do sth. 保留做某事的权利；in reserve 备用，储备；without reserve 毫无保留地
+- **deserve** `v.` /dɪˈzɜːv/ — 值得，应受，应得
+  - *Collins*: If you say that a person or thing deserves something, you mean that they should have it or receive it because of their actions or qualities.
+  - *例句*: This pioneering study deserves careful attention from policymakers.（这项开创性研究值得政策制定者认真关注。）
+  - *搭配*: deserve doing / to be done 值得被……；deserve credit / praise / attention 值得赞扬/关注
+
+#### G07 · attribute / contribute / distribute / tribute
+> **辨析总纲**：词根 -tribute-（给予），专四高频考查介词搭配（attribute...to / contribute to）与词义区分。
+
+- **attribute** `v. / n.` /əˈtrɪbjuːt/ (v.); /ˈætrɪbjuːt/ (n.) — 把……归因于；n. 属性，特质
+  - *Collins*: If you attribute something to an event or situation, you think that it was caused by that event or situation. An attribute is a quality or feature that someone or something has.
+  - *例句*: Analysts attribute the company's steady growth to sustained investment in research.（分析人士将公司稳健增长归因于对研发的持续投入。）
+  - *搭配*: attribute sth. to sth. 把……归因于……；be attributed to 归功于/归咎于……
+- **contribute** `v.` /kənˈtrɪbjuːt/ — 贡献，捐助；促成，导致；投稿
+  - *Collins*: If you contribute to something, you say or do things to help make it successful, or you give money or resources to it. If something contributes to an event or situation, it is one of the causes of it.
+  - *例句*: Poor ventilation and high humidity both contributed to the rapid spread of mould.（通风不良和高湿度共同导致了霉菌的迅速蔓延。）
+  - *搭配*: contribute to 有助于；促成，导致；contribute sth. to 向……捐献/投稿
+- **distribute** `v.` /dɪˈstrɪbjuːt/ — 分发，分配；分销，散布
+  - *Collins*: If you distribute things, you hand them or deliver them to a number of people.
+  - *例句*: Volunteers worked overnight to distribute drinking water and blankets to displaced residents.（志愿者们连夜工作，向流离失所的居民分发饮用水和毛毯。）
+  - *搭配*: distribute sth. to / among 把某物分发给……；be evenly / widely distributed 均匀/广泛分布
+- **tribute** `n.` /ˈtrɪbjuːt/ — 致敬，颂词；（成功的）明证；贡品
+  - *Collins*: A tribute is something that you say, do, or make to show your admiration and respect for someone.
+  - *例句*: Colleagues gathered at the memorial service to pay tribute to the late linguist.（同事们齐聚追思会，向这位已故语言学家致敬。）
+  - *搭配*: pay tribute to 向……致敬；a tribute to ……的明证/颂扬
+
+#### G08 · sensible / sensitive / sentimental / sensory
+> **辨析总纲**：词根 sens-（感觉、理智）派生形容词，常考“明智的”与“敏感的”的陷阱互换。
+
+- **sensible** `adj.` /ˈsensəbl/ — 明智的，合情理的；实用的
+  - *Collins*: Sensible actions or decisions are good because they are based on reasons rather than emotions.
+  - *例句*: Backing up important files on an external drive is a sensible precaution.（将重要文件备份到外接硬盘是一项明智的预防措施。）
+  - *搭配*: a sensible decision / approach 明智的决定/做法；be sensible of（正式）意识到，觉察到
+- **sensitive** `adj.` /ˈsensətɪv/ — 敏感的，易受影响的；体贴的，善解人意的；灵敏的
+  - *Collins*: If you are sensitive to physical or emotional stimuli, you react quickly or strongly to them. A sensitive person understands other people's feelings and problems.
+  - *例句*: Coral reefs are extremely sensitive to even slight increases in ocean temperature.（珊瑚礁对海水温度哪怕极其微小的升高都极为敏感。）
+  - *搭配*: be sensitive to 对……敏感；a sensitive issue / topic 敏感议题
+- **sentimental** `adj.` /ˌsentɪˈmentl/ — 多愁善感的，情感上的，怀旧的
+  - *Collins*: Someone who is sentimental feels or shows strong emotions such as pity, romance, or nostalgia, often in a way that seems excessive.
+  - *例句*: The old pocket watch has little monetary worth, yet it holds immense sentimental value for her.（这块旧怀表没什么金钱价值，但对她而言有着极高的情感价值。）
+  - *搭配*: sentimental value 情感价值；be sentimental about 对……怀旧/多愁善感
+- **sensory** `adj.` /ˈsensəri/ — 感觉的，感官的
+  - *Collins*: Sensory means relating to the physical senses such as sight, hearing, smell, taste, and touch.
+  - *例句*: Early childhood games help stimulate infants' sensory and motor development.（幼年时期的游戏有助于刺激婴儿的感官和运动发育。）
+  - *搭配*: sensory organs / perception / overload 感觉器官/感官知觉/感官过载
+
+#### G09 · confirm / conform / confront / confine
+> **辨析总纲**：con- 前缀高频动词，拼写高度相似，专四常在上下文逻辑与介词搭配中设题。
+
+- **confirm** `v.` /kənˈfɜːm/ — 证实，确认；批准，使坚定
+  - *Collins*: If something confirms what you believe, suspect, or fear, it shows that it is definitely true. If you confirm an arrangement, you state that it is definitely going to happen.
+  - *例句*: Laboratory tests confirmed that the water sample contained no harmful bacteria.（实验室检测证实，该水样不含任何有害细菌。）
+  - *搭配*: confirm a reservation / appointment 确认预订/预约；confirm one's suspicion / belief 证实某人的怀疑/信念
+- **conform** `v.` /kənˈfɔːm/ — 遵守，符合（规则/标准）；顺从，随大流
+  - *Collins*: If you conform, you behave in the way that you are expected or supposed to behave. If something conforms to a rule or standard, it is of the required type or quality.
+  - *例句*: All imported electrical products must conform to national safety standards.（所有进口电器产品都必须符合国家安全标准。）
+  - *搭配*: conform to / with 遵守，符合（标准、规范、传统）
+- **confront** `v.` /kənˈfrʌnt/ — 面对，正视；使面临；与……对峙
+  - *Collins*: If you are confronted with a problem, task, or difficulty, you have to deal with it. If you confront someone, you challenge them face to face about something they have done.
+  - *例句*: Young graduates today confront fierce competition in the global job market.（如今的年轻毕业生在全球就业市场面临着激烈竞争。）
+  - *搭配*: be confronted with 面临，面对；confront sb. with sth. 使某人直面/对质某事
+- **confine** `v. / n.` /kənˈfaɪn/ — 限制，局限于；禁闭，使卧床；n. (pl.) 界限，范围
+  - *Collins*: To confine something to a particular place or group means to prevent it from spreading beyond that place or group. If you are confined to a place, you cannot leave it.
+  - *例句*: Please confine your remarks to the items listed on today's agenda.（请将发言内容限定在今天议程所列的事项之内。）
+  - *搭配*: confine sth. / oneself to 局限于……；be confined to bed / a wheelchair 卧病在床/离不开轮椅；beyond the confines of 超出……的范围
+
+#### G10 · continual / continuous / consecutive
+> **辨析总纲**：时间与空间“连续性”辨析，专四常考 continual（断续反复）与 continuous（不间断）的本质差异。
+
+- **continual** `adj.` /kənˈtɪnjuəl/ — 频繁的，一再重复的（有间歇，常含厌烦意味）
+  - *Collins*: A continual process or situation happens again and again over a period of time, often in an annoying way.
+  - *例句*: The continual interruptions from construction noise made it impossible to concentrate.（施工噪音接二连三的干扰让人根本无法集中注意力。）
+  - *搭配*: continual interruptions / complaints / rain 接连不断的打扰/抱怨/阵雨
+- **continuous** `adj.` /kənˈtɪnjuəs/ — 持续不断的，连续无间断的（时间或空间）
+  - *Collins*: A continuous process or event continues for a period of time without stopping or being interrupted.
+  - *例句*: The machine is designed to operate in continuous motion for up to forty-eight hours.（这台机器设计为可连续不间断运转长达四十八小时。）
+  - *搭配*: continuous improvement / flow / line 持续改进/连续流/实线；in continuous operation 连续运转
+- **consecutive** `adj.` /kənˈsekjətɪv/ — 连续的，连贯的（按顺序紧接的数个单位）
+  - *Collins*: Consecutive periods of time or events happen one after the other without any interruption between them.
+  - *例句*: The city recorded above-average rainfall for five consecutive months.（该市连续五个月降雨量高于平均水平。）
+  - *搭配*: for three consecutive years / days 连续三年/三天；on consecutive occasions 接连几次
+
+#### G11 · imply / infer / apply / comply
+> **辨析总纲**：词尾 -ply / -fer 动词辨析，重点区分 imply（说者暗示）与 infer（听者推断）以及 comply 的介词。
+
+- **imply** `v.` /ɪmˈplaɪ/ — 暗示，暗指；意味着
+  - *Collins*: If you imply that something is the case, you say something which indicates that it is the case in an indirect way.
+  - *例句*: Are you implying that the earlier report was deliberately misleading?（你是在暗示早先的那份报告是故意误导人的吗？）
+  - *搭配*: imply that... 暗示……；as the name implies 顾名思义
+- **infer** `v.` /ɪnˈfɜː(r)/ — 推断，推论，推理
+  - *Collins*: If you infer that something is the case, you decide that it is true on the basis of information that you already have.
+  - *例句*: From the tone of her letter, we can infer that she has reservations about the merger.（从她信中的语气，我们可以推断她对此次合并有所保留。）
+  - *搭配*: infer sth. from sth. 从……中推断出……
+- **apply** `v.` /əˈplaɪ/ — 申请；应用，运用；适用；涂抹
+  - *Collins*: If you apply for something such as a job or a place at a college, you write a formal letter or fill in a form to ask for it. If a rule or statement applies to someone, it is relevant to them.
+  - *例句*: The discount applies only to full-time students presenting a valid campus card.（该折扣仅适用于出示有效校园卡的全日制学生。）
+  - *搭配*: apply for 申请；apply to 适用于；向……申请；apply sth. to 把……应用于……；apply oneself to 专心致力于……
+- **comply** `v.` /kəmˈplaɪ/ — 遵从，服从，照办（不及物，必接 with）
+  - *Collins*: If someone or something complies with an order or set of rules, they are in accordance with what is required or expected.
+  - *例句*: All participating laboratories must comply with international biosafety guidelines.（所有参与的实验室都必须遵守国际生物安全准则。）
+  - *搭配*: comply with (rules / regulations / demands) 遵守/服从（规则、法规、要求）
+
+#### G12 · stationary / stationery / statute / status
+> **辨析总纲**：stat-（站立、规定）同源形近词，尤其 stationary（静止）与 stationery（文具）为经典拼写陷阱。
+
+- **stationary** `adj.` /ˈsteɪʃənri/ — 静止的，不动的；稳定的，不变的
+  - *Collins*: Something that is stationary is not moving or not changing in quantity or condition.
+  - *例句*: The cyclist collided with a stationary delivery van parked near the corner.（骑车人撞上了一辆停在拐角处静止不动的送货车。）
+  - *搭配*: remain stationary 保持静止/稳定；a stationary vehicle / target 静止的车辆/目标
+- **stationery** `n.` /ˈsteɪʃənri/ — 文具，信纸信封（不可数名词）
+  - *Collins*: Stationery is paper, envelopes, pens, and other materials used for writing.
+  - *例句*: The department ordered new office stationery bearing the university's updated crest.（系里订购了一批印有学校新版校徽的办公文具。）
+  - *搭配*: office stationery 办公文具（不可数，不加 s）；a piece / item of stationery 一件文具
+- **statute** `n.` /ˈstætʃuːt/ — 法令，法规，成文法；章程
+  - *Collins*: A statute is a rule or law which has been made by a government or other organization and formally written down.
+  - *例句*: Under the new statute, companies face heavy fines for illegal data collection.（根据新法令，公司非法收集数据将面临巨额罚款。）
+  - *搭配*: statute law 成文法；statute of limitations 追诉时效；by statute 依法
+- **status** `n.` /ˈsteɪtəs/ — 地位，身份；状况，情形
+  - *Collins*: Someone's status is their social or professional position in relation to other people. The status of something is its current state or condition.
+  - *例句*: The historic district was recently granted protected status by the heritage board.（这片历史街区最近获得了文物保护委员会授予的受保护地位。）
+  - *搭配*: social / legal / marital status 社会/法律/婚姻状况；status quo 现状；status symbol 身份象征
+
+#### G13 · economic / economical / economy / economics
+> **辨析总纲**：-ic 与 -ical 后缀经典辨析，区分“经济（学）上的”与“节俭的、划算的”。
+
+- **economic** `adj.` /ˌiːkəˈnɒmɪk/ — 经济的，经济学的；有利可图的
+  - *Collins*: Economic means concerned with the organization of the money, industry, and trade of a country, region, or society.
+  - *例句*: The government introduced targeted tax cuts to stimulate regional economic growth.（政府出台了定向减税措施以刺激地区经济增长。）
+  - *搭配*: economic growth / policy / crisis / reform 经济增长/政策/危机/改革
+- **economical** `adj.` /ˌiːkəˈnɒmɪkl/ — 节俭的，省钱的，实惠的（不浪费资源）
+  - *Collins*: Something that is economical does not require a lot of money, fuel, or resources to operate.
+  - *例句*: Compact hybrid cars are far more economical to run on daily commutes.（在日常通勤中，紧凑型混动汽车的使用成本要划算得多。）
+  - *搭配*: be economical with (time / money / the truth) 节约使用……/（委婉）隐瞒部分真相；economical use of energy 节约用能
+- **economy** `n.` /ɪˈkɒnəmi/ — 经济（体系）；节约，节省
+  - *Collins*: A country's economy is the wealth that it gets from business and industry. Economy is also the careful use of money or resources to avoid waste.
+  - *例句*: Tourism has become a vital pillar of the island's local economy.（旅游业已成为这座岛屿地方经济的重要支柱。）
+  - *搭配*: market economy 市场经济；practice economy 厉行节约；economy class 经济舱
+- **economics** `n.` /ˌiːkəˈnɒmɪks/ — 经济学（作学科讲谓语用单数）；经济因素/成本效益（谓语常用复数）
+  - *Collins*: Economics is the study of the way in which money, industry, and trade are organized in a society.
+  - *例句*: The economics of building a high-speed rail line in a sparsely populated region are challenging.（在人口稀少地区修建高铁的经济效益极具挑战性。）
+  - *搭配*: major in economics 主修经济学；the economics of ……的经济效益/成本核算
+
+#### G14 · historic / historical / classic / classical
+> **辨析总纲**：-ic / -ical 双对高频考点：historic（具历史意义的）vs historical（历史相关的）；classic（经典的）vs classical （古典的）。
+
+- **historic** `adj.` /hɪˈstɒrɪk/ — 有历史意义的，历史上著名的，具有里程碑意义的
+  - *Collins*: Something that is historic is important in history or is likely to be considered important in the future.
+  - *例句*: The signing of the peace treaty was hailed as a historic turning point for the region.（和平条约的签署被誉为该地区具有历史意义的转折点。）
+  - *搭配*: a historic moment / occasion / event / site 历史性时刻/场合/事件/古迹
+- **historical** `adj.` /hɪˈstɒrɪkl/ — （有关）历史的，历史学的，基于史实的
+  - *Collins*: Historical people, situations, or things existed in the past and are considered to be a part of history, or relate to the study of history.
+  - *例句*: The novelist spent three years consulting historical archives to ensure period accuracy.（这位小说家花了三年时间查阅历史档案，以确保时代背景准确无误。）
+  - *搭配*: historical background / records / novel / perspective 历史背景/史料/历史小说/历史视角
+- **classic** `adj. / n.` /ˈklæsɪk/ — 经典的，一流的，典型的；n. 经典名著
+  - *Collins*: A classic example of something has all the features that you expect it to have. A classic book, film, or piece of music is of the highest quality and remains popular over time.
+  - *例句*: Neglecting to test assumptions before launch is a classic mistake in software design.（上线前忽略验证假设是软件设计中的典型错误。）
+  - *搭配*: a classic example / mistake / case 典型例子/典型错误/经典案例；literary classics 文学名著
+- **classical** `adj.` /ˈklæsɪkl/ — 古典的（音乐、建筑、古希腊罗马文化）；传统的
+  - *Collins*: You use classical to describe something that is traditional in form, style, or content, especially music, ballet, or the culture of ancient Greece and Rome.
+  - *例句*: She studied classical violin for ten years before joining the municipal orchestra.（在加入市立交响乐团之前，她学习了十年古典小提琴。）
+  - *搭配*: classical music / literature / architecture / ballet 古典音乐/古典文学/古典建筑/古典芭蕾
+
+#### G15 · industrial / industrious / ingenious / ingenuous
+> **辨析总纲**：专四高难形近形容词组，重点区分“工业的”与“勤奋的”，“精巧机智的”与“天真坦率的”。
+
+- **industrial** `adj.` /ɪnˈdʌstriəl/ — 工业的，产业的
+  - *Collins*: Industrial means relating to industry, factories, and the manufacture of goods.
+  - *例句*: The port city gradually transformed from an industrial hub into a centre for creative design.（这座港口城市逐渐从工业枢纽转型为创意设计中心。）
+  - *搭配*: the Industrial Revolution 工业革命；industrial waste / output / zone 工业废料/产值/工业区
+- **industrious** `adj.` /ɪnˈdʌstriəs/ — 勤奋的，勤劳的，刻苦的
+  - *Collins*: If you describe someone as industrious, you mean they work very hard.
+  - *例句*: Her industrious habits enabled her to master two foreign languages during college.（勤奋的习惯使她在大学期间掌握了两门外语。）
+  - *搭配*: an industrious student / worker 勤奋的学生/工人
+- **ingenious** `adj.` /ɪnˈdʒiːniəs/ — 精巧的，独出心裁的，足智多谋的
+  - *Collins*: Something that is ingenious is very clever and involves new ideas, methods, or equipment.
+  - *例句*: The engineers devised an ingenious cooling system that consumes half the usual power.（工程师们设计出一套精巧的冷却系统，耗电量仅为常规系统的一半。）
+  - *搭配*: an ingenious device / solution / plan 精巧的装置/巧妙的方案/绝妙的计划
+- **ingenuous** `adj.` /ɪnˈdʒenjuəs/ — 天真的，纯朴的，坦率的（有时含缺乏世故之意）
+  - *Collins*: If you describe someone as ingenuous, you mean that they are innocent, trusting, and honest, often because they lack experience of the world.
+  - *例句*: It would be ingenuous to assume that every online review reflects genuine customer experience.（以为每一条网评都反映真实消费体验未免太天真了。）
+  - *搭配*: an ingenuous remark / smile / question 天真的话语/纯朴的微笑/率直的问题
+
+#### G16 · imaginable / imaginary / imaginative
+> **辨析总纲**：imagine 派生三形容词，专四高频考查“可想象到的（常后置）”“虚构的”与“富有想象力的”。
+
+- **imaginable** `adj.` /ɪˈmædʒɪnəbl/ — 可想象得到的（常与最高级、all、every 连用并置于名词后）
+  - *Collins*: If you say that something is the best, worst, or greatest imaginable, you are emphasizing that it is extreme in that quality.
+  - *例句*: The festival offered dishes from every imaginable culinary tradition around the globe.（这场美食节汇聚了全球各种所能想到的烹饪传统的佳肴。）
+  - *搭配*: every / all ... imaginable 所能想到的一切……；the worst / best ... imaginable 所能想象的最坏/最好的……
+- **imaginary** `adj.` /ɪˈmædʒɪnəri/ — 虚构的，假想的，想象中的（不真实存在）
+  - *Collins*: An imaginary person, place, or thing exists only in your mind or in a story, and not in real life.
+  - *例句*: The equator is an imaginary line dividing the Earth into the Northern and Southern Hemispheres.（赤道是一条将地球分为南北半球的假想线。）
+  - *搭配*: an imaginary friend / line / world 假想的朋友/假想线/虚构世界
+- **imaginative** `adj.` /ɪˈmædʒɪnətɪv/ — 富有想象力的，有创意的（修饰人、作品或方案）
+  - *Collins*: If you describe someone or their ideas as imaginative, you are praising them because they are easily able to think of new or exciting things.
+  - *例句*: The architect won praise for her imaginative use of reclaimed timber and natural light.（这位建筑师因富有创意地运用再生木材和自然采光而赢得赞誉。）
+  - *搭配*: an imaginative approach / writer / design 富有创意的方法/想象力丰富的作家/新颖的设计
+
+#### G17 · comparable / comparative / compatible / competitive
+> **辨析总纲**：com- 开头高频形容词，重点区分介词搭配（comparable to / compatible with）与语义差异。
+
+- **comparable** `adj.` /ˈkɒmpərəbl/ — 可比的，相当的，类似的
+  - *Collins*: If two or more things are comparable, they are of a similar size, amount, or quality and can be compared.
+  - *例句*: Tuition at the new college is comparable to that of leading public universities.（这所新学院的学费与一流公立大学相当。）
+  - *搭配*: be comparable to / with 可与……相比，与……相当
+- **comparative** `adj.` /kəmˈpærətɪv/ — 比较的，对比的；相对的
+  - *Collins*: Comparative means involving the comparison of two or more things. You also use comparative to indicate that something is true to a certain degree when compared with other things.
+  - *例句*: After months of intense negotiations, the staff enjoyed a period of comparative calm.（经过数月紧张谈判后，员工们迎来了一段相对平静的时期。）
+  - *搭配*: comparative literature / linguistics 比较文学/比较语言学；in comparative comfort / peace 相对舒适/平静地
+- **compatible** `adj.` /kəmˈpætəbl/ — 兼容的；合得来的，和谐共存的
+  - *Collins*: If things, ideas, or people are compatible, they can exist, work, or live together successfully without conflict.
+  - *例句*: Economic development must be made compatible with long-term ecological protection.（经济发展必须与长期生态保护相兼容。）
+  - *搭配*: be compatible with 与……兼容/相容/合得来
+- **competitive** `adj.` /kəmˈpetətɪv/ — 有竞争力的；竞争性的；价格具优势的
+  - *Collins*: Competitive is used to describe situations or activities in which people or organizations try to be more successful than others, or products that are priced as well as or better than rivals.
+  - *例句*: To remain competitive, traditional retailers must invest heavily in digital logistics.（为了保持竞争力，传统零售商必须在数字物流上大力投资。）
+  - *搭配*: competitive edge / advantage 竞争优势；at a competitive price 以有竞争力的价格
+
+#### G18 · confident / confidential / confide / defiant
+> **辨析总纲**：词根 -fid-（信任）与形近词 defiant（挑衅的），专四常考 confidential（机密的）与 confide in（倾诉）。
+
+- **confident** `adj.` /ˈkɒnfɪdənt/ — 自信的，有把握的，确信的
+  - *Collins*: If you are confident about something, you are certain that it will happen in the way you want it to, or you feel sure of your own abilities.
+  - *例句*: The research team is confident of completing the prototype before the autumn deadline.（研究团队有信心在秋季截止日期前完成原型机。）
+  - *搭配*: be confident of / about / that 对……有信心/确信
+- **confidential** `adj.` /ˌkɒnfɪˈdenʃl/ — 机密的，保密的，受信任的
+  - *Collins*: Information that is confidential is meant to be kept secret and not shared with other people.
+  - *例句*: All medical records submitted during the trial are kept strictly confidential.（试验期间提交的所有医疗记录均严格保密。）
+  - *搭配*: strictly confidential 严格保密；confidential information / document 机密信息/文件
+- **confide** `v.` /kənˈfaɪd/ — 吐露（秘密），倾诉；托付
+  - *Collins*: If you confide in someone, you tell them a secret or talk about private feelings because you trust them.
+  - *例句*: She felt relieved after confiding her anxieties to her elder sister.（向姐姐倾诉了自己的焦虑后，她感到如释重负。）
+  - *搭配*: confide in sb. 向某人倾诉/信任某人；confide sth. to sb. 向某人吐露某事
+- **defiant** `adj.` /dɪˈfaɪənt/ — 公然反抗的，挑衅的，目中无人的
+  - *Collins*: If you say that someone is defiant, you mean they show aggression or independence by refusing to obey someone or something.
+  - *例句*: Despite mounting criticism, the coach remained defiant in his post-match interview.（尽管批评声不断，主教练在赛后采访中依然态度强硬、毫不妥协。）
+  - *搭配*: a defiant attitude / gesture / tone 反抗的态度/挑衅的姿态/强硬的语气
+
+#### G19 · arise / arouse / rise / raise
+> **辨析总纲**：及物与不及物经典四词辨析，专四常考动词变形（arose/arisen, rose/risen）与搭配对象。
+
+- **arise** `v. [vi.]` /əˈraɪz/ — 出现，发生（问题/机会）；由……引起
+  - *Collins*: If something such as a problem or opportunity arises, it happens or starts to exist. If something arises from a situation, it is caused by it.
+  - *例句*: Several unexpected legal complications arose during the cross-border acquisition.（在跨境收购过程中出现了几个意想不到的法律难题。）
+  - *搭配*: arise from / out of 由……引起（过去式 arose，过去分词 arisen）；should the need arise 如果有需要
+- **arouse** `v. [vt.]` /əˈraʊz/ — 激起，引起（兴趣、怀疑、愤怒）；唤醒
+  - *Collins*: If something arouses a particular reaction or attitude in people, it causes them to have that reaction or attitude.
+  - *例句*: The sudden resignation of the chief auditor aroused widespread suspicion among shareholders.（首席审计官的突然辞职在股东中引起了广泛怀疑。）
+  - *搭配*: arouse interest / curiosity / suspicion / anger 激起兴趣/好奇/怀疑/愤怒
+- **rise** `v. [vi.] / n.` /raɪz/ — 上升，上涨，升起；起身；n. 上升，增加
+  - *Collins*: If something rises, it moves upwards or increases in amount, level, or intensity.
+  - *例句*: Sea levels are projected to rise steadily over the coming decades.（预计未来几十年海平面将持续上升。）
+  - *搭配*: give rise to 引起，导致；on the rise 在上升/增长中；rise to the occasion 应对自如
+- **raise** `v. [vt.] / n.` /reɪz/ — 举起，提高；筹集；抚养；提出（问题）
+  - *Collins*: If you raise something, you lift it to a higher position or increase its level. If you raise a subject or question, you mention it so that people can discuss it.
+  - *例句*: The charity concert successfully raised enough funds to renovate three village clinics.（这场慈善音乐会成功筹集了足够资金，用于翻修三所乡村诊所。）
+  - *搭配*: raise a question / doubt / concern 提出问题/质疑/关切；raise funds / awareness 筹集资金/提高意识
+
+#### G20 · assure / ensure / insure / reassure
+> **辨析总纲**：-sure 四动词高频辨析，重点区分句型结构（assure sb. of/that vs ensure that vs insure against）。
+
+- **assure** `v.` /əˈʃʊə(r)/ — 向（某人）保证，使确信（宾语常为人）
+  - *Collins*: If you assure someone that something is true or will happen, you tell them that it is definitely true or will definitely happen, often in order to make them less worried.
+  - *例句*: The project manager assured the client that all deliverables would be ready on schedule.（项目经理向客户保证，所有交付成果都将按期完成。）
+  - *搭配*: assure sb. of sth. / that... 向某人保证某事；rest assured (that) 放心，确信
+- **ensure** `v.` /ɪnˈʃʊə(r)/ — 确保，保证（某事发生，宾语多为事或 that 从句）
+  - *Collins*: To ensure something, or to ensure that something happens, means to make certain that it happens.
+  - *例句*: Double-checking every citation helps ensure the academic integrity of your thesis.（逐一核对引文有助于确保论文的学术严谨性。）
+  - *搭配*: ensure that... 确保……；ensure safety / compliance / quality 确保安全/合规/质量
+- **insure** `v.` /ɪnˈʃʊə(r)/ — 给……投保，买保险
+  - *Collins*: If you insure yourself or your property, you pay money to an insurance company so that if you suffer loss, damage, or injury, the company will pay you money.
+  - *例句*: The museum insured the borrowed paintings against theft and accidental damage.（博物馆为借展的画作投保了防盗险和意外损坏险。）
+  - *搭配*: insure sth./sb. against sth. 为……投保以防……
+- **reassure** `v.` /ˌriːəˈʃʊə(r)/ — 使安心，打消……的疑虑，宽慰
+  - *Collins*: If you reassure someone, you say or do things to make them stop worrying about something.
+  - *例句*: The doctor's calm explanation immediately reassured the anxious parents.（医生冷静的解释立刻让焦虑的父母安下心来。）
+  - *搭配*: reassure sb. that / about 使某人放心……
+
+#### G21 · accede / exceed / proceed / precede
+> **辨析总纲**：词根 -ceed / -cede（走），拼写极易混淆，考查“同意”“超过”“继续进行”与“先于”。
+
+- **accede** `v.` /əkˈsiːd/ — 同意，应允（请求）；加入（条约）；就任（王位/高位）
+  - *Collins*: If you accede to someone's request or demand, you agree to it, often after originally opposing it.
+  - *例句*: Management finally acceded to the union's demand for safer working hours.（管理层最终同意了工会关于更安全工作时长的要求。）
+  - *搭配*: accede to (a request / demand / treaty / the throne) 同意请求/加入条约/即位
+- **exceed** `v.` /ɪkˈsiːd/ — 超过，超越（限度、预期、数量）
+  - *Collins*: If something exceeds a particular amount or number, it is greater or larger than that amount or number.
+  - *例句*: Attendance at the open lecture far exceeded the organizers' initial expectations.（这场公开讲座的出席人数远远超出了主办方的最初预期。）
+  - *搭配*: exceed expectations / the speed limit / the budget 超出预期/超速/超预算
+- **proceed** `v.` /prəˈsiːd/ — 继续进行，着手做；行进，前往
+  - *Collins*: If you proceed to do something, you do it after doing something else. If an activity proceeds, it continues to happen.
+  - *例句*: After reviewing the safety briefing, the passengers proceeded to the boarding gate.（看完安全须知后，乘客们前往登机口。）
+  - *搭配*: proceed with sth. 继续进行某事；proceed to do sth. 接着做某事；proceed to (a place) 前往某地
+- **precede** `v.` /prɪˈsiːd/ — 先于，在……之前发生或出现
+  - *Collins*: If one event or period of time precedes another, it happens before it.
+  - *例句*: A sharp drop in atmospheric pressure often precedes a major coastal storm.（气压骤降往往发生在强沿海风暴到来之前。）
+  - *搭配*: be preceded by 在……之前出现/先有……；preceding chapter / year 前一章/前一年
+
+#### G22 · access / assess / excess / recess
+> **辨析总纲**：-cess / -sess 高频形近词，专四必考 access to、in excess of 及 assess 搭配。
+
+- **access** `n. / v.` /ˈækses/ — 进入，使用权，获取途径；v. 访问，获取
+  - *Collins*: If you have access to a building, place, or information, you have the right or opportunity to enter or use it.
+  - *例句*: Students enjoy round-the-clock access to the university's digital journal database.（学生可以全天候使用学校的电子期刊数据库。）
+  - *搭配*: have / gain access to 获得/享有……的使用权；easy / direct access to 便捷/直接获取
+- **assess** `v.` /əˈses/ — 评估，评定，估算（价值、影响、能力）
+  - *Collins*: When you assess a person, thing, or situation, you consider them carefully in order to make a judgement about their quality, value, or importance.
+  - *例句*: Independent experts were hired to assess the environmental impact of the dam.（独立专家受聘评估这座大坝对环境的影响。）
+  - *搭配*: assess the impact / damage / risk / value 评估影响/损失/风险/价值
+- **excess** `n. / adj.` /ɪkˈses/ (n.); /ˈekses/ (adj.) — 过量，过剩；adj. 额外的，过量的
+  - *Collins*: An excess of something is a larger amount than is needed, allowed, or usual.
+  - *例句*: Airlines typically charge hefty fees for luggage in excess of the weight allowance.（航空公司通常对超出免费额度的行李收取高额费用。）
+  - *搭配*: in excess of 超过；to excess 过度地；excess baggage / weight 超重行李
+- **recess** `n. / v.` /rɪˈses/ — 休会期，课间休息；凹处，幽深处；v. 休会
+  - *Collins*: A recess is a period of time when the proceedings of a parliament, committee, or court of law are temporarily stopped, or a short break between school lessons.
+  - *例句*: The parliamentary committee will resume its inquiry after the summer recess.（议会委员会将在夏季休会期结束后恢复调查。）
+  - *搭配*: in recess 休会中；the recesses of the mind / memory 内心深处/记忆深处
+
+#### G23 · emigrate / immigrate / migrate
+> **辨析总纲**：词根 -migr-（迁移）加前缀 e-（出）、im-（入）辨析，重点关注方向与介词（from / to / into）。
+
+- **emigrate** `v.` /ˈemɪɡreɪt/ — 移居国外，迁出（强调离开原居住国）
+  - *Collins*: If you emigrate, you leave your own country to live permanently in another country.
+  - *例句*: Thousands of skilled artisans emigrated from the region in search of better prospects.（数千名熟练工匠迁离该地区，前往他国寻找更好的前景。）
+  - *搭配*: emigrate from A to B 从A国移居到B国
+- **immigrate** `v.` /ˈɪmɪɡreɪt/ — 移入，移民到（强调进入新定居国）
+  - *Collins*: If someone immigrates to a particular country, they come to live or work in that country from another one.
+  - *例句*: Her grandparents immigrated to Canada in the late 1960s.（她的祖父母于二十世纪六十年代末移民至加拿大。）
+  - *搭配*: immigrate to / into (a country) 移居进入某国
+- **migrate** `v.` /maɪˈɡreɪt/ — 迁徙（候鸟/动物）；移居，流动（劳工/数据迁移）
+  - *Collins*: If birds or animals migrate, they travel regularly from one part of the world to another according to the season. If people migrate, they move from one place to another, especially to find work.
+  - *例句*: Millions of migratory birds migrate south each autumn to escape the freezing winter.（每年秋天，数以百万计的候鸟向南迁徙以躲避严冬。）
+  - *搭配*: migrate to / from 迁徙至/自……；migrant workers 流动务工人员
+
+#### G24 · eminent / imminent / prominent / dominant
+> **辨析总纲**：-minent / -minant 高频形容词，专四常考“杰出的”“迫在眉睫的”“显眼的/著名的”与“占主导地位的”。
+
+- **eminent** `adj.` /ˈemɪnənt/ — 杰出的，著名的，德高望重的（多用于学者、专家）
+  - *Collins*: An eminent person is famous, respected, and successful within a particular profession.
+  - *例句*: The symposium invited several eminent historians to deliver keynote speeches.（本次研讨会邀请了数位著名历史学家发表主旨演讲。）
+  - *搭配*: an eminent scholar / scientist / jurist 杰出学者/科学家/法学家
+- **imminent** `adj.` /ˈɪmɪnənt/ — 迫在眉睫的，即将来临的（多指危险或重大事件）
+  - *Collins*: If you say that something is imminent, especially something unpleasant, you mean it is almost certain to happen very soon.
+  - *例句*: Residents near the volcano were evacuated amid warnings of an imminent eruption.（面对火山即将喷发的警报，附近居民被紧急疏散。）
+  - *搭配*: imminent danger / threat / collapse 迫在眉睫的危险/威胁/崩溃
+- **prominent** `adj.` /ˈprɒmɪnənt/ — 显著的，突出的；著名的，重要的
+  - *Collins*: Someone who is prominent is important and well known. Something that is prominent is easily noticed or sticks out from a surface.
+  - *例句*: Environmental sustainability played a prominent role in the mayor's election campaign.（环境可持续发展在市长的竞选活动中占据了突出位置。）
+  - *搭配*: play a prominent role / part in 在……中起重要作用；a prominent figure / position 知名人士/显眼位置
+- **dominant** `adj.` /ˈdɒmɪnənt/ — 占支配地位的，主导的；显性的（遗传学）
+  - *Collins*: Someone or something that is dominant is more powerful, successful, or noticeable than other people or things.
+  - *例句*: Renewable energy is steadily challenging the dominant position of fossil fuels.（可再生能源正在稳步挑战化石燃料的主导地位。）
+  - *搭配*: a dominant role / position / factor 主导作用/地位/因素；dominant gene 显性基因
+
+#### G25 · prescribe / subscribe / ascribe / inscribe
+> **辨析总纲**：词根 -scribe（写）加不同前缀，高频考查“开处方/规定”“订阅/赞同”“归因于”与“铭刻”。
+
+- **prescribe** `v.` /prɪˈskraɪb/ — 开处方，开药；规定，指示
+  - *Collins*: If a doctor prescribes medicine or treatment for you, they tell you what medicine or treatment to have. If a rule or authority prescribes something, it states officially that it must be done.
+  - *例句*: The physician prescribed a mild antibiotic and advised three days of rest.（医生开了一种温和的抗生素，并建议休息三天。）
+  - *搭配*: prescribe medicine / treatment 开药/开具疗法；as prescribed by law 依照法律规定
+- **subscribe** `v.` /səbˈskraɪb/ — 订阅（报刊/服务）；赞成，同意（观点）；捐助
+  - *Collins*: If you subscribe to a magazine, newspaper, or service, you pay regularly to receive it. If you subscribe to an opinion or theory, you agree with it.
+  - *例句*: Most contemporary linguists do not subscribe to the notion that one dialect is superior to another.（大多数当代语言学家并不赞同某一种方言优于另一种方言的观点。）
+  - *搭配*: subscribe to (a magazine / a theory / a view) 订阅杂志/赞同某种理论或观点
+- **ascribe** `v.` /əˈskraɪb/ — 把……归因于，把……归功于（正式，同 attribute）
+  - *Collins*: If you ascribe an event or condition to a particular cause, you say or consider that it was caused by that thing.
+  - *例句*: Historians ascribe the decline of the trade route to shifting maritime alliances.（历史学家将这条贸易路线的衰落归因于海上同盟格局的变化。）
+  - *搭配*: ascribe sth. to sth. 把……归因于/归功于……
+- **inscribe** `v.` /ɪnˈskraɪb/ — 刻写，铭刻，题写（于碑石、书扉或金属上）
+  - *Collins*: If you inscribe words or a design on an object, you write or carve them on its surface.
+  - *例句*: The names of the fallen volunteers were inscribed on a bronze plaque in the courtyard.（牺牲志愿者的名字被铭刻在庭院的一块铜牌上。）
+  - *搭配*: inscribe sth. on / in sth. 将……铭刻在……上；be inscribed with 刻有……
+
+#### G26 · prospect / perspective / inspect / retrospect
+> **辨析总纲**：词根 -spect-（看），重点辨析“前景/可能性”“视角/透视”“检查视察”与“回顾”。
+
+- **prospect** `n. / v.` /ˈprɒspekt/ — 前景，展望，可能性；景色；v. 勘探
+  - *Collins*: If there is a prospect of something happening, there is a possibility that it will happen. Someone's prospects are their chances of being successful in the future.
+  - *例句*: Graduates with bilingual and data skills enjoy strong career prospects.（兼具双语与数据技能的毕业生拥有良好的职业前景。）
+  - *搭配*: career / job prospects 职业前景；in prospect 预期中，在望；the prospect of (doing) sth. ……的可能性/前景
+- **perspective** `n.` /pəˈspektɪv/ — 视角，观点，看待问题的角度；透视法
+  - *Collins*: A particular perspective is a particular way of thinking about something, especially one that is influenced by your beliefs or experiences.
+  - *例句*: Living abroad for a year gave him a fresh perspective on his own cultural traditions.（在国外生活一年让他以全新的视角审视自己的文化传统。）
+  - *搭配*: from a ... perspective 从……角度看；put / keep sth. in perspective 客观看待某事；in perspective 正确地，合乎比例地
+- **inspect** `v.` /ɪnˈspekt/ — 检查，视察，审视
+  - *Collins*: If you inspect something, you look at every part of it carefully in order to find out about it or check that it is all right.
+  - *例句*: Safety officers inspect the bridge structure twice a year for signs of corrosion.（安全人员每年两次检查桥梁结构，排查腐蚀迹象。）
+  - *搭配*: inspect sth. for sth. 检查某物是否存在某问题；carry out an inspection 进行检查
+- **retrospect** `n.` /ˈretrəspekt/ — 回顾，回想（常用于固定短语 in retrospect）
+  - *Collins*: When you think about the past in retrospect, you look back on it with the benefit of knowledge you did not have at the time.
+  - *例句*: In retrospect, turning down that rushed contract proved to be the wisest decision.（事后回想起来，拒绝那份仓促的合同被证明是最明智的决定。）
+  - *搭配*: in retrospect 回想起来，事后看来
+
+#### G27 · principal / principle / council / counsel
+> **辨析总纲**：两组同音异形词合并辨析：principal（主要的/校长）vs principle（原则）；council（委员会）vs counsel（忠告/法律顾问）。
+
+- **principal** `adj. / n.` /ˈprɪnsəpl/ — 主要的，首要的；n. 校长，负责人；本金
+  - *Collins*: The principal person or thing in a group is the most important one. A principal is the person in charge of a school or college.
+  - *例句*: Lack of affordable housing remains the principal concern for young urban families.（缺乏可负担住房仍是城市年轻家庭最主要的关切。）
+  - *搭配*: principal reason / cause / concern 主要原因/首要关切；principal and interest 本金与利息
+- **principle** `n.` /ˈprɪnsəpl/ — 原则，原理，准则（仅作名词）
+  - *Collins*: A principle is a general belief that you have about the way you should behave, or a basic scientific rule explaining how something works.
+  - *例句*: The two sides agreed in principle to resume trade talks next spring.（双方原则上同意于明年春季重启贸易谈判。）
+  - *搭配*: in principle 原则上，大体上；on principle 出于原则；stick to / adhere to one's principles 坚持原则
+- **council** `n.` /ˈkaʊnsl/ — 委员会，理事会，市政议会
+  - *Collins*: A council is a group of people who are elected or appointed to govern a town, city, or organization, or to give official advice.
+  - *例句*: The city council approved funding to expand bicycle lanes across downtown.（市议会批准了在市中心扩建自行车道的资金。）
+  - *搭配*: city / student / advisory council 市议会/学生会/顾问委员会；UN Security Council 联合国安理会
+- **counsel** `n. / v.` /ˈkaʊnsl/ — 忠告，建议；法律顾问，辩护律师；v. 劝告，提供心理/专业咨询
+  - *Collins*: Counsel is formal advice given to someone about a problem. As a verb, to counsel someone means to give them professional advice and support.
+  - *例句*: Senior mentors often counsel new teachers on managing diverse classrooms.（资深导师常就如何管理多元化课堂向新教师提供建议。）
+  - *搭配*: seek / offer counsel 寻求/提供忠告；keep one's own counsel 守口如瓶，不露声色；legal counsel 法律顾问
+
+#### G28 · eligible / illegible / negligible / intelligible
+> **辨析总纲**：-ligible / -lligible 高频高难形近词，专四高频考查“有资格的”“字迹难辨的”“微不足道的”与“可理解的”。
+
+- **eligible** `adj.` /ˈelɪdʒəbl/ — 符合条件的，有资格的，合格的
+  - *Collins*: Someone who is eligible to do something is qualified or able to do it, for example because they are the right age or meet the rules.
+  - *例句*: Full-time students maintaining a high grade average are eligible for the scholarship.（保持高绩点的全日制学生有资格申请该奖学金。）
+  - *搭配*: be eligible for sth. 有资格获得某物；be eligible to do sth. 有资格做某事
+- **illegible** `adj.` /ɪˈledʒəbl/ — 字迹模糊的，难以辨认的（反义词 legible）
+  - *Collins*: Writing that is illegible is so unclear or untidy that you cannot read it.
+  - *例句*: The doctor's hurried handwriting on the prescription slip was almost completely illegible.（医生在处方单上匆忙写下的字迹几乎完全无法辨认。）
+  - *搭配*: illegible handwriting / signature 难以辨认的笔迹/签名
+- **negligible** `adj.` /ˈneɡlɪdʒəbl/ — 微不足道的，可忽略不计的
+  - *Collins*: An amount or effect that is negligible is so small that it is not worth considering or worrying about.
+  - *例句*: The price difference between the two shipping options is negligible.（这两种配送方式之间的价格差异微不足道。）
+  - *搭配*: a negligible amount / effect / difference 微不足道的数量/影响/差异
+- **intelligible** `adj.` /ɪnˈtelɪdʒəbl/ — 可理解的，清晰易懂的（反义词 unintelligible）
+  - *Collins*: Something that is intelligible can be understood clearly.
+  - *例句*: Good science journalists make complex genetic research intelligible to non-specialists.（优秀的科学记者能让复杂的基因研究对非专业读者通俗易懂。）
+  - *搭配*: be intelligible to sb. 对某人而言易于理解；mutually intelligible 彼此可听懂的（语言学）
+
+#### G29 · favorable / favorite / desirable / desirous
+> **辨析总纲**：同根形容词辨析：区分“有利的/赞许的”与“最喜爱的”，“值得拥有的”与“渴望的”。
+
+- **favorable** `adj.` /ˈfeɪvərəbl/ — 有利的，顺利的；赞成的，好评的（英式 favourable）
+  - *Collins*: If someone's reaction or opinion is favourable, they approve of something or think it is good. Favourable conditions make it easier for something to succeed.
+  - *例句*: The new novel received overwhelmingly favorable reviews from major literary journals.（这部新小说获得了各大文学期刊压倒性的好评。）
+  - *搭配*: be favorable to / for 对……有利/赞成；favorable conditions / impression / reviews 有利条件/良好印象/好评
+- **favorite** `adj. / n.` /ˈfeɪvərɪt/ — 最喜爱的；n. 特别喜爱的人/物，夺冠热门（英式 favourite）
+  - *Collins*: Your favourite thing or person of a particular type is the one you like most.
+  - *例句*: That quiet corner near the south window has always been my favorite spot to read.（南窗附近那个安静的角落一直是我最喜欢的读书地点。）
+  - *搭配*: a favorite with / among 深受……喜爱；hot / clear favorite 夺冠大热门
+- **desirable** `adj.` /dɪˈzaɪərəbl/ — 令人向往的，值得拥有的，合意的
+  - *Collins*: Something that is desirable is worth having or doing because it is useful, necessary, or popular.
+  - *例句*: Fluency in a second language is a highly desirable qualification for diplomatic posts.（熟练掌握第二语言是外交岗位非常看重的资历。）
+  - *搭配*: it is desirable that... (should) do ……是可取的/理想的（常接虚拟语气）；desirable outcome / quality 理想结果/优良品质
+- **desirous** `adj.` /dɪˈzaɪərəs/ — 渴望的，想得到的（正式，只修饰人，后接 of）
+  - *Collins*: If you are desirous of something, you want it very much.
+  - *例句*: Both parties are desirous of reaching a durable agreement before the summit closes.（双方都渴望在峰会闭幕前达成一项持久协议。）
+  - *搭配*: be desirous of (doing) sth. 渴望得到/做某事
+
+#### G30 · literal / literary / literate / illiterate
+> **辨析总纲**：词根 liter-（文字）派生四词，专四极易混淆“字面的”“文学的”“有读写能力的”与“文盲的”。
+
+- **literal** `adj.` /ˈlɪtərəl/ — 字面上的，逐字的，照字面意义的
+  - *Collins*: The literal sense of a word or phrase is its most basic, factual meaning, without metaphor or exaggeration.
+  - *例句*: A literal translation of an idiom often loses its humour and cultural resonance.（对习语进行直译往往会失去其幽默感与文化共鸣。）
+  - *搭配*: literal meaning / translation 字面意义/直译；in the literal sense 从字面意义上说
+- **literary** `adj.` /ˈlɪtərəri/ — 文学的，文学上的，书面的
+  - *Collins*: Literary means concerned with or connected with the writing, study, or appreciation of literature.
+  - *例句*: The course introduces undergraduates to major schools of twentieth-century literary criticism.（这门课程向本科生介绍二十世纪文学批评的主要流派。）
+  - *搭配*: literary criticism / works / style / device 文学批评/文学作品/文风/修辞手法
+- **literate** `adj.` /ˈlɪtərət/ — 有读写能力的，识字的；精通某领域的
+  - *Collins*: Someone who is literate is able to read and write. If someone is computer-literate or financially literate, they have good basic knowledge in that area.
+  - *例句*: Modern curricula aim to ensure that every graduate is both digitally and media literate.（现代课程体系旨在确保每位毕业生都具备数字素养与媒介素养。）
+  - *搭配*: computer / digitally / financially literate 懂电脑的/具备数字素养的/具备金融常识的
+- **illiterate** `adj. / n.` /ɪˈlɪtərət/ — 文盲的，不识字的；外行的；n. 文盲
+  - *Collins*: Someone who is illiterate does not know how to read or write.
+  - *例句*: Community night schools have helped thousands of previously illiterate adults gain reading skills.（社区夜校帮助数千名原先不识字的成年人掌握了阅读技能。）
+  - *搭配*: functionally illiterate 功能性文盲（无法应付日常读写）；scientifically illiterate 缺乏科学常识的
+
+#### G31 · distinctive / distinguished / distinguishable / extinguish
+> **辨析总纲**：词根 -stingu-（区分/熄灭）同源形近词，高频考查“有特色的”“杰出的”“可辨别的”与“扑灭”。
+
+- **distinctive** `adj.` /dɪˈstɪŋktɪv/ — 独特的，有特色的，与众不同的
+  - *Collins*: A person or thing with a distinctive quality is easy to recognize because that quality is different from other people or things.
+  - *例句*: The region is famous for its distinctive timber-framed architecture.（该地区以其独具特色的木构架建筑而闻名。）
+  - *搭配*: a distinctive style / feature / flavour 独特的风格/特征/风味
+- **distinguished** `adj.` /dɪˈstɪŋɡwɪʃt/ — 杰出的，卓越的，尊贵的
+  - *Collins*: If you describe a person or their work as distinguished, you mean that they have been very successful and are greatly respected.
+  - *例句*: She enjoyed a distinguished forty-year career in comparative constitutional law.（她在比较宪法领域拥有长达四十年的杰出职业生涯。）
+  - *搭配*: a distinguished scholar / career / guest 杰出学者/卓越生涯/尊贵来宾；be distinguished for 因……而著称
+- **distinguishable** `adj.` /dɪˈstɪŋɡwɪʃəbl/ — 可区分的，可辨别的
+  - *Collins*: If one thing is distinguishable from another, it is possible to see or recognize the difference between them.
+  - *例句*: The replica was barely distinguishable from the seventeenth-century original.（这件复制品与十七世纪的原作几乎难以分辨。）
+  - *搭配*: be distinguishable from 可与……区分开来
+- **extinguish** `v.` /ɪkˈstɪŋɡwɪʃ/ — 扑灭，熄灭（火焰）；使破灭（希望）
+  - *Collins*: If you extinguish a fire or a light, you stop it burning or shining. If something extinguishes a feeling or idea, it destroys it.
+  - *例句*: Firefighters worked for three hours to extinguish the blaze at the timber yard.（消防员奋战三小时扑灭了木材厂的大火。）
+  - *搭配*: extinguish a fire / flames / hope 扑灭火灾/火焰/使希望破灭；fire extinguisher 灭火器
+
+#### G32 · assume / consume / presume / resume
+> **辨析总纲**：词根 -sume（拿取），专四极高频动词组，区分“假定/承担”“消耗”“推定/冒昧”与“恢复/重新开始”。
+
+- **assume** `v.` /əˈsjuːm/ — 假定，以为；承担（责任/职务）；呈现（外观）
+  - *Collins*: If you assume that something is true, you imagine that it is true without proof. If you assume responsibility or power, you begin to have it.
+  - *例句*: The newly elected board will assume full responsibility for the budget in January.（新当选的董事会将于一月全面承担预算责任。）
+  - *搭配*: assume responsibility / office / control 承担责任/就职/接管；assuming that 假定……
+- **consume** `v.` /kənˈsjuːm/ — 消耗，耗费；吃喝；烧毁；使充满（情感）
+  - *Collins*: If you consume an amount of fuel, energy, or time, you use it up. To consume food or drink means to eat or drink it.
+  - *例句*: Data centres consume vast amounts of electricity and cooling water every day.（数据中心每天消耗大量电力和冷却水。）
+  - *搭配*: be consumed with (guilt / curiosity / rage) 充满内疚/好奇/愤怒；time-consuming 耗时的
+- **presume** `v.` /prɪˈzjuːm/ — 推定，假定（基于可能性）；冒昧，敢于
+  - *Collins*: If you presume that something is the case, you think that it is the case, although you are not completely certain.
+  - *例句*: Under criminal law, a defendant is presumed innocent until proven guilty.（根据刑法，被告在被证明有罪之前推定无罪。）
+  - *搭配*: presume sb. innocent 推定某人无罪；presume to do sth. 冒昧做某事；presume on / upon 滥用（好意/交情）
+- **resume** `v. / n.` /rɪˈzjuːm/ (v.); /ˈrezjuːmeɪ/ (n.) — 重新开始，恢复（中断的活动）；n. 简历，摘要
+  - *Collins*: If you resume an activity, or if it resumes, it begins again after a pause or interruption.
+  - *例句*: Ferry crossings resumed early Monday morning once the coastal fog lifted.（沿海大雾散去后，渡轮航线于周一清晨恢复通航。）
+  - *搭配*: resume talks / work / normal service 恢复谈判/复工/恢复正常服务
+
+#### G33 · compose / comprise / consist / constitute
+> **辨析总纲**：“组成、构成”专四必考四大核心动词，重点考查主被动语态及介词搭配（be composed of / consist of /comprise）。
+
+- **compose** `v.` /kəmˈpəʊz/ — 组成，构成（多用被动 be composed of）；创作，撰写；使镇静
+  - *Collins*: The things that something is composed of are its parts or members. If you compose a piece of music or a formal letter, you write it.
+  - *例句*: The review panel is composed of five independent scholars from different universities.（评审小组由来自不同高校的五位独立学者组成。）
+  - *搭配*: be composed of 由……组成；compose oneself 使自己镇定下来
+- **comprise** `v.` /kəmˈpraɪz/ — 包含，包括，由……组成（主动即可表“由……组成”，亦可用 be comprised of）
+  - *Collins*: If you say that something comprises or is comprised of a number of things or people, you mean it has them as its parts or members.
+  - *例句*: The anthology comprises thirty short stories translated from twelve languages.（这部选集收录了译自十二种语言的三十篇短篇小说。）
+  - *搭配*: comprise sth. / be comprised of 由……构成，包含……
+- **consist** `v. [vi.]` /kənˈsɪst/ — 由……组成（consist of，绝不用被动）；在于（consist in）
+  - *Collins*: Something that consists of particular things or people is formed from them. To consist in something means to have it as its main or essential feature.
+  - *例句*: True eloquence consists in saying everything that is necessary and nothing more.（真正的雄辩在于言尽所需，不多一字。）
+  - *搭配*: consist of 由……组成（无被动、无进行时）；consist in 在于……；consist with 与……一致
+- **constitute** `v.` /ˈkɒnstɪtjuːt/ — 构成，组成（部分构成整体）；被视为，构成（威胁/犯罪）
+  - *Collins*: If something constitutes a particular thing, it can be regarded as being that thing. The parts that constitute a whole are the things that form it.
+  - *例句*: Repeated failure to disclose conflicts of interest constitutes a serious breach of ethics.（屡次隐瞒利益冲突构成严重的职业道德违规。）
+  - *搭配*: constitute a threat / offence / majority 构成威胁/犯罪/占多数
+
+#### G34 · conceive / deceive / perceive / receive
+> **辨析总纲**：词根 -ceive（抓取/领会），区分“构想/怀孕”“欺骗”“察觉/看待”与“收到/接待”。
+
+- **conceive** `v.` /kənˈsiːv/ — 构想，设想，想象；怀孕
+  - *Collins*: If you cannot conceive of something, you cannot imagine it or believe it. If you conceive a plan or idea, you think of it and work out how it can be done.
+  - *例句*: It is difficult to conceive of modern navigation without satellite positioning.（很难想象没有卫星定位的现代导航会是什么样子。）
+  - *搭配*: conceive of (doing) sth. 设想，想象；conceive a plan / idea 构思计划/想法
+- **deceive** `v.` /dɪˈsiːv/ — 欺骗，蒙蔽，误导
+  - *Collins*: If you deceive someone, you make them believe something that is not true, usually in order to get some advantage for yourself.
+  - *例句*: The brochure was fined for using altered photographs to deceive prospective buyers.（该宣传册因使用篡改过的照片欺骗潜在买家而受到罚款。）
+  - *搭配*: deceive sb. into doing sth. 欺骗某人做某事；deceive oneself 自欺欺人
+- **perceive** `v.` /pəˈsiːv/ — 察觉，感知；将……理解为，看待
+  - *Collins*: If you perceive something, you see, notice, or realize it, especially when it is not obvious. If you perceive someone or something as having a particular quality, that is how you think of them.
+  - *例句*: Many voters perceived the tax reform as favouring large corporations over small shops.（许多选民认为这项税改偏袒大企业而忽视小商户。）
+  - *搭配*: perceive sth./sb. as 把……视为/看作；widely perceived as 普遍被视为
+- **receive** `v.` /rɪˈsiːv/ — 收到，接到；受到（评价/款待）；接待，接见
+  - *Collins*: When you receive something, you get it after someone gives or sends it to you. If a book or film is well received, people like and praise it.
+  - *例句*: Her debut novel was warmly received by both critics and general readers.（她的处女作小说受到评论界和普通读者的热烈欢迎。）
+  - *搭配*: be well / warmly received 广受好评/热烈欢迎；receive treatment / recognition 接受治疗/获得认可
+
+#### G35 · deduce / deduct / conduct / induct
+> **辨析总纲**：词根 -duce / -duct（引导），专四高频考查 deduce（逻辑演绎推断）与 deduct（扣除金额/分数）的混用陷阱。
+
+- **deduce** `v.` /dɪˈdjuːs/ — 推论，演绎，推断（根据已知事实或原理得出结论）
+  - *Collins*: If you deduce something, you reach a conclusion about it using the facts or evidence that you know.
+  - *例句*: From the fossilised pollen grains, botanists deduced that the area was once a lush wetland.（植物学家从花粉化石中推断，该地区曾是一片丰茂的湿地。）
+  - *搭配*: deduce sth. from sth. 从……中推断出……
+- **deduct** `v.` /dɪˈdʌkt/ — 扣除，减去（税款、费用、分数等）
+  - *Collins*: When you deduct an amount from a total, you subtract it from the total.
+  - *例句*: Income tax and pension contributions are automatically deducted from monthly paychecks.（所得税和养老金缴款会自动从每月薪水中扣除。）
+  - *搭配*: deduct sth. from sth. 从……中扣除……；tax-deductible 可抵税的
+- **conduct** `v. / n.` /kənˈdʌkt/ (v.); /ˈkɒndʌkt/ (n.) — 进行，实施（实验/调查）；指挥；传导；n. 行为，举止
+  - *Collins*: When you conduct an activity or task, you organize it and carry it out. Someone's conduct is the way they behave in a particular situation.
+  - *例句*: The institute plans to conduct a longitudinal survey of urban commuting habits.（该研究所计划开展一项关于城市通勤习惯的追踪调查。）
+  - *搭配*: conduct a survey / experiment / interview 进行调查/实验/采访；code of conduct 行为准则
+- **induct** `v.` /ɪnˈdʌkt/ — 正式接纳（成员），使就职；引导，使入门
+  - *Collins*: To induct someone into an organization, group, or job means to formally admit them or introduce them to it.
+  - *例句*: Three pioneering astrophysicists were inducted into the national academy of sciences.（三位开创性天体物理学家正式入选国家科学院。）
+  - *搭配*: induct sb. into (a hall of fame / an organization) 正式接纳某人进入……
+
+#### G36 · altar / alter / alternate / alternative
+> **辨析总纲**：alt- 开头经典四词辨析，区分“祭坛”“改变”“轮流/交替”与“可供替代的/备选方案”。
+
+- **altar** `n.` /ˈɔːltə(r)/ — 祭坛，圣坛
+  - *Collins*: An altar is a holy table in a church or temple where religious ceremonies are performed.
+  - *例句*: Candles flickered softly along the stone altar of the medieval chapel.（中世纪小教堂的石制圣坛旁烛光轻曳。）
+  - *搭配*: lead sb. to the altar 与某人步入婚姻殿堂；sacrifice sth. on the altar of 为……牺牲某物
+- **alter** `v.` /ˈɔːltə(r)/ — 改变，改动，修改（局部调整，不彻底更换）
+  - *Collins*: If something alters or if you alter it, it changes in character, appearance, or structure.
+  - *例句*: Climate shifts have begun to alter seasonal migration patterns across the continent.（气候变化已开始改变整个大陆的季节性迁徙模式。）
+  - *搭配*: alter one's plans / mind / course 改变计划/想法/航向；alter a garment 改衣服尺寸
+- **alternate** `v. / adj. / n.` /ˈɔːltəneɪt/ (v.); /ɔːlˈtɜːnət/ (adj.) — v. 交替，轮流；adj. 交替的，每隔一（天/周）的
+  - *Collins*: When you alternate between two things, you keep doing one then the other. Alternate days or weeks means every second day or week.
+  - *例句*: The volunteers alternate between morning and afternoon shifts throughout the week.（志愿者们整周在早班和午班之间轮换。）
+  - *搭配*: alternate between A and B 在A与B之间交替；on alternate days 每隔一天
+- **alternative** `adj. / n.` /ɔːlˈtɜːnətɪv/ — 可供替代的，另类的；n. 备选方案，替代物
+  - *Collins*: An alternative plan or method is one that you can use if you do not want to use another one.
+  - *例句*: With the main highway flooded, drivers had no alternative but to take the mountain detour.（由于主干道被淹，司机们别无选择，只能绕行山路。）
+  - *搭配*: have no alternative but to do sth. 别无选择只好做某事；an alternative to ……的替代品；alternative energy 替代能源
+
+#### G37 · appreciate / appropriate / approximate / approach
+> **辨析总纲**：appr- 开头高频词组，考查“感激/欣赏/增值”“恰当的/挪用”“近似的”与“接近/方法”。
+
+- **appreciate** `v.` /əˈpriːʃieɪt/ — 感激，欣赏；充分意识到；增值（不及物）
+  - *Collins*: If you appreciate something, you recognize its good qualities or feel grateful for it. If you appreciate a situation, you understand its true nature or importance.
+  - *例句*: We would greatly appreciate it if you could confirm your attendance by Friday.（如蒙在周五前确认出席，我们将不胜感激。）
+  - *搭配*: appreciate doing sth. 感激做某事；I would appreciate it if... 如果……我将非常感激
+- **appropriate** `adj. / v.` /əˈprəʊpriət/ (adj.); /əˈprəʊprieɪt/ (v.) — 恰当的，合适的；v. 拨款；擅用，挪用
+  - *Collins*: Something that is appropriate is suitable or acceptable for a particular situation. As a formal verb, to appropriate money means to set it aside for a specific purpose or take it illegally.
+  - *例句*: Casual sportswear is not considered appropriate attire for a formal diplomatic reception.（休闲运动装不被视为正式外交招待会的得体着装。）
+  - *搭配*: be appropriate for / to 适合于……；appropriate funds for 为……拨款
+- **approximate** `adj. / v.` /əˈprɒksɪmət/ (adj.); /əˈprɒksɪmeɪt/ (v.) — 大约的，近似的；v. 接近于，近似
+  - *Collins*: An approximate number, time, or position is close to the correct one, but is not exact.
+  - *例句*: The guide provided only an approximate estimate of the hiking trail's total elevation gain.（向导只给出了这条徒步路线总爬升高度的大致估算。）
+  - *搭配*: approximate to 接近于，近似于；approximate figure / cost 大致数字/费用
+- **approach** `v. / n.` /əˈprəʊtʃ/ — 接近，临近；接洽；处理；n. 方法，途径（接 to）
+  - *Collins*: When you approach something, you get closer to it. An approach to a problem or task is a particular way of thinking about it or dealing with it.
+  - *例句*: The team adopted an interdisciplinary approach to studying urban heat islands.（团队采用跨学科方法来研究城市热岛效应。）
+  - *搭配*: an approach to (doing) sth. 处理/做某事的方法（介词用 to）；at the approach of 在……临近之际
+
+#### G38 · artificial / superficial / beneficial / official
+> **辨析总纲**：-ficial 结尾高频形容词，重点区分“人造的/做作的”“表面的/肤浅的”“有益的”与“官方的”。
+
+- **artificial** `adj.` /ˌɑːtɪˈfɪʃl/ — 人造的，人工的；做作的，矫揉造作的
+  - *Collins*: Artificial objects, materials, or processes do not occur naturally and are created by human beings. Artificial behaviour is not sincere.
+  - *例句*: The bakery prides itself on using no artificial preservatives or food colouring.（这家面包房以不使用任何人工防腐剂或食用色素为荣。）
+  - *搭配*: artificial intelligence 人工智能；artificial lighting / sweeteners 人工照明/人造甜味剂
+- **superficial** `adj.` /ˌsuːpəˈfɪʃl/ — 表面的，表层的；肤浅的，浅薄的
+  - *Collins*: If you describe someone or their analysis as superficial, you mean they do not think deeply or seriously about things. A superficial wound affects only the surface.
+  - *例句*: A superficial reading of the poem misses its subtle historical allusions.（对这首诗走马观花式的阅读会错过其中微妙的历史典故。）
+  - *搭配*: superficial knowledge / understanding / wound 肤浅的了解/表皮伤
+- **beneficial** `adj.` /ˌbenɪˈfɪʃl/ — 有益的，有利的，有裨益的（常接 to）
+  - *Collins*: Something that is beneficial helps people or improves their lives.
+  - *例句*: Regular brisk walking has been shown to be highly beneficial to cardiovascular health.（规律快走已被证明对心血管健康大有裨益。）
+  - *搭配*: be beneficial to 对……有益；mutually beneficial 互利共赢的
+- **official** `adj. / n.` /əˈfɪʃl/ — 官方的，正式的，公务的；n. 官员，高级职员
+  - *Collins*: Official means approved by the government or by someone in authority.
+  - *例句*: The ministry is expected to issue an official statement later this afternoon.（该部预计将于今天下午晚些时候发布正式声明。）
+  - *搭配*: official announcement / statistics / language 官方公告/统计数据/官方语言
+
+#### G39 · ascent / assent / descent / dissent
+> **辨析总纲**：专四极经典同音/形近四词组：ascent（上升）vs assent（赞同）；descent（下降/血统）vs dissent（异议）。
+
+- **ascent** `n.` /əˈsent/ — 上升，攀登；晋升，发迹
+  - *Collins*: An ascent is an upward journey, especially when climbing a mountain, or a rise to a more important position.
+  - *例句*: The climbers began their final ascent to the ridge before sunrise.（登山队员们在日出前开始向山脊发起最后攀登。）
+  - *搭配*: make an ascent of 攀登……；a rapid ascent to power 迅速掌权
+- **assent** `n. / v.` /əˈsent/ — 同意，赞成，批准（正式）；v. 同意（接 to）
+  - *Collins*: Assent is official agreement to a suggestion, request, or plan.
+  - *例句*: She nodded in quiet assent when the chair proposed adjourning the session.（主席提议休会时，她轻轻点头表示赞同。）
+  - *搭配*: give / nod one's assent to 同意/点头赞成；assent to a proposal 赞同提议
+- **descent** `n.` /dɪˈsent/ — 下降，下坡；血统，世系；沦落
+  - *Collins*: A descent is a movement from a higher to a lower level. Someone's descent is their family origin or nationality.
+  - *例句*: The aircraft began its gradual descent toward the coastal runway.（飞机开始缓缓下降，朝沿海跑道飞去。）
+  - *搭配*: of ... descent 具有……血统；a steep descent 陡坡下降
+- **dissent** `n. / v.` /dɪˈsent/ — 异议，不同意见；v. 持异议（接 from）
+  - *Collins*: Dissent is strong disagreement or dissatisfaction with a decision or opinion, especially one supported by most people or by people in authority.
+  - *例句*: Healthy academic communities welcome reasoned dissent rather than blind consensus.（健康的学术共同体欢迎有理有据的异议，而非盲目共识。）
+  - *搭配*: voice / express dissent 表达异议；dissent from 对……持不同意见
+
+#### G40 · collision / collusion / illusion / delusion
+> **辨析总纲**：-lision / -lusion 词尾高频辨析：区分“碰撞/冲突”“暗中勾结”“错觉/幻想”与“妄想/痴心妄想”。
+
+- **collision** `n.` /kəˈlɪʒn/ — 碰撞，相撞；（利益/观点的）冲突
+  - *Collins*: A collision occurs when a moving object crashes into something. A collision of ideas or interests is a strong disagreement between them.
+  - *例句*: Dense fog on the expressway triggered a multi-vehicle collision during the morning rush.（高速公路上的浓雾在早高峰期间引发了多车相撞事故。）
+  - *搭配*: come into collision with 与……相撞/发生冲突；on a collision course 处于必然冲突的轨道上
+- **collusion** `n.` /kəˈluːʒn/ — 勾结，串通，共谋（尤指非法或暗中合谋）
+  - *Collins*: Collusion is secret or illegal cooperation between people in order to deceive or cheat others.
+  - *例句*: Antitrust regulators opened an inquiry into alleged price collusion among fuel suppliers.（反垄断监管机构就燃油供应商涉嫌合谋定价展开调查。）
+  - *搭配*: in collusion with 与……串通/勾结
+- **illusion** `n.` /ɪˈluːʒn/ — 错觉，幻觉；不切实际的幻想
+  - *Collins*: An illusion is a false idea or belief, or something that appears to exist or be a particular thing when it does not.
+  - *例句*: Floor-to-ceiling mirrors give the narrow gallery an illusion of spaciousness.（落地镜让这条狭长的画廊产生宽敞的空间错觉。）
+  - *搭配*: optical illusion 视错觉；be under the illusion that 错以为……；have no illusions about 对……不抱幻想
+- **delusion** `n.` /dɪˈluːʒn/ — 妄想，错觉，自欺（程度比 illusion 更深，常指固执的错误信念）
+  - *Collins*: A delusion is a false idea, especially one that is strongly held despite clear evidence to the contrary.
+  - *例句*: Believing that quick shortcuts can replace years of language practice is a dangerous delusion.（以为捷径可以取代多年语言积累是一种危险的妄想。）
+  - *搭配*: delusions of grandeur 妄自尊大，夸大妄想；labour under a delusion 陷入错觉
+
+#### G41 · contagious / contiguous / contingent / contentious
+> **辨析总纲**：专四高阶 con- 开头形近形容词组，区分“传染性的”“邻接的”“视情况而定的”与“有争议的”。
+
+- **contagious** `adj.` /kənˈteɪdʒəs/ — 接触传染的；（情绪/笑声）有感染力的
+  - *Collins*: A disease that is contagious can be caught by touching people or things that are infected with it. A contagious feeling or laugh spreads quickly from one person to another.
+  - *例句*: Her quiet enthusiasm for field linguistics proved contagious among the freshmen.（她对田野语言学沉静的热情在大一新生中极具感染力。）
+  - *搭配*: a contagious disease / smile / enthusiasm 传染病/有感染力的微笑/热情
+- **contiguous** `adj.` /kənˈtɪɡjuəs/ — 邻接的，毗连的，接壤的（常接 to / with）
+  - *Collins*: Two things that are contiguous are next to each other or touch each other along a boundary.
+  - *例句*: The wildlife corridor links three contiguous nature reserves across the valley.（这条野生动物廊道连接了山谷中三座彼此毗邻的自然保护区。）
+  - *搭配*: be contiguous to / with 与……毗邻/接壤
+- **contingent** `adj. / n.` /kənˈtɪndʒənt/ — 视……而定的，取决于……的（接 on/upon）；n. 代表团，分遣队
+  - *Collins*: If something is contingent on something else, it depends on it in order to happen or exist.
+  - *例句*: Final approval of the grant is contingent upon submitting an ethics clearance certificate.（资助的最终批准取决于是否提交伦理审查证明。）
+  - *搭配*: be contingent on / upon 取决于……，视……而定
+- **contentious** `adj.` /kənˈtenʃəs/ — 有争议的，引起争论的；好争辩的
+  - *Collins*: A contentious issue causes a lot of disagreement or argument.
+  - *例句*: Congestion pricing remains one of the most contentious items on the city's transport agenda.（拥堵费仍是该市交通议程中最具争议的议题之一。）
+  - *搭配*: a contentious issue / topic / decision 有争议的议题/话题/决定
+
+#### G42 · credible / creditable / credulous / incredible
+> **辨析总纲**：词根 cred-（相信），专四超高频辨析：credible（可信的）vs creditable（值得称赞的）vs credulous（轻信的）。
+
+- **credible** `adj.` /ˈkredəbl/ — 可信的，可靠的（证据、解释、证人）
+  - *Collins*: Credible means able to be trusted or believed.
+  - *例句*: Without credible corroborating evidence, the rumour quickly faded from the headlines.（由于缺乏可信的佐证，这则谣言很快从头条新闻中销声匿迹。）
+  - *搭配*: a credible witness / source / explanation / threat 可信的证人/消息源/解释/威胁
+- **creditable** `adj.` /ˈkredɪtəbl/ — 值得称赞的，可嘉的，相当不错的（常修饰表现、成绩）
+  - *Collins*: A creditable effort or achievement is good enough to deserve praise and respect, even if it is not the very best.
+  - *例句*: Given the tight rehearsal schedule, the student drama troupe gave a highly creditable performance.（考虑到排练时间紧张，学生话剧团献上了一场非常值得称赞的演出。）
+  - *搭配*: a creditable performance / effort / achievement 值得称赞的表现/努力/成绩
+- **credulous** `adj.` /ˈkredʒələs/ — 轻信的，易受骗的（贬义，同 gullible）
+  - *Collins*: If you describe someone as credulous, you mean they are too ready to believe what people tell them and are easily deceived.
+  - *例句*: Online scams often prey on credulous shoppers lured by unrealistic discounts.（网络骗局常常瞄准被不切实际的折扣所吸引的轻信消费者。）
+  - *搭配*: credulous consumers / audience 轻信的消费者/听众
+- **incredible** `adj.` /ɪnˈkredəbl/ — 难以置信的，不可思议的；极好的，惊人的
+  - *Collins*: If you describe something as incredible, you mean it is very difficult to believe, or it is extremely impressive.
+  - *例句*: The archivist displayed incredible patience while piecing together hundreds of torn letters.（档案员在拼接数百封破碎信件时展现出了惊人的耐心。）
+  - *搭配*: find it incredible that 觉得……难以置信
+
+#### G43 · cite / site / sight / insight
+> **辨析总纲**：同音与形近高频四词，区分“引用/传唤”“地点/网站”“视力/景象”与“洞察力”。
+
+- **cite** `v.` /saɪt/ — 引用，引证；举出（例子/理由）；表彰，传唤
+  - *Collins*: If you cite something, you quote it or mention it, especially as an example or proof of what you are saying.
+  - *例句*: The author cited three landmark court rulings to support her constitutional argument.（作者引用了三项具有里程碑意义的法院裁决来支持她的宪法论点。）
+  - *搭配*: cite sth. as an example / reason 援引某事作为例证/理由；widely cited 被广泛引用
+- **site** `n. / v.` /saɪt/ — 地点，遗址，工地；网站；v. 使坐落于
+  - *Collins*: A site is a piece of ground that is used for a particular purpose or where a particular thing happened.
+  - *例句*: Archaeologists uncovered bronze vessels near the site of an ancient river crossing.（考古学家在一处古渡口遗址附近出土了青铜器皿。）
+  - *搭配*: construction / heritage / archaeological site 施工工地/遗产地/考古遗址；on site 在现场
+- **sight** `n. / v.` /saɪt/ — 视力，视觉；视野；景象，名胜；v. 发现，看见
+  - *Collins*: Sight is the ability to see. A sight is something that you see, especially something impressive or unusual.
+  - *例句*: We must never lose sight of the core objective while refining technical details.（在打磨技术细节时，我们绝不能忽视核心目标。）
+  - *搭配*: lose sight of 忽略，看不见；catch sight of 瞥见；at first sight 乍一看；in sight 在望，看得见
+- **insight** `n.` /ˈɪnsaɪt/ — 洞察力，深刻见解，领悟（常接 into）
+  - *Collins*: If you gain insight or an insight into a complex situation or problem, you gain an accurate and deep understanding of it.
+  - *例句*: Diaries from ordinary citizens offer invaluable insight into daily life during the era.（普通市民的日记为人们深入了解那个时代的日常生活提供了宝贵视角。）
+  - *搭配*: gain / provide insight into 深入了解/提供对……的洞察
+
+#### G44 · emerge / immerse / merge / submerge
+> **辨析总纲**：词根 -merg- / -mers-（沉没、浮现），考查“浮现/显露”“沉浸/浸入”“合并”与“淹没/潜入水下”。
+
+- **emerge** `v. [vi.]` /ɪˈmɜːdʒ/ — 浮现，出现；（事实）显露；摆脱（困境）
+  - *Collins*: To emerge means to come out from an enclosed or dark space such as a room or a vehicle, or to become known after being hidden.
+  - *例句*: New evidence emerged during the inquiry that contradicted the official timeline.（调查期间出现了与官方时间线相矛盾的新证据。）
+  - *搭配*: emerge from 从……中出现/摆脱；emerge as 作为……崭露头角；emerging markets 新兴市场
+- **immerse** `v. [vt.]` /ɪˈmɜːs/ — 使浸没；使沉浸于，使专心于（常接 in）
+  - *Collins*: If you immerse yourself in something that you are doing, you become completely involved in it. To immerse an object in liquid means to put it completely under the surface.
+  - *例句*: Spending a semester in Kyoto allowed him to immerse himself in classical Japanese literature.（在京都交换一学期使他得以全身心沉浸于日本古典文学之中。）
+  - *搭配*: immerse oneself in / be immersed in 沉浸于，专心致志于
+- **merge** `v.` /mɜːdʒ/ — 合并，并入；融入，渐渐消失于
+  - *Collins*: If two organizations, groups, or things merge, or if you merge them, they combine to form a single one.
+  - *例句*: The two regional airlines announced plans to merge into a single carrier next year.（两家区域航空公司宣布计划于明年合并为一家承运商。）
+  - *搭配*: merge with 与……合并；merge into 融入，并入
+- **submerge** `v.` /səbˈmɜːdʒ/ — 淹没，浸没；潜入水中；掩盖（情感/记忆）
+  - *Collins*: If something submerges or if you submerge it, it goes completely under the surface of water or another liquid.
+  - *例句*: Rising tidal surges temporarily submerged the low-lying coastal road.（上涨的风暴潮暂时淹没了低洼的沿海公路。）
+  - *搭配*: be submerged in / under 被淹没在……之下
+
+#### G45 · exhaustive / exhausted / exhausting / exclusive
+> **辨析总纲**：专四经典词义陷阱：exhaustive 并非“令人疲惫的”，而是“详尽的、彻底的”；并与 exclusive（排他的/独家的）辨析。
+
+- **exhaustive** `adj.` /ɪɡˈzɔːstɪv/ — 详尽的，彻底的，无遗漏的（专四高频考点）
+  - *Collins*: If you describe a study, search, or list as exhaustive, you mean that it is very thorough and complete.
+  - *例句*: The bibliography is useful for undergraduates, though it is by no means exhaustive.（这份参考书目对本科生很有帮助，但远非详尽无遗。）
+  - *搭配*: an exhaustive study / search / list / analysis 详尽的研究/彻底搜查/完整清单/深入分析
+- **exhausted** `adj.` /ɪɡˈzɔːstɪd/ — 筋疲力尽的；耗尽的，枯竭的
+  - *Collins*: If you are exhausted, you are so tired that you have no energy left. If a supply of something is exhausted, it has been completely used up.
+  - *例句*: After twelve hours of non-stop rescue work, the volunteers were completely exhausted.（连续十二小时不间断搜救后，志愿者们已筋疲力尽。）
+  - *搭配*: physically / mentally exhausted 身心俱疲；exhausted resources 枯竭的资源
+- **exhausting** `adj.` /ɪɡˈzɔːstɪŋ/ — 令人筋疲力尽的，使人精疲力竭的（修饰事物）
+  - *Collins*: An exhausting activity or journey makes you feel extremely tired.
+  - *例句*: Preparing simultaneous interpretation for a three-day summit can be mentally exhausting.（为期三天的峰会同声传译准备工作非常消耗精力。）
+  - *搭配*: an exhausting schedule / journey / process 令人精疲力竭的日程/旅程/过程
+- **exclusive** `adj. / n.` /ɪkˈskluːsɪv/ — 独家的，专有的；高档排外的；不包括……的（exclusive of）
+  - *Collins*: If something is exclusive to a particular person or group, only they are allowed to have or use it.
+  - *例句*: The quoted hotel rate is exclusive of local service taxes and breakfast.（酒店报价不含当地服务税和早餐。）
+  - *搭配*: exclusive of 不包括……；mutually exclusive 互相排斥的；an exclusive interview / right 独家专访/专有权
+
+#### G46 · flammable / inflammable / inflammatory / nonflammable
+> **辨析总纲**：专四著名否定前缀陷阱：inflammable 中的 in- 不表否定，与 flammable 同义均指“易燃的”！
+
+- **flammable** `adj.` /ˈflæməbl/ — 易燃的，可燃的（安全标识首选词）
+  - *Collins*: A flammable substance or material catches fire and burns very easily.
+  - *例句*: All flammable solvents must be stored in a ventilated metal cabinet away from heat.（所有易燃溶剂都必须存放在远离热源的通风金属柜中。）
+  - *搭配*: highly flammable 高度易燃的；flammable liquid / gas 易燃液体/气体
+- **inflammable** `adj.` /ɪnˈflæməbl/ — 易燃的（与 flammable 同义，切忌误解为“不易燃”）；易激怒的
+  - *Collins*: An inflammable substance catches fire and burns very easily. Note that inflammable has the same meaning as flammable, not the opposite.
+  - *例句*: Warning labels on older chemical drums often use the term inflammable.（较旧化工桶上的警示标签常常使用 inflammable 一词表示易燃。）
+  - *搭配*: inflammable materials 易燃物
+- **inflammatory** `adj.` /ɪnˈflæmətri/ — 煽动性的，激怒人心的；发炎的，炎症性的（医学）
+  - *Collins*: If you accuse someone of making an inflammatory speech or remark, you mean it is intended to make people angry or violent. In medicine, inflammatory means causing or relating to swelling and pain.
+  - *例句*: The moderator intervened swiftly to curb inflammatory remarks during the live debate.（主持人迅速介入，制止了现场辩论中的煽动性言论。）
+  - *搭配*: inflammatory rhetoric / speech 煽动性言辞/演讲；anti-inflammatory drug 消炎药
+- **nonflammable** `adj.` /ˌnɒnˈflæməbl/ — 不易燃的，阻燃的（flammable 的真正反义词）
+  - *Collins*: Something that is nonflammable does not catch fire or burn easily.
+  - *例句*: Public theatre curtains are required by fire code to be made of nonflammable fabric.（根据消防规范，公共剧院幕布必须采用阻燃织物制成。）
+  - *搭配*: nonflammable material / gas 不燃材料/不可燃气体
+
+#### G47 · initial / initiate / initiative / intrinsic
+> **辨析总纲**：in- 开头高频学术词组，重点区分“最初的”“发起/启蒙”“主动权/倡议”与“固有的、内在的”。
+
+- **initial** `adj. / n.` /ɪˈnɪʃl/ — 最初的，开始的；n. 姓名首字母
+  - *Collins*: You use initial to describe something that happens at the beginning of a process.
+  - *例句*: Despite initial scepticism, the pilot transit programme attracted strong commuter support.（尽管最初遭到质疑，这项公交试点项目仍赢得了通勤者的热烈支持。）
+  - *搭配*: initial stage / reaction / investment 初始阶段/最初反应/初期投资
+- **initiate** `v. / n.` /ɪˈnɪʃieɪt/ (v.); /ɪˈnɪʃiət/ (n.) — 开始，发起，启动；使初步了解（initiate sb. into）
+  - *Collins*: If you initiate something, you start it or cause it to begin. To initiate someone into a group or skill means to introduce them to it.
+  - *例句*: The two faculties jointly initiated a bilingual translation workshop last autumn.（两个学院去年秋天联合发起了双语翻译工作坊。）
+  - *搭配*: initiate a programme / reform / dialogue 启动项目/发起改革/开启对话；initiate sb. into 使某人入门/初步了解
+- **initiative** `n.` /ɪˈnɪʃətɪv/ — 主动性，首创精神；主动权；倡议，新举措
+  - *Collins*: An initiative is an important new plan or action designed to solve a problem. If you have initiative, you are able to decide what to do next without waiting to be told.
+  - *例句*: She took the initiative to organize peer review sessions before the thesis deadline.（在论文截止日期前，她主动发起了同伴互评讨论会。）
+  - *搭配*: take the initiative (to do sth.) 采取主动，带头做某事；on one's own initiative 主动地，自发地；a green / peace initiative 绿色倡议/和平倡议
+- **intrinsic** `adj.` /ɪnˈtrɪnzɪk/ — 固有的，内在的，本质的（反义词 extrinsic）
+  - *Collins*: If something has intrinsic value or an intrinsic quality, that value or quality is an essential part of its basic nature.
+  - *例句*: Educators argue that curiosity has intrinsic worth beyond measurable exam scores.（教育工作者认为，好奇心本身具有超越可量化考分的内在价值。）
+  - *搭配*: intrinsic value / motivation / quality 内在价值/内在动机/固有特质；be intrinsic to 是……所固有的
+
+#### G48 · intense / intensive / intent / intentional
+> **辨析总纲**：专四超高频辨析：intense（强烈的、剧烈的）vs intensive（密集的、集约的、精读的）vs intent（专注的/意图）。
+
+- **intense** `adj.` /ɪnˈtens/ — 强烈的，剧烈的（感情、光线、竞争、疼痛）；严肃紧张的
+  - *Collins*: Intense is used to describe something that is very great or extreme in strength or degree.
+  - *例句*: The proposal came under intense scrutiny from both economists and environmental groups.（这项提案受到了经济学家和环保组织的严密审视。）
+  - *搭配*: intense heat / pressure / competition / scrutiny 酷热/巨大压力/激烈竞争/严密审查
+- **intensive** `adj.` /ɪnˈtensɪv/ — 密集的，集中的，精深的（短期高强度投入）；集约的
+  - *Collins*: Intensive activity involves concentrating a lot of effort, time, or resources on one particular task in order to achieve a lot in a short period.
+  - *例句*: Before departing abroad, diplomats complete a six-week intensive language course.（赴任海外前，外交官们要完成为期六周的强化语言课程。）
+  - *搭配*: intensive reading / course / care 精读/强化班/重症监护（ICU）；labour-intensive / capital-intensive 劳动密集型/资本密集型
+- **intent** `adj. / n.` /ɪnˈtent/ — 专注的，一心想做某事的（intent on）；n. 意图，目的
+  - *Collins*: If you are intent on doing something, you are eager and determined to do it. Intent is also a formal word for intention.
+  - *例句*: The start-up seems intent on expanding into Southeast Asia before year-end.（这家初创公司似乎一心想在年底前拓展至东南亚市场。）
+  - *搭配*: be intent on / upon (doing) sth. 一心想做某事，专注于；to all intents and purposes 实际上，在所有重要方面
+- **intentional** `adj.` /ɪnˈtenʃənl/ — 故意的，有意的，蓄意的（反义词 accidental / unintentional）
+  - *Collins*: If something is intentional, it is planned and done deliberately rather than by accident.
+  - *例句*: The pause at the end of the stanza was clearly intentional, heightening the emotional tension.（诗节末尾的停顿显然是有意为之，增强了情感张力。）
+  - *搭配*: an intentional omission / act 故意遗漏/蓄意行为
+
+#### G49 · liable / reliable / viable / vulnerable
+> **辨析总纲**：-able 高频学术形容词，专四常考 liable to（易于/可能）vs liable for（负有法律责任）以及 viable（可行的）与 vulnerable（脆弱的）。
+
+- **liable** `adj.` /ˈlaɪəbl/ — 易于……的，可能……的（liable to）；负有法律责任的（liable for）
+  - *Collins*: If someone or something is liable to do something, it is very likely to happen. If you are legally liable for something, you are responsible for paying for damage or obeying a law.
+  - *例句*: Low-lying coastal districts are particularly liable to flooding during autumn typhoons.（低洼沿海地区在秋季台风期间特别容易发生洪涝。）
+  - *搭配*: be liable to do sth. / to sth. 易于……，可能遭受……；be liable for 对……负有法律责任
+- **reliable** `adj.` /rɪˈlaɪəbl/ — 可靠的，可信赖的，稳妥的
+  - *Collins*: People or things that are reliable can be trusted to work well or to behave in the way that you want them to.
+  - *例句*: Peer-reviewed journals remain one of the most reliable sources of empirical data.（同行评审期刊仍是实证数据最可靠的来源之一。）
+  - *搭配*: a reliable source / witness / indicator 可靠的消息源/证人/指标
+- **viable** `adj.` /ˈvaɪəbl/ — 切实可行的，能存活的，有经济可行性的
+  - *Collins*: Something that is viable is capable of working successfully and continuing to exist.
+  - *例句*: Improved battery storage has made solar power an economically viable option for remote towns.（电池储能技术的进步使太阳能成为偏远城镇在经济上切实可行的选择。）
+  - *搭配*: a viable alternative / option / solution 切实可行的替代方案/选择/办法；economically viable 经济上可行的
+- **vulnerable** `adj.` /ˈvʌlnərəbl/ — 脆弱的，易受攻击的，易受伤害的（常接 to）
+  - *Collins*: Someone or something that is vulnerable is weak and without protection, with the result that they are easily hurt physically or emotionally.
+  - *例句*: Outdated hospital networks are especially vulnerable to ransomware attacks.（老旧的医院网络尤其容易遭受勒索软件攻击。）
+  - *搭配*: be vulnerable to 易受……侵害/攻击；vulnerable groups 弱势群体
+
+#### G50 · persecute / prosecute / execute / pursue
+> **辨析总纲**：词根 -secute / -sue（跟随），专四超高频辨析 persecute（迫害）与 prosecute（起诉）的一字之差。
+
+- **persecute** `v.` /ˈpɜːsɪkjuːt/ — 迫害，虐待（因宗教、政治或种族原因）；不断困扰
+  - *Collins*: If someone is persecuted, they are treated cruelly and unfairly over a period of time, especially because of their race, religion, or political beliefs.
+  - *例句*: The treaty guaranteed asylum to scholars persecuted for their dissenting writings.（该条约为因发表异见著作而遭受迫害的学者提供庇护。）
+  - *搭配*: persecute sb. for sth. 因某事迫害某人；religious / political persecution 宗教/政治迫害
+- **prosecute** `v.` /ˈprɒsɪkjuːt/ — （依法）起诉，检控；继续进行（正式）
+  - *Collins*: If the authorities prosecute someone, they officially charge them with a crime and try to prove in a court of law that they are guilty.
+  - *例句*: Trespassers who damage protected archaeological sites will be prosecuted to the full extent of the law.（破坏受保护考古遗址的擅入者将依法受到起诉。）
+  - *搭配*: prosecute sb. for (a crime) 因某罪起诉某人；trespassers will be prosecuted 擅入者将被起诉
+- **execute** `v.` /ˈeksɪkjuːt/ — 执行，实施（计划/命令/遗嘱）；处决
+  - *Collins*: To execute a plan, order, or difficult action means to carry it out carefully. To execute someone means to kill them as a legal punishment.
+  - *例句*: Even a brilliant strategy fails if the team lacks the discipline to execute it consistently.（即便战略再高明，若团队缺乏一贯执行的纪律也会落空。）
+  - *搭配*: execute a plan / order / will / manoeuvre 执行计划/命令/遗嘱/完成高难度动作
+- **pursue** `v.` /pəˈsjuː/ — 追求（目标/事业）；追捕；继续探讨（话题）
+  - *Collins*: If you pursue an activity, interest, or plan, you carry it out or follow it over a period of time. If you pursue a person or vehicle, you follow them to try to catch them.
+  - *例句*: After graduation, she decided to pursue a master's degree in computational linguistics.（毕业后，她决定攻读计算语言学硕士学位。）
+  - *搭配*: pursue a career / degree / goal / policy 追求事业/攻读学位/追求目标/推行政策；in pursuit of 追求……
+
+### 第二篇：高频近义词辨析（Synonyms · Group 51–100）
+
+聚焦语义相近但搭配对象、感情色彩、及物性或语体正式度各异的 50 组专四选择题核心词汇。
+
+#### G51 · equipment / facility / appliance / apparatus
+> **辨析总纲**：近义范畴：设备、设施与器具。专四常结合单复数可数性及使用场景（家电/实验仪器/公共设施）设题。
+
+- **equipment** `n. [U]` /ɪˈkwɪpmənt/ — 设备，装备，器材（不可数，泛指某项活动所需整套用具）
+  - *Collins*: Equipment consists of the things which are used for a particular purpose, for example a hobby or job.
+  - *例句*: The mountaineers carefully checked all their climbing equipment before dawn.（登山队员们在黎明前仔细检查了所有登山装备。）
+  - *搭配*: a piece of equipment 一件设备；office / medical / protective equipment 办公/医疗/防护设备
+- **facility** `n. [C]` /fəˈsɪləti/ — （常用复数）设施，场所；便利条件；才能
+  - *Collins*: Facilities are buildings, pieces of equipment, or services that are provided for a particular purpose.
+  - *例句*: The campus boasts modern sports facilities, including an indoor swimming pool.（校园拥有现代化的体育设施，包括一座室内游泳池。）
+  - *搭配*: public / medical / recreational facilities 公共/医疗/娱乐设施；have a facility for 擅长，有……的天赋
+- **appliance** `n. [C]` /əˈplaɪəns/ — 家用电器，器具（尤指电动或燃气家用设备）
+  - *Collins*: An appliance is a device or machine in your home that you use to do a job such as cleaning or cooking.
+  - *例句*: Energy-efficient household appliances can noticeably lower monthly electricity bills.（节能家用电器能够明显降低每月的电费支出。）
+  - *搭配*: household / electrical / kitchen appliances 家用/电动/厨房电器
+- **apparatus** `n. [U/C]` /ˌæpəˈreɪtəs/ — 仪器，装置（尤指科研、医疗或体操用）；机构，体系
+  - *Collins*: The apparatus of an organization or system is its structure and method of operation. Apparatus also refers to the tools or machines used for a scientific, medical, or technical task.
+  - *例句*: Firefighters wore breathing apparatus before entering the smoke-filled warehouse.（消防员戴上呼吸器后才进入浓烟弥漫的仓库。）
+  - *搭配*: laboratory / scientific apparatus 实验/科学仪器；breathing apparatus 呼吸器；state apparatus 国家机器
+
+#### G52 · alleviate / mitigate / diminish / dwindle
+> **辨析总纲**：近义范畴：减轻、缓解与减少。注意及物/不及物属性以及搭配对象（痛苦/风险/规模/存量）。
+
+- **alleviate** `v.` /əˈliːvieɪt/ — 减轻，缓和（痛苦、贫困、压力等，多指暂时或部分缓解）
+  - *Collins*: If you alleviate pain, suffering, or an unpleasant condition, you make it less intense or severe.
+  - *例句*: Expanding public transit is expected to alleviate traffic congestion in the city centre.（扩建公共交通预计将缓解市中心的交通拥堵。）
+  - *搭配*: alleviate pain / poverty / suffering / congestion 缓解疼痛/贫困/痛苦/拥堵
+- **mitigate** `v.` /ˈmɪtɪɡeɪt/ — 减轻，缓和（危害、风险、罪行严重性等，较正式）
+  - *Collins*: To mitigate something means to make it less unpleasant, serious, or painful.
+  - *例句*: Coastal wetlands help mitigate the destructive impact of seasonal storms.（沿海湿地有助于减轻季节性风暴的破坏性影响。）
+  - *搭配*: mitigate risks / damage / impact / effects 降低风险/减轻损害/缓和影响；mitigating circumstances 情有可原的情况
+- **diminish** `v.` /dɪˈmɪnɪʃ/ — 减少，减弱；贬低（可及物亦可不及物）
+  - *Collins*: When something diminishes, or when something diminishes it, it becomes reduced in size, importance, or intensity.
+  - *例句*: Public confidence in the institution began to diminish after repeated scandals.（屡次爆出丑闻后，公众对该机构的信心开始下降。）
+  - *搭配*: diminishing returns 收益递减；diminish the importance / value of 削弱……的重要性/价值
+- **dwindle** `v.` /ˈdwɪndl/ — 逐渐减少，日渐萎缩（不及物，强调缓慢缩减至极少）
+  - *Collins*: If something dwindles, it becomes smaller, weaker, or less in number.
+  - *例句*: As local industries closed, the town's population dwindled to fewer than two thousand.（随着当地产业关闭，这座小镇的人口逐渐减少到不足两千人。）
+  - *搭配*: dwindle away 逐渐消失；dwindle to (a small number) 锐减至……；dwindling resources / supplies 日益枯竭的资源
+
+#### G53 · abandon / desert / discard / forsake
+> **辨析总纲**：近义范畴：放弃、抛弃与丢弃。重点区分对象（计划/职责/废旧物品/信仰伴侣）及感情色彩。
+
+- **abandon** `v.` /əˈbændən/ — 放弃（计划/希望）；遗弃（人/地）；沉溺于
+  - *Collins*: If you abandon a place, thing, or person, you leave them permanently or for a long time, especially when you should not. If you abandon an activity or piece of work, you stop doing it before it is finished.
+  - *例句*: Severe snowstorms forced the expedition to abandon its attempt to reach the summit.（暴风雪迫使探险队放弃了登顶的尝试。）
+  - *搭配*: abandon hope / a plan / a project 放弃希望/计划/项目；abandon oneself to 沉溺于，纵情于
+- **desert** `v.` /dɪˈzɜːt/ — 遗弃，抛弃（含背弃职责或义务之意）；开小差；离去
+  - *Collins*: If someone deserts you, they go away and leave you, and no longer help or support you. If people desert a place, they leave it so that it becomes empty.
+  - *例句*: His courage seemed to desert him the moment he stepped onto the stage.（一踏上舞台，他的勇气似乎瞬间消失殆尽。）
+  - *搭配*: desert one's post / family 擅离职守/遗弃家庭；deserted streets 空无一人的街道
+- **discard** `v.` /dɪsˈkɑːd/ — 丢弃，抛弃（无用或过时的物品、旧观念等）
+  - *Collins*: If you discard something, you get rid of it because you no longer want it or need it.
+  - *例句*: Scientists had to discard the old hypothesis once new experimental data emerged.（新的实验数据出现后，科学家们不得不摒弃旧假说。）
+  - *搭配*: discard old beliefs / habits / packaging 摒弃旧观念/旧习惯/丢弃包装
+- **forsake** `v.` /fəˈseɪk/ — 抛弃，背弃，摒弃（书面语，指放弃珍爱或长期坚持之物）
+  - *Collins*: If you forsake someone, you leave them when you should have stayed, or you stop helping them. If you forsake something, you stop doing or having it.
+  - *例句*: He chose to forsake a lucrative corporate career to teach in a rural school.（他选择放弃高薪的企业职涯，前往乡村学校任教。）
+  - *搭配*: forsake one's principles / friends / career 背弃原则/朋友/放弃事业（过去式 forsook，过去分词 forsaken）
+
+#### G54 · evoke / provoke / elicit / kindle
+> **辨析总纲**：近义范畴：唤起、引发与点燃。注意情感极性（provoke 多含负面挑衅）及语境（evoke 唤起记忆，elicit 引出回应，kindle 点燃热情）。
+
+- **evoke** `v.` /ɪˈvəʊk/ — 唤起，引起（记忆、画面、共鸣或强烈情感）
+  - *Collins*: To evoke a particular memory, idea, emotion, or response means to cause it to occur in someone's mind.
+  - *例句*: The scent of pine needles vividly evoked memories of her summer holidays in the mountains.（松针的清香生动地唤起了她在山中度过暑假的记忆。）
+  - *搭配*: evoke memories / feelings / sympathy / admiration 唤起回忆/情感/同情/敬佩
+- **provoke** `v.` /prəˈvəʊk/ — 激怒，挑衅；引发，激起（争议、强烈反应）
+  - *Collins*: If you provoke someone, you deliberately annoy them and try to make them behave aggressively. If something provokes a reaction, it causes it.
+  - *例句*: The minister's offhand remark provoked a heated debate across social media.（部长随口说的一句话在社交媒体上引发了激烈争论。）
+  - *搭配*: provoke a debate / protest / reaction 引发争论/抗议/反应；provoke sb. into doing sth. 激怒某人做某事
+- **elicit** `v.` /ɪˈlɪsɪt/ — 引出，探出，诱出（信息、回答、笑声或反应）
+  - *Collins*: If you elicit a response or a reaction, you do or say something which makes other people respond or react.
+  - *例句*: The reporter's persistent questioning finally elicited a candid admission from the official.（记者锲而不舍的追问最终促使这位官员坦率承认了事实。）
+  - *搭配*: elicit a response / reply / information / laughter 引出回应/答复/信息/笑声
+- **kindle** `v.` /ˈkɪndl/ — 点燃（火）；激起，燃起（兴趣、希望、热情）
+  - *Collins*: If something kindles a particular emotion or interest in you, it makes you start to feel it.
+  - *例句*: A single inspiring documentary kindled his lifelong fascination with marine biology.（一部鼓舞人心的纪录片点燃了他对海洋生物学的终生热爱。）
+  - *搭配*: kindle interest / enthusiasm / hope 激起兴趣/燃起热情/点燃希望；rekindle 重燃
+
+#### G55 · restrain / suppress / inhibit / curb
+> **辨析总纲**：近义范畴：抑制、克制与遏制。专四常考介词搭配（restrain/inhibit...from）及政策类高频动词 curb。
+
+- **restrain** `v.` /rɪˈstreɪn/ — 克制，制止，约束（冲动、行为或增长）
+  - *Collins*: If you restrain someone, you stop them from doing what they intended or wanted to do, usually by using your physical strength. If you restrain an emotion, you control it and prevent it from showing.
+  - *例句*: She could barely restrain herself from laughing during the overly solemn ceremony.（在过于严肃的仪式上，她几乎克制不住自己不笑出声来。）
+  - *搭配*: restrain sb. / oneself from doing sth. 制止某人/克制自己做某事；restrain anger / laughter / growth 抑制怒火/笑声/增长
+- **suppress** `v.` /səˈpres/ — 镇压，压制；忍住（情感/打哈欠）；封锁（消息）
+  - *Collins*: If a person in authority suppresses an activity or publication, they prevent it from continuing by using force or making it illegal. If you suppress your feelings or reactions, you do not express them.
+  - *例句*: The report alleged that the firm attempted to suppress unfavourable clinical trial results.（报告指控该公司企图隐瞒不利的临床试验结果。）
+  - *搭配*: suppress a rebellion / protest 镇压叛乱/压制抗议；suppress one's emotions / a smile / evidence 压抑情感/忍住笑/隐瞒证据
+- **inhibit** `v.` /ɪnˈhɪbɪt/ — 抑制，阻碍（生长、进程）；使拘束
+  - *Collins*: If something inhibits an event or process, it prevents it or slows it down. If you say someone is inhibited, you mean they find it difficult to behave naturally.
+  - *例句*: Excessive regulation can inhibit innovation among small technology startups.（过度监管可能会抑制小型科技初创企业的创新活力。）
+  - *搭配*: inhibit growth / development / innovation 抑制生长/发展/创新；inhibit sb. from doing sth. 妨碍某人做某事
+- **curb** `v. / n.` /kɜːb/ — 遏制，控制，约束（通胀、排放、开支等不良趋势）；n. 路缘，限制
+  - *Collins*: If you curb something, you control it and keep it within limits.
+  - *例句*: The central bank raised interest rates to curb rising inflation.（央行提高利率以遏制不断上升的通货膨胀。）
+  - *搭配*: curb inflation / spending / carbon emissions / appetite 遏制通胀/削减开支/控制碳排放/抑制食欲；put a curb on 对……加以限制
+
+#### G56 · ambiguous / vague / obscure / dim
+> **辨析总纲**：近义范畴：模糊的、含糊的与晦涩的。精准区分“一语双关/有歧义”“笼统不具体”“晦涩鲜为人知”与“光线/记忆暗淡”。
+
+- **ambiguous** `adj.` /æmˈbɪɡjuəs/ — 模棱两可的，有歧义的（可作多种解释）
+  - *Collins*: If you describe something as ambiguous, you mean that it is unclear or confusing because it can be understood in more than one way.
+  - *例句*: The wording of the contract was deliberately ambiguous, leaving room for dispute.（合同措辞刻意含糊不清，留下了争议的空间。）
+  - *搭配*: ambiguous wording / attitude / language 模棱两可的措辞/态度/语言；be ambiguous about 对……态度含糊
+- **vague** `adj.` /veɪɡ/ — 模糊的，含糊的，不明确的（缺乏细节）
+  - *Collins*: If something written or spoken is vague, it does not explain or express things clearly and precisely. A vague shape or memory is not clear or distinct.
+  - *例句*: The spokesperson gave only a vague promise that the issue would be reviewed soon.（发言人只给出了一个笼统的承诺，称此事将很快得到审查。）
+  - *搭配*: a vague idea / memory / impression / promise 模糊的想法/记忆/印象/笼统承诺；be vague about 对……含糊其辞
+- **obscure** `adj. / v.` /əbˈskjʊə(r)/ — 晦涩难懂的；鲜为人知的，无名的；v. 遮掩，使模糊
+  - *Collins*: If something is obscure, it is difficult to understand or deal with, usually because it involves so many details or is poorly known. An obscure person or place is not well known.
+  - *例句*: The essay relies too heavily on obscure philosophical jargon that alienates general readers.（这篇文章过多依赖晦涩的哲学术语，令普通读者望而却步。）
+  - *搭配*: obscure origins / references / village 鲜为人知的起源/晦涩典故/偏僻村庄；remain obscure 默默无闻
+- **dim** `adj. / v.` /dɪm/ — 昏暗的，微弱的；（记忆/前景）模糊的，暗淡的；v. 变暗
+  - *Collins*: Dim light is not bright, so you cannot see clearly. A dim memory or prospect is faint and not encouraging.
+  - *例句*: Reading in dim light for hours can easily cause eye strain.（在昏暗的灯光下连续阅读数小时很容易导致眼疲劳。）
+  - *搭配*: dim light / memory / prospect 昏暗的光线/模糊的记忆/暗淡的前景；take a dim view of 对……持否定/悲观态度
+
+#### G57 · apparent / evident / obvious / distinct
+> **辨析总纲**：近义范畴：明显的与清晰的。重点关注 apparent 的“表面上的”熟词生义，以及 distinct“截然不同的”核心义。
+
+- **apparent** `adj.` /əˈpærənt/ — 显而易见的；表面上的，貌似如此的（专四高频熟词生义）
+  - *Collins*: An apparent situation, quality, or feeling seems to exist although you cannot be certain that it does. If something is apparent to you, it is clear and obvious to you.
+  - *例句*: Despite his apparent calm, his trembling hands betrayed his nervousness.（尽管他表面上很镇定，但颤抖的双手暴露了他的紧张。）
+  - *搭配*: it is apparent that... 很明显……；for no apparent reason 无缘无故地；apparent contradiction / calm 表面上的矛盾/镇定
+- **evident** `adj.` /ˈevɪdənt/ — 明显的，显而易见的（侧重有事实、证据可凭）
+  - *Collins*: If something is evident, you notice it easily and clearly because of the signs or proof available.
+  - *例句*: Her enthusiasm for classical literature was evident from the opening sentence of her lecture.（从讲座的第一句话起，她对古典文学的热爱便显而易见。）
+  - *搭配*: be evident from / in 从……中显而易见；self-evident 不言而喻的
+- **obvious** `adj.` /ˈɒbviəs/ — 明显的，显然的（一眼就能看穿，无需解释）
+  - *Collins*: If something is obvious, it is easy to see or understand without needing much thought.
+  - *例句*: It was obvious to everyone in the room that the proposal lacked financial backing.（在场的每个人都看得出，这项提案缺乏资金支持。）
+  - *搭配*: be obvious to sb. 对某人而言显而易见；state the obvious 说显而易见的废话
+- **distinct** `adj.` /dɪˈstɪŋkt/ — 截然不同的，有区别的；清晰的，确切的
+  - *Collins*: If something is distinct from something else of the same type, it is different or separate from it. If an idea, thought, or smell is distinct, it is definite and clear.
+  - *例句*: The two dialects share a common ancestor yet remain distinct in pronunciation and vocabulary.（这两种方言同出一源，但在发音和词汇上截然不同。）
+  - *搭配*: be distinct from 与……截然不同；a distinct possibility / advantage 确切的可能性/明显优势
+
+#### G58 · acquire / attain / obtain / gain
+> **辨析总纲**：近义范畴：获得与取得。考查动宾搭配：acquire（习得知识/收购）、attain（达到高目标）、obtain（正式取得）、gain（赢得利益/经验）。
+
+- **acquire** `v.` /əˈkwaɪə(r)/ — 习得，学到（技能/知识/习惯）；购得，收购
+  - *Collins*: If you acquire something, you buy or obtain it for yourself, or someone gives it to you. If you acquire a skill or habit, you learn or develop it over time.
+  - *例句*: Children naturally acquire their native language through daily interaction rather than formal drills.（儿童通过日常互动自然习得母语，而非靠机械操练。）
+  - *搭配*: acquire knowledge / a skill / a reputation / a habit 获得知识/掌握技能/赢得名声/养成习惯；acquired taste 逐渐养成的品味
+- **attain** `v.` /əˈteɪn/ — 达到，实现（经过努力达成的高目标、水平或年龄）
+  - *Collins*: If you attain something, you gain it or achieve it, often after a lot of effort.
+  - *例句*: Few athletes attain such a high level of consistency across three Olympic cycles.（很少有运动员能在三个奥运周期内始终达到如此高水平的稳定性。）
+  - *搭配*: attain a goal / objective / standard / status 实现目标/达到标准/获得地位
+- **obtain** `v.` /əbˈteɪn/ — 获得，取得（通过申请、购买等正式途径）；（规则/习俗）通行，存在
+  - *Collins*: To obtain something means to get it or achieve it, especially by making a planned effort or following a procedure.
+  - *例句*: Applicants must obtain written permission from the archive before photographing rare manuscripts.（申请人在拍摄珍稀手稿前必须取得档案馆的书面许可。）
+  - *搭配*: obtain permission / consent / information / a degree 取得许可/同意/信息/学位
+- **gain** `v. / n.` /ɡeɪn/ — 获得，赢得（经验、优势、支持）；增加（体重/速度）；n. 收益
+  - *Collins*: If you gain something, you gradually get more of it, or you get something useful or positive as a result of your efforts.
+  - *例句*: Internship programmes allow undergraduates to gain practical insight into the publishing industry.（实习项目让本科生得以获得对出版行业的实践认知。）
+  - *搭配*: gain experience / insight / momentum / access to 获得经验/洞察/势头/接触机会；gain ground 取得进展，占上风
+
+#### G59 · compensate / offset / reimburse / remedy
+> **辨析总纲**：近义范畴：补偿、抵消与补救。专四高频考查 compensate for、reimburse sb. for 及商业语境中的 offset。
+
+- **compensate** `v.` /ˈkɒmpenseɪt/ — 弥补，补偿；赔偿（损失/伤害）
+  - *Collins*: To compensate someone for money or things that they have lost means to pay them money or give them something to replace that loss. If one thing compensates for another, it balances out a disadvantage.
+  - *例句*: Nothing can fully compensate for the loss of an irreplaceable historical landmark.（没有什么能够完全弥补一座不可替代的历史地标遭毁带来的损失。）
+  - *搭配*: compensate for 弥补，补偿；compensate sb. for sth. 因某事赔偿某人
+- **offset** `v. / n.` /ˌɒfˈset/ (v.); /ˈɒfset/ (n.) — 抵消，弥补（成本、负面影响等，使之平衡）
+  - *Collins*: If one thing offsets another, it has the opposite effect so that the situation remains balanced.
+  - *例句*: Higher overseas sales helped offset the decline in domestic demand.（海外销售额的增长帮助抵消了国内需求的下滑。）
+  - *搭配*: offset costs / losses / carbon emissions / the impact of 抵消费用/损失/碳排放/影响
+- **reimburse** `v.` /ˌriːɪmˈbɜːs/ — 报销，偿还（垫付的费用）
+  - *Collins*: If you reimburse someone for something, you pay them back the money that they have spent or lost on your behalf.
+  - *例句*: The university will reimburse visiting scholars for their airfare and accommodation.（学校将为访问学者报销机票和住宿费用。）
+  - *搭配*: reimburse sb. for sth. 向某人报销/偿还某项费用
+- **remedy** `v. / n.` /ˈremədi/ — 补救，纠正（错误/缺陷）；n. 补救办法，疗法
+  - *Collins*: If you remedy a bad situation, you do something to correct or improve it. A remedy is a successful way of dealing with a problem or treating an illness.
+  - *例句*: Urgent measures are needed to remedy the severe shortage of trained nurses.（亟需采取紧急措施，补救受训护士严重短缺的问题。）
+  - *搭配*: remedy a defect / situation / shortage 纠正缺陷/补救局面/缓解短缺；a remedy for ……的补救办法/疗法
+
+#### G60 · accuse / charge / blame / condemn
+> **辨析总纲**：近义范畴：指责、控告与谴责。专四必考介词结构差异：accuse...of / charge...with / blame...for /condemn...for。
+
+- **accuse** `v.` /əˈkjuːz/ — 指责，指控，控告（常指口头或正式指控过错/罪行）
+  - *Collins*: If you accuse someone of doing something wrong or dishonest, you say or tell them that you believe that they did it.
+  - *例句*: Critics accused the developer of neglecting environmental safeguards to cut costs.（批评人士指责开发商为削减成本而忽视环保措施。）
+  - *搭配*: accuse sb. of (doing) sth. 指责/控告某人做某事
+- **charge** `v. / n.` /tʃɑːdʒ/ — （警方/检方正式）控告，起诉；收费；充电；n. 指控，主管
+  - *Collins*: When the police charge someone, they formally accuse them of having done something illegal.
+  - *例句*: Two suspects were formally charged with insider trading following a year-long inquiry.（经过长达一年的调查，两名嫌疑人被正式指控犯有内幕交易罪。）
+  - *搭配*: charge sb. with sth. 控告某人犯有某罪；in charge of 负责，主管；free of charge 免费
+- **blame** `v. / n.` /bleɪm/ — 责怪，归咎于；n. 责任，责备
+  - *Collins*: If you blame a person or thing for something bad, you believe or say that they are responsible for it or that they caused it.
+  - *例句*: Rather than blaming others for the delay, the team focused on revising the timeline.（团队没有把延误归咎于他人，而是专注于调整时间表。）
+  - *搭配*: blame sb. for sth. 因某事责怪某人；blame sth. on sb. 把某事归咎于某人；be to blame (for) 应受责备（主动表被动）；take / bear the blame 承担责任
+- **condemn** `v.` /kənˈdem/ — 强烈谴责；判刑；迫使陷入（不幸境地）
+  - *Collins*: If you condemn something, you say that it is very bad and unacceptable. If someone is condemned to an unpleasant situation, they are forced to live in it.
+  - *例句*: International organizations strongly condemned the destruction of cultural heritage sites.（国际组织强烈谴责破坏文化遗产的行为。）
+  - *搭配*: condemn sb./sth. for (doing) sth. 因某事谴责……；condemn sb. to death / poverty 判处某人死刑/使某人陷入贫困
+
+#### G61 · temporary / transient / brief / fleeting
+> **辨析总纲**：近义范畴：短暂的、临时的与转瞬即逝的。区分工作/制度的“临时性”与时间、情感、现象的“瞬时性”。
+
+- **temporary** `adj.` /ˈtemprəri/ — 暂时的，临时的（相对 permanent 而言）
+  - *Collins*: Something that is temporary lasts for only a limited time and is not intended to be permanent.
+  - *例句*: The library set up a temporary reading room while the main hall was being renovated.（主厅翻修期间，图书馆设立了一间临时阅览室。）
+  - *搭配*: temporary relief / employment / shelter / measure 暂时缓解/临时工作/临时住所/临时措施
+- **transient** `adj. / n.` /ˈtrænziənt/ — 短暂的，暂住的，转瞬即逝的（较正式）
+  - *Collins*: Transient is used to describe a situation, feeling, or population that lasts only a short time or is constantly moving on.
+  - *例句*: Most side effects of the vaccine are mild and transient, fading within a day or two.（该疫苗的大多数副作用轻微且短暂，一两天内便会消退。）
+  - *搭配*: transient population / workers 流动人口/临时工；transient beauty / nature / symptom 短暂之美/无常本性/一过性症状
+- **brief** `adj. / n.` /briːf/ — 简短的，简洁的（时间短或篇幅精炼）；n. 摘要，指示
+  - *Collins*: Something that is brief lasts for only a short time. A brief speech or piece of writing uses very few words.
+  - *例句*: After a brief pause to gather her thoughts, the speaker addressed the final question.（演讲者略作停顿整理思绪后，回答了最后一个问题。）
+  - *搭配*: in brief 简言之；to be brief 简而言之；a brief summary / account / visit 简要总结/简述/短暂访问
+- **fleeting** `adj.` /ˈfliːtɪŋ/ — 转瞬即逝的，飞逝的，一闪而过的
+  - *Collins*: A fleeting moment, glance, or feeling lasts for only a very short time.
+  - *例句*: She caught a fleeting glimpse of the rare bird before it vanished into the canopy.（在那只珍稀鸟儿消失于树冠前，她匆匆瞥见了一眼。）
+  - *搭配*: a fleeting glimpse / impression / moment / smile 匆匆一瞥/短暂印象/转瞬即逝的瞬间/一闪而过的微笑
+
+#### G62 · persist / insist / persevere / endure
+> **辨析总纲**：近义范畴：坚持、执意与忍耐。专四常考 persist in / insist on 的搭配与语义差异，以及 persevere 的褒义“锲而不舍”。
+
+- **persist** `v.` /pəˈsɪst/ — 坚持，执意（不顾反对或困难）；持续存在（症状/现象）
+  - *Collins*: If you persist in doing something, you continue to do it even though it is difficult or other people are against it. If something undesirable persists, it continues to exist.
+  - *例句*: If the symptoms persist for more than a week, you should consult a physician.（如果症状持续超过一周，你应当咨询医生。）
+  - *搭配*: persist in (doing) sth. 坚持做某事；persist with sth. 坚持某事
+- **insist** `v.` /ɪnˈsɪst/ — 坚决要求（接虚拟语气）；坚持认为（接陈述语气）
+  - *Collins*: If you insist that something should be done, you say so very firmly and refuse to give in. If you insist that something is the case, you state firmly that it is true when others doubt you.
+  - *例句*: The editor insisted that every quotation be verified against the original source.（编辑坚决要求每一处引文都必须对照原始出处核实。）
+  - *搭配*: insist on / upon (doing) sth. 坚持要求做某事；insist that... (should) do 坚决要求（从句用虚拟语气）
+- **persevere** `v.` /ˌpɜːsɪˈvɪə(r)/ — 锲而不舍，坚持不懈（褒义，强调克服重重困难）
+  - *Collins*: If you persevere, you keep trying to do something and do not give up, even though it is very difficult.
+  - *例句*: Despite repeated rejections, the young novelist persevered until her manuscript was accepted.（尽管屡遭退稿，这位年轻小说家仍锲而不舍，直到稿件被录用。）
+  - *搭配*: persevere in / with sth. 坚持不懈地做某事
+- **endure** `v.` /ɪnˈdjʊə(r)/ — 忍受，忍耐（痛苦、磨难）；持久，持续存在
+  - *Collins*: If you endure a painful or difficult situation, you experience it and do not avoid it or give up. If something endures, it continues to exist without any loss in quality or importance.
+  - *例句*: Classic works of literature endure because they speak to timeless human concerns.（经典文学作品之所以经久不衰，是因为它们触及了永恒的人类关切。）
+  - *搭配*: endure hardship / pain / criticism 忍受磨难/痛苦/批评；enduring appeal / legacy 经久不衰的魅力/持久遗产
+
+#### G63 · abide / adhere / observe / obey
+> **辨析总纲**：近义范畴：遵守与遵循。专四高频必考介词搭配：abide by / adhere to，以及 observe“遵守法律/庆祝节日”的熟词生义。
+
+- **abide** `v.` /əˈbaɪd/ — 遵守，信守（接 by）；忍受（多用于否定句）
+  - *Collins*: If you abide by a law, agreement, or decision, you do what it says you should do.
+  - *例句*: Both clubs signed a pledge to abide by the referee's final ruling.（两家俱乐部均签署承诺书，表示遵守裁判的最终裁决。）
+  - *搭配*: abide by (the law / rules / a promise) 遵守法律/规则/信守承诺；cannot abide sth. 无法忍受某事
+- **adhere** `v.` /ədˈhɪə(r)/ — 坚持，遵循（原则/计划，接 to）；黏附
+  - *Collins*: If you adhere to a rule, belief, or agreement, you act in the way that it says you should. If one substance adheres to another, it sticks firmly to it.
+  - *例句*: The laboratory strictly adheres to international standards for clinical data privacy.（该实验室严格遵循国际临床数据隐私标准。）
+  - *搭配*: adhere to (principles / rules / a schedule) 坚持原则/遵循规则/严格按计划执行
+- **observe** `v.` /əbˈzɜːv/ — 遵守（法规/习俗）；观察；庆祝（节日）；评论
+  - *Collins*: If you observe a law, custom, or rule, you obey it or follow it. To observe someone or something also means to watch them carefully.
+  - *例句*: All motorists must observe the reduced speed limit near school crossings.（所有驾驶员在学校路口附近都必须遵守限速规定。）
+  - *搭配*: observe the law / rules / traffic regulations 遵守法律/规则/交通法规；observe a holiday / silence 过节/默哀
+- **obey** `v.` /əˈbeɪ/ — 服从，听从（命令、权威或自然规律，直接及物）
+  - *Collins*: If you obey a person or an order, you do what you are told to do.
+  - *例句*: Every physical object in the universe obeys the fundamental laws of thermodynamics.（宇宙中的一切物理对象都遵循热力学基本定律。）
+  - *搭配*: obey an order / command / law 服从命令/遵守法律
+
+#### G64 · persuade / convince / induce / urge
+> **辨析总纲**：近义范畴：说服、使信服与敦促。重点区分 persuade（侧重劝服去做某事）与 convince（侧重以理服人使相信）。
+
+- **persuade** `v.` /pəˈsweɪd/ — 说服，劝说（使某人采取行动或改变想法）
+  - *Collins*: If you persuade someone to do something, you cause them to do it by giving them good reasons for doing it.
+  - *例句*: She eventually persuaded her colleagues to adopt an open-source workflow.（她最终说服同事们采用了开源工作流。）
+  - *搭配*: persuade sb. to do sth. / into doing sth. 说服某人做某事；persuade sb. out of doing sth. 劝阻某人不做某事
+- **convince** `v.` /kənˈvɪns/ — 使确信，使信服（侧重通过证据或逻辑让对方相信）
+  - *Collins*: If someone or something convinces you of something, they make you believe that it is true or that it exists.
+  - *例句*: The archaeological findings convinced sceptical historians that the harbour was older than thought.（考古发现让持怀疑态度的历史学家相信，这座港口比原先认为的更为古老。）
+  - *搭配*: convince sb. of sth. / that... 使某人确信……；be convinced of / that 确信……
+- **induce** `v.` /ɪnˈdjuːs/ — 劝诱，促使；引起，诱发（医学/科学语境高频）
+  - *Collins*: To induce a state or condition means to cause it. If you induce someone to do something, you persuade or influence them to do it.
+  - *例句*: Certain herbal teas are known to induce mild drowsiness before bedtime.（某些草本茶因能在睡前诱发轻微睡意而闻名。）
+  - *搭配*: induce sb. to do sth. 劝诱某人做某事；induce sleep / stress / a reaction 催眠/引发压力/诱发反应；stress-induced 压力诱发的
+- **urge** `v. / n.` /ɜːdʒ/ — 强烈呼吁，敦促，力劝；n. 强烈冲动
+  - *Collins*: If you urge someone to do something, you try hard to persuade them to do it.
+  - *例句*: Public health officials urged residents to boil tap water until repairs were finished.（公共卫生官员敦促居民在维修完成前将自来水烧开饮用。）
+  - *搭配*: urge sb. to do sth. 敦促某人做某事；urge that... (should) do 强烈主张（接虚拟语气）；resist the urge to do sth. 克制做某事的冲动
+
+#### G65 · forbid / prohibit / ban / deter
+> **辨析总纲**：近义范畴：禁止与威慑阻止。专四高频考查动词搭配：forbid sb. to do vs prohibit/deter sb. from doing。
+
+- **forbid** `v.` /fəˈbɪd/ — 禁止，不许（可用于官方或个人权威，过去式 forbade，过去分词 forbidden）
+  - *Collins*: If you forbid someone to do something, or if you forbid an activity, you order that it must not be done.
+  - *例句*: University regulations strictly forbid students to share examination papers online.（校规严禁学生在网上分享考试试卷。）
+  - *搭配*: forbid sb. to do sth. 禁止某人做某事；forbid doing sth. 禁止做某事；time / weather permitting; space forbids 篇幅所限
+- **prohibit** `v.` /prəˈhɪbɪt/ — （法律、规章正式）禁止；使不可能
+  - *Collins*: If a law or someone in authority prohibits something, they forbid it or make it illegal.
+  - *例句*: The municipal bylaw prohibits parking on main avenues during snow removal.（市政条例禁止在清雪期间于主干道停车。）
+  - *搭配*: prohibit sb. from doing sth. 禁止某人做某事（不可用 prohibit sb. to do）；strictly prohibited 严禁
+- **ban** `v. / n.` /bæn/ — 明令禁止，取缔（尤指官方发布禁令）；n. 禁令
+  - *Collins*: To ban something means to state officially that it must not be done, shown, or used.
+  - *例句*: Several coastal cities have banned single-use plastic bags in supermarkets.（多个沿海城市已在超市禁用一次性塑料袋。）
+  - *搭配*: ban sb. from (doing) sth. 禁止某人参与/做某事；impose / lift a ban on 对……实施/解除禁令
+- **deter** `v.` /dɪˈtɜː(r)/ — 威慑，制止，使打消念头（因顾忌后果而止步）
+  - *Collins*: To deter someone from doing something means to make them not want to do it or continue doing it, often by making them fear the consequences.
+  - *例句*: High penalties alone rarely deter reckless drivers without consistent enforcement.（如果没有持续严格的执法，仅靠高额罚款很难震慑鲁莽驾驶者。）
+  - *搭配*: deter sb. from (doing) sth. 阻止/威慑某人做某事
+
+#### G66 · cancel / abolish / repeal / revoke
+> **辨析总纲**：近义范畴：取消、废除与吊销。精准区分对象：cancel（日程/订单）、abolish（旧制度/习俗）、repeal（法律）、revoke（执照/签证）。
+
+- **cancel** `v.` /ˈkænsl/ — 取消（航班、会议、预约、订单）；抵消
+  - *Collins*: If you cancel something that has been arranged, you stop it from happening.
+  - *例句*: Heavy fog forced the airport to cancel more than forty morning flights.（大雾迫使机场取消了四十多架次早班航班。）
+  - *搭配*: cancel an appointment / order / flight 取消预约/订单/航班；cancel out 抵消
+- **abolish** `v.` /əˈbɒlɪʃ/ — 废除，废止（长期存在的制度、奴隶制、税制、死刑等）
+  - *Collins*: If someone in authority abolishes a system or practice, they formally put an end to it.
+  - *例句*: Campaigners spent decades lobbying parliament to abolish the outdated tariff system.（倡导者们花了数十年游说议会废除这项过时的关税制度。）
+  - *搭配*: abolish slavery / the death penalty / a system 废除奴隶制/死刑/制度
+- **repeal** `v. / n.` /rɪˈpiːl/ — （立法机关正式）废除，撤销（法律、法案）
+  - *Collins*: If a government or parliament repeals a law, they officially end it so that it is no longer valid.
+  - *例句*: Lawmakers voted narrowly to repeal the controversial commercial zoning act.（议员们以微弱优势投票废除了这项颇具争议的商业分区法案。）
+  - *搭配*: repeal a law / statute / legislation 废除法律/法令/法规
+- **revoke** `v.` /rɪˈvəʊk/ — 撤销，吊销（执照、签证、许可、决定）
+  - *Collins*: When people in authority revoke something such as a licence, a law, or an agreement, they cancel it officially.
+  - *例句*: The regulator may revoke a clinic's operating licence for serious safety breaches.（对于严重违反安全规定的诊所，监管机构可吊销其执业执照。）
+  - *搭配*: revoke a licence / visa / permit / citizenship 吊销执照/撤销签证/许可/国籍
+
+#### G67 · postpone / defer / delay / suspend
+> **辨析总纲**：近义范畴：推迟、延误与暂停。注意动名词搭配（postpone/defer/delay doing）及 suspend“暂时中止/停职”。
+
+- **postpone** `v.` /pəˈspəʊn/ — 推迟，延期（主动将原定事件改到较晚时间）
+  - *Collins*: If you postpone an event, you delay it and arrange for it to happen at a later time.
+  - *例句*: The organizers decided to postpone the outdoor concert until Sunday due to heavy rain.（因下大雨，主办方决定将露天音乐会推迟至周日。）
+  - *搭配*: postpone doing sth. 推迟做某事；postpone sth. until / to 将某事推迟到……
+- **defer** `v.` /dɪˈfɜː(r)/ — 推迟，延缓（较正式，如延期入学/还款）；听从（defer to）
+  - *Collins*: If you defer an event or action, you arrange for it to happen at a later date. If you defer to someone, you accept their opinion or judgement because you respect them.
+  - *例句*: She applied to defer her university admission for one year to complete a fellowship.（她申请将大学入学推迟一年，以完成一项研学项目。）
+  - *搭配*: defer payment / admission / a decision 延期付款/延期入学/暂缓决定；defer to sb.'s judgement 听从某人的判断
+- **delay** `v. / n.` /dɪˈleɪ/ — 耽搁，延误（常因客观障碍造成）；推迟；n. 延误
+  - *Collins*: If you delay doing something, or if you delay it, you do not do it immediately or at the planned time. If something delays you, it makes you late.
+  - *例句*: Signal failures on the northern line delayed morning commuters by nearly an hour.（北线的信号故障使早高峰通勤者延误了近一个小时。）
+  - *搭配*: without delay 毫不拖延地，立即；delay doing sth. 推迟做某事
+- **suspend** `v.` /səˈspend/ — 暂停，中止（服务/活动）；停职，停学；悬挂
+  - *Collins*: If you suspend something, you stop it temporarily. If someone is suspended from a job or school, they are temporarily not allowed to attend.
+  - *例句*: Ferry services across the strait were suspended until gale warnings were lifted.（海峡渡轮服务暂停运行，直至大风警报解除。）
+  - *搭配*: suspend operations / services / talks 暂停运营/服务/谈判；be suspended from school / duty 被停学/停职
+
+#### G68 · expand / extend / enlarge / amplify
+> **辨析总纲**：近义范畴：扩大、延伸与放大。区分方向与维度：expand（体积/业务全面扩张）、extend（时间/空间延长）、enlarge（尺寸/照片放大）、amplify（放大声音/详述）。
+
+- **expand** `v.` /ɪkˈspænd/ — 膨胀；扩大，扩张（业务、规模、词汇量）；详述
+  - *Collins*: If something expands or is expanded, it becomes larger in size, number, or amount.
+  - *例句*: Metals generally expand when heated and contract when cooled.（金属通常受热膨胀，遇冷收缩。）
+  - *搭配*: expand into (new markets) 进军/拓展至新市场；expand on / upon 详述，进一步阐述
+- **extend** `v.` /ɪkˈstend/ — 延长（期限），延伸（空间）；扩大范围；提供，致以（欢迎/感谢）
+  - *Collins*: If you extend something, you make it longer or bigger, or make it last for a longer time. If you extend an invitation or welcome, you offer it formally.
+  - *例句*: The library will extend its opening hours until midnight during final exam week.（期末考试周期间，图书馆将开放时间延长至午夜。）
+  - *搭配*: extend a deadline / visa / stay 延长截止日期/签证/停留期；extend a warm welcome / thanks / condolences 致以热烈欢迎/感谢/慰问
+- **enlarge** `v.` /ɪnˈlɑːdʒ/ — 放大（照片/图像），扩建（房屋），扩大（词汇/范围）
+  - *Collins*: When you enlarge something or when it enlarges, it becomes bigger in size or scale.
+  - *例句*: Could you enlarge the diagram slightly so that the axis labels are easier to read?（你能把这张图表稍微放大一点，让坐标轴标签更易读吗？）
+  - *搭配*: enlarge a photo / house / vocabulary 放大照片/扩建房屋/扩大词汇量；enlarge on / upon 详谈
+- **amplify** `v.` /ˈæmplɪfaɪ/ — 放大（声音/信号）；增强，加剧（效应）；详述
+  - *Collins*: If you amplify a sound, you make it louder using electrical equipment. To amplify a statement or effect means to add detail to it or make it stronger.
+  - *例句*: Algorithmic feeds can unintentionally amplify minor rumours into widespread panic.（算法推送可能会无意中将微小谣言放大为广泛恐慌。）
+  - *搭配*: amplify sound / a signal 放大声音/信号；amplify the effect / impact of 放大……的效应/影响
+
+#### G69 · deteriorate / aggravate / worsen / degenerate
+> **辨析总纲**：近义范畴：恶化、加剧与退化。注意 deteriorate（不及物，自行恶化）与 aggravate（及物，使病情/矛盾加剧）的句法区别。
+
+- **deteriorate** `v. [vi.]` /dɪˈtɪəriəreɪt/ — 恶化，变坏，衰退（状况、关系、健康、质量，常用作不及物）
+  - *Collins*: If something deteriorates, it becomes worse in quality, condition, or value.
+  - *例句*: Diplomatic relations between the two neighbours deteriorated sharply after the border incident.（边境事件发生后，两个邻国之间的外交关系急剧恶化。）
+  - *搭配*: deteriorate into 恶化为……；deteriorating health / weather / conditions 恶化的健康/天气/状况
+- **aggravate** `v. [vt.]` /ˈæɡrəveɪt/ — 加重，加剧（问题、病情、矛盾）；（口语）惹恼
+  - *Collins*: If someone or something aggravates a situation, they make an already bad situation or problem worse.
+  - *例句*: Untimely budget cuts only aggravated the staffing crisis in public hospitals.（不合时宜的预算削减只会加剧公立医院的人手危机。）
+  - *搭配*: aggravate a problem / crisis / symptom / conflict 加剧问题/危机/症状/冲突
+- **worsen** `v. [vi./vt.]` /ˈwɜːsn/ — （使）变得更糟，恶化（可及物亦可不及物，日常与书面通用）
+  - *Collins*: If a situation worsens, or if something worsens it, it becomes more difficult, unpleasant, or unacceptable.
+  - *例句*: Prolonged drought has worsened food shortages across the semi-arid plateau.（持续干旱加剧了这片半干旱高原的粮食短缺。）
+  - *搭配*: worsen the situation / outlook 使局势/前景恶化
+- **degenerate** `v. [vi.] / adj.` /dɪˈdʒenəreɪt/ (v.); /dɪˈdʒenərət/ (adj.) — 退化，蜕变，堕落，演变成（更糟的状态）
+  - *Collins*: If something degenerates, it becomes worse in quality or falls into a lower, more unpleasant state.
+  - *例句*: What began as a scholarly panel quickly degenerated into a personal shouting match.（原本一场学术座谈很快演变成了人身攻击式的争吵。）
+  - *搭配*: degenerate into 退化为/演变成（混乱、争吵等）
+
+#### G70 · estimate / evaluate / appraise / reckon
+> **辨析总纲**：近义范畴：估计、评估与鉴定。区分“估算数值”“综合评定质量”“专业估价/绩效考核”与“认为/料想”。
+
+- **estimate** `v. / n.` /ˈestɪmeɪt/ (v.); /ˈestɪmət/ (n.) — 估计，估算（数量、费用、时间）；n. 估算值，报价
+  - *Collins*: If you estimate a quantity or value, you make an approximate judgement or calculation of it.
+  - *例句*: Economists estimate that the infrastructure overhaul will take at least six years.（经济学家估计，这项基础设施改造至少需要六年时间。）
+  - *搭配*: at a rough estimate 粗略估计；be estimated at / to be 估计为……
+- **evaluate** `v.` /ɪˈvæljueɪt/ — 评估，评价（成效、质量、价值，强调系统分析）
+  - *Collins*: If you evaluate something or someone, you consider them carefully in order to make a judgement about how good, useful, or effective they are.
+  - *例句*: Educators need reliable metrics to evaluate the long-term impact of online courses.（教育工作者需要可靠的指标来评估在线课程的长期效果。）
+  - *搭配*: evaluate performance / effectiveness / evidence 评估表现/有效性/证据
+- **appraise** `v.` /əˈpreɪz/ — 鉴定，估价（房产、古董）；考核，评价（员工绩效）
+  - *Collins*: If you appraise something or someone, you examine them carefully and form an official or expert opinion of their value or quality.
+  - *例句*: An auction house specialist was called in to appraise the nineteenth-century porcelain.（拍卖行专家受邀为这批十九世纪瓷器进行鉴定估价。）
+  - *搭配*: performance appraisal 绩效考核；appraise the value / quality of 评估……的价值/质量
+- **reckon** `v.` /ˈrekən/ — 认为，估计；计算；指望（reckon on）
+  - *Collins*: If you reckon that something is true, you think or suppose that it is true. To reckon an amount means to calculate it.
+  - *例句*: We had not reckoned on the sudden ferry strike disrupting our coastal itinerary.（我们没料到突如其来的渡轮罢工会打乱我们的沿海行程。）
+  - *搭配*: reckon on 指望，预料到；reckon with 认真对待，应付；a force to be reckoned with 不可小觑的力量
+
+#### G71 · reveal / disclose / expose / unveil
+> **辨析总纲**：近义范畴：揭示、披露与揭露。区分中性揭示、正式披露机密、暴露丑闻/风险与隆重揭幕。
+
+- **reveal** `v.` /rɪˈviːl/ — 揭示，透露，展现（先前未知的事实或真相）
+  - *Collins*: To reveal something means to make people aware of it when it was previously hidden or unknown.
+  - *例句*: Satellite imagery revealed a previously undocumented network of ancient irrigation canals.（卫星图像揭示了一张此前未见记载的古代灌溉渠网络。）
+  - *搭配*: reveal a secret / truth / identity 透露秘密/揭示真相/公开身份
+- **disclose** `v.` /dɪsˈkləʊz/ — 披露，公开（机密、财务或官方信息，较正式）
+  - *Collins*: If you disclose new or secret information, you tell people about it officially or deliberately.
+  - *例句*: Listed companies are legally required to disclose any potential conflicts of interest.（上市公司依法必须披露任何潜在的利益冲突。）
+  - *搭配*: disclose information / details / financial records 披露信息/细节/财务记录；full disclosure 全面披露
+- **expose** `v.` /ɪkˈspəʊz/ — 揭露（丑闻/骗局）；使暴露于（危险/阳光）；使接触
+  - *Collins*: To expose something hidden or dishonest means to uncover it so that everyone knows about it. If someone is exposed to something dangerous or new, they experience it without protection.
+  - *例句*: Investigative journalists exposed widespread fraud in the municipal procurement system.（调查记者揭露了市政采购体系中普遍存在的舞弊行为。）
+  - *搭配*: be exposed to 暴露于……；接触到……；expose a scandal / plot / fraud 揭露丑闻/阴谋/欺诈
+- **unveil** `v.` /ˌʌnˈveɪl/ — 为……揭幕；首次公布，推出（新政策/新产品）
+  - *Collins*: If you unveil a new plan, product, or statue, you show it or announce it to the public for the first time.
+  - *例句*: The museum unveiled its newly restored wing at a ceremony attended by local scholars.（博物馆在当地学者出席的仪式上为新近修复的展馆揭幕。）
+  - *搭配*: unveil a plan / policy / monument / prototype 公布计划/政策/为纪念碑揭幕/发布原型
+
+#### G72 · abundant / ample / adequate / sufficient
+> **辨析总纲**：近义范畴：丰富的、充裕的与足够的。注意程度阶梯：abundant（极丰富）> ample（绰绰有余）> sufficient /adequate（够用/达标）。
+
+- **abundant** `adj.` /əˈbʌndənt/ — 丰富的，充裕的，大量的（远超需求）
+  - *Collins*: Something that is abundant is present in large quantities.
+  - *例句*: The valley is renowned for its abundant rainfall and fertile volcanic soil.（这座山谷以充沛的降雨和肥沃的火山土壤闻名。）
+  - *搭配*: be abundant in 富含……；abundant evidence / resources / supply 充足证据/丰富资源/充裕供应
+- **ample** `adj.` /ˈæmpl/ — 充裕的，宽敞的，绰绰有余的（常修饰时间、空间、机会）
+  - *Collins*: If there is an ample amount of something, there is enough of it and usually some extra.
+  - *例句*: Candidates were given ample time to review their essays before the bell rang.（铃响之前，考生们有充裕的时间检查作文。）
+  - *搭配*: ample time / room / opportunity / evidence 充裕的时间/宽敞空间/充足机会/充分证据
+- **adequate** `adj.` /ˈædɪkwət/ — 足够的，合格的，勉强达标的（侧重质量或数量达到基本要求）
+  - *Collins*: If something is adequate, there is enough of it or it is good enough to be used or accepted.
+  - *例句*: Without adequate ventilation, indoor air quality deteriorates rapidly in winter.（如果没有足够通风，冬季室内空气质量会迅速恶化。）
+  - *搭配*: be adequate for / to do sth. 足以满足……/胜任做某事；adequate funding / preparation 充足资金/充分准备
+- **sufficient** `adj.` /səˈfɪʃnt/ — 足够的，充分的（偏正式，侧重数量足以达成目的）
+  - *Collins*: If something is sufficient for a particular purpose, there is enough of it for that purpose.
+  - *例句*: The prosecution failed to present sufficient evidence to prove intent beyond doubt.（检方未能提供充分证据以确凿证明其主观意图。）
+  - *搭配*: be sufficient for / to do sth. 足以……；self-sufficient 自给自足的
+
+#### G73 · scarce / rare / deficient / short
+> **辨析总纲**：近义范畴：稀缺的、罕见的与缺乏的。区分 scarce（供不应求）、rare（少见珍贵）、deficient（内在缺乏/不足）与 short（短缺）。
+
+- **scarce** `adj.` /skeəs/ — 稀缺的，缺乏的，供不应求的（常指生活必需品、资源、人才）
+  - *Collins*: If something is scarce, there is not enough of it available to meet demand.
+  - *例句*: Freshwater has grown increasingly scarce across arid regions due to prolonged heatwaves.（由于持续热浪，干旱地区的淡水资源日益稀缺。）
+  - *搭配*: scarce resources / commodities 稀缺资源/紧缺商品；make oneself scarce（习语）悄悄溜走，避而不见
+- **rare** `adj.` /reə(r)/ — 罕见的，稀有的，珍贵的；（肉）半熟的
+  - *Collins*: Something that is rare is not common and is therefore interesting, unusual, or valuable.
+  - *例句*: It is rare to find an original first edition in such immaculate condition.（如此完好无损的初版原书实属罕见。）
+  - *搭配*: a rare opportunity / species / occasion 难得的机会/珍稀物种/罕见场合；on rare occasions 极少情况下
+- **deficient** `adj.` /dɪˈfɪʃnt/ — 缺乏的，不足的，有缺陷的（常接 in，如营养、能力不足）
+  - *Collins*: If someone or something is deficient in a particular quality or substance, they do not have enough of it.
+  - *例句*: A diet severely deficient in vitamin D can weaken bone density over time.（严重缺乏维生素 D 的饮食久而久之会降低骨密度。）
+  - *搭配*: be deficient in 缺乏……，在……方面不足
+- **short** `adj.` /ʃɔːt/ — 短缺的，不足的；简短的
+  - *Collins*: If you are short of something, you do not have enough of it.
+  - *例句*: The rural clinic is desperately short of paediatric specialists during flu season.（流感季期间，这家乡村诊所极度缺乏儿科专家。）
+  - *搭配*: be short of 缺少……；in short supply 供应短缺；fall short of 未达到（预期/标准）
+
+#### G74 · stubborn / obstinate / rigid / resolute
+> **辨析总纲**：近义范畴：固执、死板与坚定。重点辨析贬义（stubborn/obstinate/rigid）与褒义（resolute）的感情色彩。
+
+- **stubborn** `adj.` /ˈstʌbən/ — 固执的，倔强的；（污渍/问题）顽固难除的
+  - *Collins*: Someone who is stubborn is determined to do what they want and refuses to change their mind. A stubborn problem or stain is very difficult to remove or solve.
+  - *例句*: Inflation remained stubbornly high despite repeated monetary tightening.（尽管货币政策屡次收紧，通胀依然顽固居高不下。）
+  - *搭配*: stubborn resistance / stain / refusal 顽强抵抗/顽固污渍/执意拒绝
+- **obstinate** `adj.` /ˈɒbstɪnət/ — 顽固的，执拗的（贬义更强，不听劝告）
+  - *Collins*: If you describe someone as obstinate, you are being critical of them because they are very determined to do what they want, and refuse to listen to reason.
+  - *例句*: His obstinate refusal to compromise stalled the peace talks for months.（他执拗地拒绝妥协，导致和谈停滞了数月。）
+  - *搭配*: obstinate refusal / determination 执拗的拒绝/固执的决心
+- **rigid** `adj.` /ˈrɪdʒɪd/ — 僵硬的；死板的，刻板的，严格不变通的（制度、思想）
+  - *Collins*: Laws, rules, or systems that are rigid are very strict and difficult to change. A rigid object does not bend easily.
+  - *例句*: Overly rigid curricula can stifle students' curiosity and independent thinking.（过于死板的课程设置可能会扼杀学生的好奇心和独立思考。）
+  - *搭配*: rigid rules / structure / hierarchy / adherence 死板的规则/僵化结构/森严等级/墨守成规
+- **resolute** `adj.` /ˈrezəluːt/ — 坚决的，果断的，坚定不移的（褒义）
+  - *Collins*: If you describe someone as resolute, you approve of them because they are very determined not to change their mind or give up.
+  - *例句*: The community remained resolute in its commitment to rebuilding the flood-damaged library.（社区坚定致力于重建因洪水受损的图书馆。）
+  - *搭配*: resolute determination / leadership / stance 坚定的决心/果断的领导/坚决立场
+
+#### G75 · cautious / prudent / wary / discreet
+> **辨析总纲**：近义范畴：谨慎、审慎与警惕。区分“小心避免出错”“有远见且精明审慎”“心存戒备”与“言行得体保守秘密”。
+
+- **cautious** `adj.` /ˈkɔːʃəs/ — 小心的，谨慎的（避免冒险或犯错）
+  - *Collins*: Someone who is cautious acts very carefully in order to avoid possible danger or mistakes.
+  - *例句*: Investors adopted a cautious stance ahead of the quarterly earnings announcement.（在季度财报公布前，投资者采取了谨慎立场。）
+  - *搭配*: be cautious about / of 对……持谨慎态度；cautious optimism 审慎乐观
+- **prudent** `adj.` /ˈpruːdnt/ — 审慎的，精明的，深谋远虑的（褒义，常用于财务与决策）
+  - *Collins*: Someone who is prudent is sensible and careful, especially by trying to avoid unnecessary risks in future decisions.
+  - *例句*: Setting aside an emergency reserve is a prudent financial habit for any household.（预留应急储备金对任何家庭而言都是审慎的理财习惯。）
+  - *搭配*: a prudent decision / policy / investment 审慎的决定/政策/投资；it is prudent to do sth. 做某事是明智审慎的
+- **wary** `adj.` /ˈweəri/ — 警惕的，戒备的，提防的（因不信任而小心，常接 of）
+  - *Collins*: If you are wary of something or someone, you are cautious because you do not know much about them and you believe they may be dangerous or cause problems.
+  - *例句*: Consumers have grown increasingly wary of apps that request unnecessary location data.（消费者对索取不必要定位数据的应用程序越来越警惕。）
+  - *搭配*: be wary of (doing) sth. 提防/警惕……；keep a wary eye on 密切提防
+- **discreet** `adj.` /dɪˈskriːt/ — 言行谨慎的，守口如瓶的，低调得体的（注意与形近词 discrete“离散的”区分）
+  - *Collins*: If you are discreet, you are polite and careful in what you do or say, because you want to avoid embarrassing or offending someone or revealing a secret.
+  - *例句*: The hotel staff are trained to be polite, attentive, and strictly discreet.（酒店员工受过专业训练，待客礼貌周到且严格守口如瓶。）
+  - *搭配*: make discreet inquiries 谨慎打听；be discreet about 对……守口如瓶
+
+#### G76 · crucial / vital / essential / indispensable
+> **辨析总纲**：近义范畴：关键的、至关重要的与不可或缺的。专四高频考查与 to/for 的搭配及句型（It is essential/vital that...虚拟语气）。
+
+- **crucial** `adj.` /ˈkruːʃl/ — 至关重要的，决定性的（成败关键所在）
+  - *Collins*: If you describe something as crucial, you mean it is extremely important because everything else depends on it.
+  - *例句*: Early diagnosis is crucial to improving survival rates for many chronic illnesses.（早期诊断对提高许多慢性疾病的生存率至关重要。）
+  - *搭配*: be crucial to / for 对……至关重要；play a crucial role in 在……中起关键作用；at a crucial moment 在关键时刻
+- **vital** `adj.` /ˈvaɪtl/ — 极其重要的，生死攸关的；充满活力的
+  - *Collins*: If you say that something is vital, you mean that it is necessary or very important for the success or continued existence of something.
+  - *例句*: It is vital that emergency exits remain unobstructed at all times.（紧急出口必须时刻保持畅通无阻，这一点至关重要。）
+  - *搭配*: be vital to / for 对……极其重要；of vital importance 至关重要；vital signs 生命体征
+- **essential** `adj. / n.` /ɪˈsenʃl/ — 必不可少的，基本的；本质的；n. 必需品，要素
+  - *Collins*: Something that is essential is extremely important or absolutely necessary to a particular subject, situation, or activity.
+  - *例句*: Accurate punctuation is essential for conveying precise meaning in legal writing.（在法律写作中，准确的标点对传达精确含义必不可少。）
+  - *搭配*: be essential to / for 对……必不可少；it is essential that... (should) do 必须……（虚拟语气）
+- **indispensable** `adj.` /ˌɪndɪˈspensəbl/ — 不可或缺的，绝对必需的（语气最强）
+  - *Collins*: If you say that someone or something is indispensable, you mean that they are absolutely essential and other people or things cannot function without them.
+  - *例句*: A reliable bilingual dictionary remains an indispensable tool for translation majors.（一本可靠的双语词典仍是翻译专业学生不可或缺的工具。）
+  - *搭配*: be indispensable to / for 对……不可或缺
+
+#### G77 · consequence / outcome / aftermath / repercussion
+> **辨析总纲**：近义范畴：结果、后果与余波。精准区分“逻辑后果”“最终结果（中性）”“灾难/战争后的余波”与“深远的负面反响”。
+
+- **consequence** `n.` /ˈkɒnsɪkwəns/ — 后果，结果（常指行为导致的不良后果）；重要性
+  - *Collins*: The consequences of something are the results or effects of it, especially unpleasant ones.
+  - *例句*: Ignoring early maintenance warnings can have costly consequences down the line.（忽视早期维护警告可能会在日后造成代价高昂的后果。）
+  - *搭配*: as a consequence (of) 结果，由于；in consequence (of) 因此，由于；of little / no consequence 无关紧要；face / suffer the consequences 承担后果
+- **outcome** `n.` /ˈaʊtkʌm/ — 结果，结局（中性，常指选举、比赛、谈判、实验的最终结果）
+  - *Collins*: The outcome of an activity, process, or situation is the situation that exists at the end of it.
+  - *例句*: It is still too early to predict the outcome of the parliamentary negotiations.（目前预测议会谈判的结果还为时尚早。）
+  - *搭配*: the outcome of (an election / a meeting / an experiment) ……的结果；a favourable / likely outcome 理想/可能的结果
+- **aftermath** `n.` /ˈɑːftəmæθ/ — （战争、灾难、重大事故的）后果，余波，善后时期
+  - *Collins*: The aftermath of an important event, especially a harmful one such as a war or disaster, is the situation that results from it.
+  - *例句*: International aid agencies coordinated relief efforts in the aftermath of the earthquake.（地震发生后，国际援助机构协调开展了救灾工作。）
+  - *搭配*: in the aftermath of 在……的余波中 / 在……之后
+- **repercussion** `n.` /ˌriːpəˈkʌʃn/ — （常用复数）间接后果，深远影响，负面反响
+  - *Collins*: If an action or event has repercussions, it causes unpleasant things to happen some time after the original action or event.
+  - *例句*: A sudden disruption in semiconductor supply could have global economic repercussions.（半导体供应的突然中断可能引发全球性的经济连锁反应。）
+  - *搭配*: have serious / far-reaching repercussions 产生严重/深远的负面影响
+
+#### G78 · income / revenue / wage / salary
+> **辨析总纲**：近义范畴：收入、税收与薪资。区分个人/家庭总收入、政府/企业营业收入、按小时/周计酬的工资与按月/年计酬的薪水。
+
+- **income** `n.` /ˈɪnkʌm/ — 收入，所得（个人或家庭来自工作、投资等的全部进项）
+  - *Collins*: Income is the money that a person or household earns or receives, as opposed to the money that they have to spend or pay out.
+  - *例句*: Rising rents consume a growing share of disposable income in major cities.（不断上涨的房租在大城市占据了可支配收入中越来越大的比例。）
+  - *搭配*: disposable / household / annual income 可支配/家庭/年收入；income tax 所得税；live within one's income 量入为出
+- **revenue** `n.` /ˈrevənjuː/ — （政府）财政收入，税收；（企业）营业收入，总营收
+  - *Collins*: Revenue is money that a company, organization, or government receives from its activities or from taxes.
+  - *例句*: Tax revenue fell sharply during the recession, squeezing municipal budgets.（经济衰退期间税收大幅下降，压缩了市政预算。）
+  - *搭配*: tax / government / advertising revenue 税收/财政收入/广告营收；generate revenue 创造营收
+- **wage** `n.` /weɪdʒ/ — 工资，报酬（常用复数，多指按小时、天或周支付给体力或兼职人员的工钱）
+  - *Collins*: Someone's wages are the amount of money that is regularly paid to them for the work that they do, usually calculated by the hour or week.
+  - *例句*: The legislature voted to raise the statutory minimum wage for service workers.（立法机构投票决定提高服务业工人的法定最低工资。）
+  - *搭配*: minimum / living wage 最低工资/维持生计的工资；wage gap / increase 工资差距/涨薪
+- **salary** `n.` /ˈsæləri/ — 薪水，年薪，月薪（多指专业人士或白领的固定薪资）
+  - *Collins*: A salary is the money that someone is paid each month or year by their employer, especially when they are in a profession such as teaching, law, or medicine.
+  - *例句*: The fellowship offers a competitive annual salary along with research funding.（该研究职位提供具有竞争力的年薪以及科研经费。）
+  - *搭配*: annual / monthly / starting salary 年薪/月薪/起薪；on a salary 领固定薪水
+
+#### G79 · border / boundary / frontier / margin
+> **辨析总纲**：近义范畴：边境、界线与边缘。区分国界线、抽象/地理分界线、边疆/学术前沿以及页边空白/利润率/余地。
+
+- **border** `n. / v.` /ˈbɔːdə(r)/ — 国界，边境；镶边；v. 与……接壤；近乎
+  - *Collins*: The border between two countries or regions is the dividing line between them. If one country borders another, it is next to it.
+  - *例句*: Tighter customs checks slowed freight trucks waiting to cross the border.（更严格的海关检查放慢了等待过境货运卡车的通行速度。）
+  - *搭配*: cross the border 越境；border on 接壤；接近，近乎（如 border on arrogance 近乎傲慢）
+- **boundary** `n.` /ˈbaʊndri/ — 分界线，边界（地理区域或抽象的学科/道德界限）
+  - *Collins*: The boundary of an area of land is an imaginary line that separates it from other areas. A boundary is also a limit of what is acceptable or possible.
+  - *例句*: Interdisciplinary projects often blur the traditional boundaries between humanities and computing.（跨学科项目常常模糊人文学科与计算科学之间的传统界限。）
+  - *搭配*: push / cross / blur the boundaries 突破/跨越/模糊界限；national / property boundary 国界/地界
+- **frontier** `n.` /ˈfrʌntɪə(r)/ — 国境，边疆；（科学、知识的）前沿，新领域
+  - *Collins*: A frontier is a border between two countries, or an area where people have never lived before. The frontiers of knowledge are the limits of what is currently known.
+  - *例句*: Quantum computing represents one of the most exciting frontiers of modern physics.（量子计算代表了现代物理学最激动人心的前沿领域之一。）
+  - *搭配*: push back the frontiers of knowledge / science 拓展知识/科学前沿；frontier town 边陲小镇
+- **margin** `n.` /ˈmɑːdʒɪn/ — 页边空白；边缘；差额，幅度；利润率；余地
+  - *Collins*: The margin of a page is the empty space at the side of the written or printed area. A margin is also the difference between two amounts, or extra time or money allowed for safety.
+  - *例句*: The candidate won the district election by a narrow margin of fewer than five hundred votes.（该候选人以不到五百票的微弱优势赢得了选区选举。）
+  - *搭配*: by a narrow / wide margin 以微弱/巨大优势；margin of error 误差范围；profit margin 利润率；leave no margin for error 不留容错余地
+
+#### G80 · flaw / fault / shortcoming / blunder
+> **辨析总纲**：近义范畴：缺陷、过错、短处与大错。精准区分“结构/逻辑瑕疵”“责任过失”“性格/能力短板”与“愚蠢的重大失误”。
+
+- **flaw** `n.` /flɔː/ — 瑕疵，裂痕，缺陷（尤指论证逻辑、制度设计或器物的内在破绽）
+  - *Collins*: A flaw in something such as a theory, system, or object is a fault or weakness that makes it less effective or valuable.
+  - *例句*: Peer reviewers quickly spotted a fundamental flaw in the study's sampling method.（同行评审专家很快发现了该研究抽样方法中的根本缺陷。）
+  - *搭配*: a fatal / fundamental / minor flaw 致命/根本/微小缺陷；flawless 完美无瑕的
+- **fault** `n. / v.` /fɔːlt/ — 过错，责任；故障，毛病；断层（地质）
+  - *Collins*: If a bad situation or mistake is your fault, you are responsible for causing it. A fault is also a defect in a machine or someone's character.
+  - *例句*: An electrical fault in the signalling box halted trains across the network.（信号箱的一处电路故障导致全线列车停运。）
+  - *搭配*: find fault with 挑剔，找茬；at fault 有过错，应负责任；to a fault 过分地，到了过头的地步
+- **shortcoming** `n.` /ˈʃɔːtkʌmɪŋ/ — 缺点，短处，不足之处（常用复数，语气较委婉客观）
+  - *Collins*: Someone's or something's shortcomings are the faults or weaknesses that they have.
+  - *例句*: Despite its minor shortcomings, the textbook remains an accessible guide for beginners.（尽管存在一些小不足，这本教材对初学者而言仍是通俗易懂的指南。）
+  - *搭配*: overcome / acknowledge one's shortcomings 克服/承认自身不足
+- **blunder** `n. / v.` /ˈblʌndə(r)/ — 愚蠢的错误，重大失误；v. 犯大错，跌跌撞撞地走
+  - *Collins*: A blunder is a big, stupid, or careless mistake.
+  - *例句*: Misquoting the ambassador's remarks proved to be an embarrassing diplomatic blunder.（错误引用大使的讲话被证明是一次令人尴尬的外交失误。）
+  - *搭配*: make / commit a serious / tactical blunder 犯下严重/策略性大错；blunder into 糊里糊涂地陷入
+
+#### G81 · praise / admire / commend / applaud
+> **辨析总纲**：近义范畴：赞扬、钦佩与嘉奖。区分日常表扬、由衷钦佩、正式嘉奖（commend）与鼓掌称赞（applaud）。
+
+- **praise** `v. / n.` /preɪz/ — 赞扬，表扬，称赞（最通用）
+  - *Collins*: If you praise someone or something, you express approval for their achievements or qualities.
+  - *例句*: The review praised the documentary for its balanced portrayal of rural artisans.（这篇评论称赞该纪录片对乡村手艺人的刻画客观均衡。）
+  - *搭配*: praise sb. for (doing) sth. 因某事表扬某人；sing the praises of 高度赞扬；in praise of 赞美……
+- **admire** `v.` /ədˈmaɪə(r)/ — 钦佩，赞赏，仰慕；观赏（风景）
+  - *Collins*: If you admire someone or something, you like and respect them very much.
+  - *例句*: Colleagues deeply admire her composure when handling unexpected media crises.（同事们非常钦佩她处理突发媒体危机时的沉着镇定。）
+  - *搭配*: admire sb. for sth. 因某事钦佩某人；in admiration 钦佩地
+- **commend** `v.` /kəˈmend/ — 正式赞扬，嘉奖；推荐（较正式）
+  - *Collins*: If you commend someone or something, you praise them formally, especially in public.
+  - *例句*: The municipal board commended the rescue crew for their swift response during the flood.（市政委员会正式嘉奖了救援队在洪灾中的迅速响应。）
+  - *搭配*: commend sb. for sth. 因某事嘉奖某人；commend sth. to sb. 向某人推荐某物
+- **applaud** `v.` /əˈplɔːd/ — 鼓掌欢迎；公开赞许，称赞（某项举措/决定）
+  - *Collins*: When a group of people applaud, they clap their hands to show approval. If you applaud an action or decision, you express strong approval of it.
+  - *例句*: Environmental groups applauded the legislature's decision to expand marine sanctuaries.（环保组织高度赞许立法机构扩大海洋保护区的决定。）
+  - *搭配*: applaud sb. for sth. 赞许某人做某事；a round of applause 一阵掌声
+
+#### G82 · criticize / reproach / rebuke / scold
+> **辨析总纲**：近义范畴：批评、责备与训斥。区分客观评判、温和惋惜式责备（reproach）、正式严厉斥责（rebuke）与长辈训斥（scold）。
+
+- **criticize** `v.` /ˈkrɪtɪsaɪz/ — 批评，指责；评论（作品）
+  - *Collins*: If you criticize someone or something, you express your disapproval of them by saying what you think is wrong with them.
+  - *例句*: Auditors criticized the agency for failing to keep transparent procurement records.（审计人员批评该机构未能保存透明的采购记录。）
+  - *搭配*: criticize sb. for (doing) sth. 因某事批评某人；constructive criticism 建设性批评
+- **reproach** `v. / n.` /rɪˈprəʊtʃ/ — 责备，指责，埋怨（多含失望或痛惜，语气较缓）
+  - *Collins*: If you reproach someone, you say or show that you are disappointed, upset, or annoyed because they have done something wrong.
+  - *例句*: She quietly reproached herself for forgetting to back up the interview recordings.（她暗自责备自己忘了备份采访录音。）
+  - *搭配*: reproach sb. for / with sth. 因某事责备某人；beyond / above reproach 无可指责
+- **rebuke** `v. / n.` /rɪˈbjuːk/ — 严厉指责，斥责，申斥（较正式，常为上级对下级或权威人士发出）
+  - *Collins*: If you rebuke someone, you speak severely to them because they have said or done something that you do not approve of.
+  - *例句*: The judge issued a sharp rebuke to the defence lawyer for interrupting the witness.（法官因辩护律师打断证人发言而对其予以严厉斥责。）
+  - *搭配*: rebuke sb. for sth. 因某事斥责某人；a stern / sharp rebuke 严厉的斥责
+- **scold** `v.` /skəʊld/ — 训斥，责骂（多指父母、老师责备孩子或下属）
+  - *Collins*: If you scold someone, you speak angrily to them because they have done something wrong.
+  - *例句*: The librarian gently scolded the visitors for speaking loudly in the quiet reading wing.（图书管理员轻声责备了在静音阅览区大声交谈的访客。）
+  - *搭配*: scold sb. for (doing) sth. 因某事责骂某人
+
+#### G83 · consent / approve / endorse / ratify
+> **辨析总纲**：近义范畴：同意、批准与背书。区分个人允许（consent）、官方核准（approve）、公开支持/背书（endorse）与正式签署批准条约（ratify）。
+
+- **consent** `v. / n.` /kənˈsent/ — 同意，准许（接 to）；n. 许可，同意
+  - *Collins*: If you consent to something, you agree to do it or allow it to happen.
+  - *例句*: Researchers must obtain informed consent from every participant prior to data collection.（研究人员在收集数据前必须取得每位参与者的知情同意。）
+  - *搭配*: consent to (doing) sth. 同意某事；by mutual consent 经双方同意；informed consent 知情同意
+- **approve** `v.` /əˈpruːv/ — 批准，核准（及物）；赞成，认可（不及物，接 of）
+  - *Collins*: If you approve of someone or something, you think they are good or acceptable. If an authority approves a plan or request, they officially agree to it.
+  - *例句*: The city planning board approved the blueprint for the pedestrian riverside park.（城市规划委员会批准了滨河步行公园的设计蓝图。）
+  - *搭配*: approve of 赞成，认可；approve a plan / budget / application 批准计划/预算/申请
+- **endorse** `v.` /ɪnˈdɔːs/ — 公开支持，赞同；为（产品）代言；在支票背面签字（背书）
+  - *Collins*: If you endorse someone or something, you say publicly that you support or approve of them.
+  - *例句*: Several leading medical associations have endorsed the updated childhood vaccination schedule.（多家权威医学协会已公开支持更新后的儿童疫苗接种计划。）
+  - *搭配*: endorse a candidate / policy / product 支持候选人/赞同政策/代言产品
+- **ratify** `v.` /ˈrætɪfaɪ/ — （正式投票或签署）批准，认可（条约、协议、宪法修正案）
+  - *Collins*: When national leaders or organizations ratify a treaty or written agreement, they make it official by signing it or voting for it.
+  - *例句*: Over a hundred nations have ratified the maritime biodiversity accord.（一百多个国家已正式批准该海洋生物多样性协定。）
+  - *搭配*: ratify a treaty / agreement / convention 批准条约/协议/公约
+
+#### G84 · refuse / reject / decline / repudiate
+> **辨析总纲**：近义范畴：拒绝、驳回与断然否认。区分直接拒绝、否决淘汰、礼貌谢绝（decline）与正式断绝/否认（repudiate）。
+
+- **refuse** `v.` /rɪˈfjuːz/ — 拒绝，回绝（直接且语气明确，可接 to do）
+  - *Collins*: If you refuse to do something, you deliberately do not do it, or you say firmly that you will not do it.
+  - *例句*: The witness refused to answer questions without his legal representative present.（在法律代表不在场的情况下，证人拒绝回答问题。）
+  - *搭配*: refuse to do sth. 拒绝做某事；flatly refuse 断然拒绝
+- **reject** `v. / n.` /rɪˈdʒekt/ (v.); /ˈriːdʒekt/ (n.) — 拒绝接受，驳回（提案/申请）；排斥（器官移植）
+  - *Collins*: If you reject a proposal, request, or offer, you do not accept it or agree to it.
+  - *例句*: The editorial board rejected the manuscript because its methodology lacked rigour.（编辑委员会因方法论不够严谨而退回了该稿件。）
+  - *搭配*: reject a proposal / application / claim 驳回提案/拒绝申请/否认主张
+- **decline** `v. / n.` /dɪˈklaɪn/ — 婉言谢绝，谢绝（正式且礼貌）；下降，衰退
+  - *Collins*: If you decline something or decline to do something, you politely refuse it. If something declines, it becomes less in quantity, importance, or strength.
+  - *例句*: The visiting scholar politely declined the invitation due to a prior teaching commitment.（因早先已有教学安排，这位访问学者礼貌谢绝了邀请。）
+  - *搭配*: decline an invitation / offer 婉拒邀请/提议；decline to comment 拒绝置评；on the decline 在衰退中
+- **repudiate** `v.` /rɪˈpjuːdieɪt/ — 断然否认，驳斥；拒绝履行（债务/条约）；与……断绝关系
+  - *Collins*: If you repudiate something or someone, you show that you strongly disagree with them and do not want to be connected with them.
+  - *例句*: The administration swiftly repudiated any suggestion that it had altered the census figures.（当局迅速驳斥了有关其篡改人口普查数据的任何说法。）
+  - *搭配*: repudiate a claim / debt / treaty 驳斥主张/拒付债务/废止条约
+
+#### G85 · predict / forecast / foresee / anticipate
+> **辨析总纲**：近义范畴：预测、预报与预料。区分一般预测、基于数据的专业预报（天气/经济）、预见（foresee）与预料并提前应对（anticipate）。
+
+- **predict** `v.` /prɪˈdɪkt/ — 预言，预测（最通用，指根据经验或推理说出未来事件）
+  - *Collins*: If you predict an event, you say that it will happen in the future.
+  - *例句*: Demographers predict that urban populations in developing regions will keep expanding.（人口学家预测，发展中地区的城市人口将继续增长。）
+  - *搭配*: predict the future / outcome 预测未来/结果；unpredictable 难以预测的
+- **forecast** `v. / n.` /ˈfɔːkɑːst/ — 预报，预测（尤指天气、经济趋势、销售数据，过去式与过去分词同形或加 -ed）
+  - *Collins*: If someone forecasts something, they say what they think is going to happen in the future, usually on the basis of technical information.
+  - *例句*: Meteorologists forecast heavy coastal gusts throughout the holiday weekend.（气象学家预报整个假期周末沿海都将出现强阵风。）
+  - *搭配*: weather / economic / sales forecast 天气预报/经济预测/销售预测
+- **foresee** `v.` /fɔːˈsiː/ — 预见，预知（凭借洞察力提前看到未来问题或变化）
+  - *Collins*: If you foresee something, you expect and believe that it will happen.
+  - *例句*: Few observers foresaw how rapidly remote work would reshape commercial real estate.（很少有观察人士预见到远程办公会如此迅速地重塑商业地产。）
+  - *搭配*: in the foreseeable future 在可预见的将来（过去式 foresaw，过去分词 foreseen）
+- **anticipate** `v.` /ænˈtɪsɪpeɪt/ — 预料，预期（并提前做好准备）；热切期待（后接动名词）
+  - *Collins*: If you anticipate an event, you realize in advance that it may happen and you are prepared for it.
+  - *例句*: The hospital expanded its emergency ward to anticipate a surge in winter admissions.（医院扩建了急诊病房，以应对冬季就诊人数的激增。）
+  - *搭配*: anticipate doing sth. 预料/期待做某事；in anticipation of 预期……，为迎接……
+
+#### G86 · imitate / mimic / simulate / duplicate
+> **辨析总纲**：近义范畴：模仿、模拟与复制。区分学习式模仿、滑稽模仿（mimic）、科学/情景模拟（simulate）与一模一样地复制（duplicate）。
+
+- **imitate** `v.` /ˈɪmɪteɪt/ — 模仿，仿效（举止、风格、发音等）
+  - *Collins*: If you imitate someone, you copy what they do or produce.
+  - *例句*: Young writers often imitate the cadence of their favourite novelists before finding their own voice.（年轻作家在形成个人风格之前，常常会模仿喜爱的小说家的行文节奏。）
+  - *搭配*: imitate sb.'s style / accent 模仿某人的风格/口音；in imitation of 仿照……
+- **mimic** `v. / n.` /ˈmɪmɪk/ — 模仿（言行声音，常含逗趣或讽刺）；（生物/材料）模拟
+  - *Collins*: If you mimic someone, you imitate their speech or behaviour, often in order to make people laugh.
+  - *例句*: The synthetic fibre is engineered to mimic the warmth and breathability of natural wool.（这种合成纤维经专门设计，可模拟天然羊毛的保暖性与透气性。）
+  - *搭配*: mimic sb.'s voice / gestures 模仿某人的声音/动作（过去式 mimicked）
+- **simulate** `v.` /ˈsɪmjuleɪt/ — 模拟，仿真（飞行、实验、条件）；假装
+  - *Collins*: If you simulate an action or a feeling, you pretend that you are doing it or feeling it. A computer model simulates a real process so that it can be studied.
+  - *例句*: Trainee pilots spend hundreds of hours in chambers that simulate severe turbulence.（实习飞行员要在模拟剧烈气流的舱室中训练数百小时。）
+  - *搭配*: simulate conditions / flight / an earthquake 模拟环境/飞行/地震；computer simulation 计算机仿真
+- **duplicate** `v. / n. / adj.` /ˈdjuːplɪkeɪt/ (v.); /ˈdjuːplɪkət/ (n./adj.) — 复制，重复（工作/实验）；n. 副本，复制品
+  - *Collins*: If you duplicate something that has already been done, you repeat it or make an exact copy of it.
+  - *例句*: Better coordination between departments prevented teams from duplicating research efforts.（部门间更顺畅的协作避免了各团队重复开展相同研究。）
+  - *搭配*: in duplicate 一式两份；duplicate efforts / results 重复劳动/复现结果
+
+#### G87 · modify / revise / amend / rectify
+> **辨析总纲**：近义范畴：修改、修订与纠正。精准区分：modify（局部调整优化）、revise（审阅修订文稿/意见）、amend（依法修订法案/条款）、rectify（纠正错误/失衡）。
+
+- **modify** `v.` /ˈmɒdɪfaɪ/ — 修改，改进，微调（使更合适或缓和）；（语法）修饰
+  - *Collins*: If you modify something, you change it slightly, usually in order to improve it or make it more acceptable.
+  - *例句*: The architect modified the staircase layout to improve wheelchair accessibility.（建筑师调整了楼梯布局，以改善轮椅无障碍通行条件。）
+  - *搭配*: genetically modified (GM) 转基因的；modify a plan / design / behaviour 调整计划/设计/改变行为
+- **revise** `v.` /rɪˈvaɪz/ — 修订（书稿/法规），修正（看法/估算）；复习（英式）
+  - *Collins*: If you revise the way you think about something, or revise an estimate or text, you adjust or correct it in light of new information.
+  - *例句*: The central bank revised its annual inflation forecast slightly downward.（央行将年度通胀预测略微下调。）
+  - *搭配*: revise a draft / edition / forecast 修订草稿/版本/修正预测
+- **amend** `v.` /əˈmend/ — （正式）修订，修正（法律、宪法、合同条款）
+  - *Collins*: If you amend something that has been written such as a law or formal document, you change it slightly in order to improve it or make it more accurate.
+  - *例句*: Parliament voted to amend the data protection act to cover biometric records.（议会投票决定修订数据保护法，将生物识别记录纳入其中。）
+  - *搭配*: amend a law / constitution / contract 修订法律/宪法/合同；make amends for 补偿，赔罪
+- **rectify** `v.` /ˈrektɪfaɪ/ — 纠正，矫正，补救（错误、缺陷或不公局面，较正式）
+  - *Collins*: If you rectify something that is wrong, you change it so that it becomes right or satisfactory.
+  - *例句*: The billing department promised to rectify the overcharge within three business days.（账单部门承诺在三个工作日内纠正多收费用的错误。）
+  - *搭配*: rectify a mistake / error / situation / imbalance 纠正错误/改善局面/纠正失衡
+
+#### G88 · accumulate / assemble / compile / gather
+> **辨析总纲**：近义范畴：积累、集合与汇编。区分日积月累（accumulate）、集会/装配（assemble）、编纂词典/资料（compile）与通用聚集（gather）。
+
+- **accumulate** `v.` /əˈkjuːmjəleɪt/ — 积累，积聚，堆积（财富、经验、数据、灰尘）
+  - *Collins*: When you accumulate things or when they accumulate, they collect or are gathered over a period of time.
+  - *例句*: Over two decades of fieldwork, the linguist accumulated thousands of rare audio recordings.（在二十年的田野调查中，这位语言学家积累了数千份珍贵录音。）
+  - *搭配*: accumulate wealth / experience / evidence / debt 积累财富/经验/证据/负债
+- **assemble** `v.` /əˈsembl/ — 集合，聚集（人群）；装配，组装（机器/部件）
+  - *Collins*: When people assemble, or when someone assembles them, they come together in a group for a particular purpose. To assemble a machine means to fit its parts together.
+  - *例句*: Students assembled in the main auditorium to hear the commencement address.（学生们聚集在大礼堂聆听毕业典礼致辞。）
+  - *搭配*: assembly line 装配线，流水线；assemble a team / evidence 组建团队/汇集证据
+- **compile** `v.` /kəmˈpaɪl/ — 汇编，编纂（词典、报告、数据表）；编译（计算机）
+  - *Collins*: When you compile something such as a report, book, or programme, you produce it by collecting and putting together many pieces of information.
+  - *例句*: It took a team of lexicographers twelve years to compile the bilingual historical dictionary.（一支词典编纂团队耗时十二年编成了这部双语历史词典。）
+  - *搭配*: compile a dictionary / list / report / database 编纂词典/编制清单/汇编报告/建立数据库
+- **gather** `v.` /ˈɡæðə(r)/ — 聚集，收集；采集；推测，领会（I gather that...）
+  - *Collins*: If people gather somewhere, they come together in a group. If you gather information or crops, you collect them. If you gather that something is true, you infer it from what you have heard.
+  - *例句*: From the tone of her email, I gather that the committee has already reached a consensus.（从她邮件的语气来看，我推测委员会已经达成共识。）
+  - *搭配*: gather momentum / speed 势头渐强/加速；gather strength 积蓄力量
+
+#### G89 · scatter / disperse / dissipate / diffuse
+> **辨析总纲**：近义范畴：分散、驱散与扩散。区分四处撒落（scatter）、驱散人群/云雾（disperse）、逐渐消散/挥霍（dissipate）与光线/知识/气体温和扩散（diffuse）。
+
+- **scatter** `v.` /ˈskætə(r)/ — 撒，撒播；使四散奔逃，零星分布
+  - *Collins*: If you scatter things over an area, you throw or drop them so that they spread all over the area. If a group of people scatters, they suddenly move away in different directions.
+  - *例句*: A sudden gust of wind scattered the loose lecture notes across the courtyard.（一阵突如其来的大风把散落的讲义吹得满院都是。）
+  - *搭配*: be scattered across / over 零星分布于……
+- **disperse** `v.` /dɪˈspɜːs/ — 驱散，解散（人群）；散开，消散（云雾、烟尘）
+  - *Collins*: When a group of people disperses or is dispersed, they separate and go in different directions. When clouds or fog disperse, they break up and disappear.
+  - *例句*: Morning sunlight gradually dispersed the thick mist hanging over the harbour.（晨光渐渐驱散了笼罩在港口上空的浓雾。）
+  - *搭配*: disperse a crowd / demonstrators / fog 驱散人群/示威者/雾气
+- **dissipate** `v.` /ˈdɪsɪpeɪt/ — （情绪、疑虑、雾气、能量）逐渐消散；挥霍（精力/金钱）
+  - *Collins*: When something such as a feeling, cloud, or heat dissipates, or when you dissipate it, it becomes less strong until it disappears completely.
+  - *例句*: Initial anxiety among the newcomers soon dissipated after the warm welcome dinner.（在温馨的欢迎晚宴后，新人们最初的焦虑很快烟消云散。）
+  - *搭配*: dissipate tension / fear / heat / energy 消除紧张/恐惧/散热/消耗精力
+- **diffuse** `v. / adj.` /dɪˈfjuːz/ (v.); /dɪˈfjuːs/ (adj.) — 扩散，传播（气体、光线、知识、文化）；adj. 漫射的；冗长分散的
+  - *Collins*: If something such as gas, heat, or knowledge diffuses, it spreads gradually over a wide area or among many people.
+  - *例句*: Frosted glass panels diffuse harsh afternoon sunlight into a soft, even glow.（磨砂玻璃板将刺眼的午后阳光漫射成柔和均匀的光线。）
+  - *搭配*: diffuse light / knowledge / tension 漫射光线/传播知识/缓和紧张（注意与 defuse 拆除引信/缓和危机 区分）
+
+#### G90 · tolerate / withstand / sustain / undergo
+> **辨析总纲**：近义范畴：容忍、经受与承受。专四高频考查搭配差异：tolerate（容忍行为/差异）、withstand（抵御冲击/考验）、sustain（遭受重创/维持）、undergo（经历手术/变革）。
+
+- **tolerate** `v.` /ˈtɒləreɪt/ — 容忍，宽容（不同观点/不良行为）；耐受（药物/恶劣环境）
+  - *Collins*: If you tolerate a situation or person, you accept them although you do not particularly like them.
+  - *例句*: The university does not tolerate any form of plagiarism in academic submissions.（学校绝不容忍学术作业中任何形式的抄袭行为。）
+  - *搭配*: tolerate doing sth. 容忍做某事；zero tolerance 零容忍
+- **withstand** `v.` /wɪðˈstænd/ — 经受住，抵御，顶住（压力、暴风雨、严密审查）
+  - *Collins*: If something or someone withstands a force or action, they survive it or do not give in to it.
+  - *例句*: Modern coastal bridges are engineered to withstand extreme typhoon winds.（现代沿海桥梁的设计能够抵御极端台风风力。）
+  - *搭配*: withstand pressure / criticism / scrutiny / the test of time 顶住压力/经受批评/经得起审查/经受时间考验
+- **sustain** `v.` /səˈsteɪn/ — 维持，保持（增长/生命）；遭受（伤痛/损失）；支撑
+  - *Collins*: If you sustain something, you continue it or maintain it for a period of time. If you sustain an injury or loss, you suffer it.
+  - *例句*: Several coastal piers sustained structural damage during the winter storm.（冬季风暴期间，几座沿海码头遭受了结构性损坏。）
+  - *搭配*: sustain injuries / losses / damage 受伤/遭受损失/受损；sustain economic growth 维持经济增长
+- **undergo** `v.` /ˌʌndəˈɡəʊ/ — 经历，经受，接受（手术、变革、测试、培训）
+  - *Collins*: If you undergo something necessary or unpleasant, it happens to you.
+  - *例句*: The historic theatre will undergo a comprehensive acoustic renovation next spring.（这座历史剧院将于明年春季进行全面声学翻修。）
+  - *搭配*: undergo surgery / treatment / training / transformation 接受手术/治疗/培训/经历转型；（过去式 underwent，过去分词 undergone）
+
+#### G91 · promote / foster / facilitate / boost
+> **辨析总纲**：近义范畴：促进、培育与助推。区分推广/晋升（promote）、悉心培育氛围/关系（foster）、使过程更顺畅（facilitate）与强劲提振（boost）。
+
+- **promote** `v.` /prəˈməʊt/ — 促进，推动；促销，宣传；提拔，晋升
+  - *Collins*: If people promote something, they help or encourage it to happen, increase, or be accepted. If someone is promoted, they are given a more important job.
+  - *例句*: Community gardens promote both biodiversity and stronger neighbourhood ties.（社区花园既促进了生物多样性，也增进了邻里关系。）
+  - *搭配*: promote growth / cooperation / awareness 促进增长/合作/提高意识；be promoted to 晋升为……
+- **foster** `v. / adj.` /ˈfɒstə(r)/ — 培养，促进，助长（信任、创新、合作精神）；寄养，代养
+  - *Collins*: To foster something such as an activity or idea means to help it to develop.
+  - *例句*: Small seminar classes are designed to foster critical dialogue among undergraduates.（小班研讨课旨在培养本科生之间的批判性对话氛围。）
+  - *搭配*: foster innovation / trust / a sense of belonging 培养创新精神/增进信任/培育归属感；foster parents 养父母
+- **facilitate** `v.` /fəˈsɪlɪteɪt/ — 促进，使便利，使更容易进行（正式，多指流程、交流、学习）
+  - *Collins*: To facilitate an action or process, especially one that you would like to happen, means to make it easier or more likely to happen.
+  - *例句*: High-speed digital archives have greatly facilitated cross-border historical research.（高速数字档案馆极大地便利了跨境历史研究。）
+  - *搭配*: facilitate communication / learning / trade / access 促进交流/便于学习/便利贸易/方便获取
+- **boost** `v. / n.` /buːst/ — 推动，提高，提振（信心、士气、销量、免疫）；n. 提振，推动力
+  - *Collins*: If one thing boosts another, it causes it to increase, improve, or be more successful.
+  - *例句*: Direct rail links are expected to boost regional tourism throughout the off-season.（直达铁路线有望在淡季大力提振地区旅游业。）
+  - *搭配*: boost confidence / morale / productivity / sales 提振信心/鼓舞士气/提高生产力/促进销量
+
+#### G92 · hinder / hamper / impede / obstruct
+> **辨析总纲**：近义范畴：阻碍、妨碍与堵塞。专四高频考查介词搭配（hinder...from）及语义侧重（impede 拖慢进程，obstruct 物理堵塞/阻挠执法）。
+
+- **hinder** `v.` /ˈhɪndə(r)/ — 阻碍，妨碍，耽搁（使难以推进）
+  - *Collins*: If something hinders you, it makes it more difficult for you to do something or make progress.
+  - *例句*: Limited laboratory funding hindered the team's efforts to scale up the clinical trial.（实验室经费有限，阻碍了团队扩大临床试验规模的努力。）
+  - *搭配*: hinder sb./sth. from doing sth. 妨碍某人/某事做……；hinder progress / development 阻碍进展/发展
+- **hamper** `v.` /ˈhæmpə(r)/ — 妨碍，牵制，束缚（如恶劣天气妨碍救援）
+  - *Collins*: If someone or something hampers you, they make it difficult for you to do what you are trying to do.
+  - *例句*: Torrential rain and washed-out roads severely hampered rescue operations in the hills.（倾盆大雨和被冲毁的道路严重妨碍了山区的救援行动。）
+  - *搭配*: be hampered by 受阻于……
+- **impede** `v.` /ɪmˈpiːd/ — 妨碍，阻止，延缓（水流、交通、经济或进展，较正式）
+  - *Collins*: If you impede someone or something, you make their movement, development, or progress difficult.
+  - *例句*: Trade tariffs and bureaucratic red tape can seriously impede cross-border supply chains.（贸易关税和繁文缛节会严重阻碍跨境供应链运转。）
+  - *搭配*: impede progress / growth / the flow of 阻碍进展/增长/流动
+- **obstruct** `v.` /əbˈstrʌkt/ — 堵塞（道路/视线）；阻挠，妨碍（司法/进程）
+  - *Collins*: To obstruct a road, path, or view means to block it. To obstruct a process or person means to deliberately try to stop them from succeeding.
+  - *例句*: Fallen branches obstructed the narrow mountain lane until crews arrived at dawn.（倒下的树枝堵住了狭窄的山道，直到抢修人员黎明时分赶到。）
+  - *搭配*: obstruct justice / traffic / one's view 妨碍司法公正/阻塞交通/遮挡视线
+
+#### G93 · replace / substitute / supersede / displace
+> **辨析总纲**：近义范畴：代替、取代与顶替。专四必考句型方向：replace A with B（用B换A）vs substitute B for A（用B替代 A）！
+
+- **replace** `v.` /rɪˈpleɪs/ — 取代，替换；把……放回原处
+  - *Collins*: If one thing or person replaces another, they take their place and perform their role.
+  - *例句*: The library replaced its outdated card catalogue with an online search portal.（图书馆用在线检索门户取代了过时的卡片目录。）
+  - *搭配*: replace A with / by B 用B取代A（A是旧物，B是新物）
+- **substitute** `v. / n.` /ˈsʌbstɪtjuːt/ — 用……代替（注意与 replace 宾语顺序相反）；n. 替代品，替补
+  - *Collins*: If you substitute one thing for another, you use the first thing instead of the second.
+  - *例句*: Bakers can substitute applesauce for butter to reduce saturated fat in muffins.（烘焙时可以用苹果泥代替黄油，以减少松饼中的饱和脂肪。）
+  - *搭配*: substitute B for A 用B代替A（B是替代者，A是被替者）；a substitute for ……的替代品
+- **supersede** `v.` /ˌsuːpəˈsiːd/ — 取代，替代（尤指更先进、更新的事物淘汰旧事物，正式）
+  - *Collins*: If something is superseded by something newer, it is replaced because it has become old-fashioned or less effective.
+  - *例句*: Digital streaming platforms have largely superseded physical compact discs.（数字流媒体平台已在很大程度上取代了实体光盘。）
+  - *搭配*: be superseded by 被更新的……所取代
+- **displace** `v.` /dɪsˈpleɪs/ — 迫使（人）背井离乡；取代，顶替（岗位/生态位）；排开（水）
+  - *Collins*: If a group of people is displaced, they are forced to leave the place where they normally live. If one thing displaces another, it takes its place.
+  - *例句*: Severe seasonal flooding displaced thousands of families along the lower river basin.（严重的季节性洪灾迫使河流下游数千户家庭背井离乡。）
+  - *搭配*: displaced persons 流离失所者；displace traditional jobs 取代传统岗位
+
+#### G94 · puzzle / perplex / bewilder / baffle
+> **辨析总纲**：近义范畴：困惑、迷惑与难倒。程度递增：puzzle（一般费解）→ perplex（复杂纠结）→ bewilder（眼花缭乱茫然失措）→ baffle（彻底难倒百思不得其解）。
+
+- **puzzle** `v. / n.` /ˈpʌzl/ — 使困惑，使费解；苦思冥想（puzzle over）；n. 难题，谜
+  - *Collins*: If something puzzles you, you do not understand it and feel confused.
+  - *例句*: The sudden disappearance of the coastal bird colony puzzled local ornithologists.（沿海鸟群的突然消失令当地鸟类学家感到费解。）
+  - *搭配*: puzzle over 苦苦思索；be puzzled about / by 对……感到困惑
+- **perplex** `v.` /pəˈpleks/ — 使困惑，使不知所措（因情况复杂难以决断）
+  - *Collins*: If something perplexes you, it confuses and worries you because you do not understand it or know how to deal with it.
+  - *例句*: The contradictory clauses in the tenancy agreement perplexed even experienced lawyers.（租赁协议中自相矛盾的条款连经验丰富的律师都感到棘手费解。）
+  - *搭配*: a perplexed look / expression 困惑不解的神情
+- **bewilder** `v.` /bɪˈwɪldə(r)/ — 使茫然，使晕头转向（因选择过多、信息过载或环境陌生）
+  - *Collins*: If something bewilders you, it is so confusing or complicated that you cannot understand it or decide what to do.
+  - *例句*: First-time visitors are often bewildered by the labyrinth of exits in the subway hub.（初次到访的游客常常会被地铁枢纽迷宫般的出口弄得晕头转向。）
+  - *搭配*: a bewildering array / variety of 令人眼花缭乱的一系列……
+- **baffle** `v.` /ˈbæfl/ — 使百思不得其解，难倒（超出理解力，语气最强）
+  - *Collins*: If something baffles you, you cannot understand it or explain it at all.
+  - *例句*: The rare neurological condition continued to baffle specialists for nearly a decade.（这种罕见的神经系统疾病在近十年里一直令专家们百思不得其解。）
+  - *搭配*: be completely baffled by 对……彻底摸不着头脑
+
+#### G95 · candid / frank / sincere / outspoken
+> **辨析总纲**：近义范畴：坦率的、真诚的与直言不讳的。区分坦诚客观（candid）、直爽坦白（frank）、诚挚恳切（sincere）与大胆直言（outspoken）。
+
+- **candid** `adj.` /ˈkændɪd/ — 坦率的，直言的，公正不讳的；（照片）抓拍的
+  - *Collins*: When you are candid about something or with someone, you speak honestly and openly, even if the truth is slightly uncomfortable.
+  - *例句*: In a candid memoir, the former diplomat reflected openly on past policy missteps.（在一本坦诚的回忆录中，这位前外交官公开反思了过往的政策失误。）
+  - *搭配*: a candid assessment / discussion / interview 坦诚的评估/讨论/访谈；to be candid 坦白说
+- **frank** `adj.` /fræŋk/ — 坦白的，直率的，不拐弯抹角的
+  - *Collins*: If you are frank, you state or express things in an open and honest way, without hiding your feelings.
+  - *例句*: To be quite frank, the current draft still requires substantial structural editing.（坦白说，目前的初稿仍需要大幅度的结构修改。）
+  - *搭配*: to be frank / frankly speaking 坦白说；a frank exchange of views 坦诚交换意见
+- **sincere** `adj.` /sɪnˈsɪə(r)/ — 真诚的，诚挚的，发自内心的（侧重情感真挚不虚伪）
+  - *Collins*: If you say that someone is sincere, you approve of them because they really mean the things they say and feel.
+  - *例句*: Please accept my sincere apologies for the inconvenience caused by the rescheduling.（对于改期带来的不便，请接受我诚挚的歉意。）
+  - *搭配*: sincere apologies / thanks / sympathy 诚挚的歉意/感谢/慰问
+- **outspoken** `adj.` /ˌaʊtˈspəʊkən/ — 直言不讳的，坦率敢言的（常指公开大胆地批评权威或发表观点）
+  - *Collins*: If you describe someone as outspoken, you mean they express their opinions freely and boldly, even when they may offend others.
+  - *例句*: She has long been an outspoken advocate for stronger tenant protections.（她长期以来一直是加强租户权益保护的直言倡导者。）
+  - *搭配*: an outspoken critic / advocate 直言不讳的批评者/倡导者
+
+#### G96 · arrogant / haughty / conceited / complacent
+> **辨析总纲**：近义范畴：傲慢的、自负的与自满的。专四高频考查 complacent（沾沾自喜、安于现状而疏忽，常接 about）。
+
+- **arrogant** `adj.` /ˈærəɡənt/ — 傲慢的，自大的，目中无人的
+  - *Collins*: Someone who is arrogant behaves in a proud, unpleasant way towards other people because they believe that they are more important than others.
+  - *例句*: His arrogant dismissal of junior colleagues' suggestions eroded team morale.（他傲慢地驳回年轻同事的建议，挫伤了团队士气。）
+  - *搭配*: an arrogant tone / attitude 傲慢的语气/态度
+- **haughty** `adj.` /ˈhɔːti/ — 高傲的，目空一切的，趾高气扬的（侧重神态举止高人一等）
+  - *Collins*: If you describe someone as haughty, you disapprove of them because they act in a proud, unfriendly way and treat others as inferior.
+  - *例句*: The concierge greeted the travel-worn guests with a distinctly haughty stare.（门童用明显高傲的目光打量着风尘仆仆的客人。）
+  - *搭配*: a haughty manner / disdain 高傲的举止/轻蔑
+- **conceited** `adj.` /kənˈsiːtɪd/ — 自负的，自鸣得意的，爱虚荣的（过分自我陶醉）
+  - *Collins*: If you say someone is conceited, you are criticizing them because they are excessively proud of their own abilities or appearance.
+  - *例句*: Fame never made the pianist conceited; she remained approachable throughout her life.（名望从未让这位钢琴家变得自负；她一生都平易近人。）
+  - *搭配*: overly conceited 过于自负的
+- **complacent** `adj.` /kəmˈpleɪsnt/ — 自满的，沾沾自喜的，安于现状而不思进取的（专四高频词）
+  - *Collins*: A complacent person is very pleased with themselves or feels that they do not need to do anything about a situation, even though the situation may be uncertain or dangerous.
+  - *例句*: Despite leading the market for a decade, the firm cannot afford to grow complacent about cybersecurity.（尽管引领市场十年，该公司在网络安全方面绝不能沾沾自喜、掉以轻心。）
+  - *搭配*: be / become complacent about 对……沾沾自喜/掉以轻心
+
+#### G97 · fragile / brittle / delicate / frail
+> **辨析总纲**：近义范畴：易碎的、脆的、精致的与虚弱的。精准区分物体易碎（fragile）、硬而易折（brittle）、精巧微妙（delicate）与年迈体弱（frail）。
+
+- **fragile** `adj.` /ˈfrædʒaɪl/ — 易碎的，脆弱的（玻璃器皿、生态系统、和平、经济复苏）
+  - *Collins*: If you describe a situation or object as fragile, you mean that it is weak or easily damaged or destroyed.
+  - *例句*: Alpine meadows are extraordinarily fragile ecosystems that take decades to recover from trampling.（高山草甸是极其脆弱的生态系统，一旦遭到踩踏需要数十年才能恢复。）
+  - *搭配*: a fragile ecosystem / economy / peace 脆弱的生态/经济/和平；handle with care: fragile 轻拿轻放：易碎品
+- **brittle** `adj.` /ˈbrɪtl/ — 脆的，硬而易折的（干树枝、老旧塑料、骨骼）；（语气/关系）紧绷易裂的
+  - *Collins*: An object or substance that is brittle is hard but easily broken or snapped.
+  - *例句*: Extreme sub-zero cold caused the rubber seals to turn brittle and crack.（零下极寒天气导致橡胶密封圈变脆开裂。）
+  - *搭配*: brittle bones / twigs / plastic 脆弱的骨骼/枯枝/脆化塑料
+- **delicate** `adj.` /ˈdelɪkət/ — 精致的，娇嫩的；微妙棘手的（谈判/平衡）；清淡细腻的
+  - *Collins*: Something that is delicate is finely made and easily damaged. A delicate situation requires very careful handling to avoid upsetting people.
+  - *例句*: Mediators faced the delicate task of balancing historical claims with modern economic needs.（调解人员面临着一项微妙的任务：平衡历史诉求与现代经济需求。）
+  - *搭配*: a delicate balance / matter / negotiation 微妙的平衡/棘手的问题/敏感的谈判
+- **frail** `adj.` /freɪl/ — 虚弱的，体弱的（尤指老人或久病者）；薄弱的
+  - *Collins*: Someone who is frail is not very strong or healthy, especially because of old age or illness.
+  - *例句*: Community volunteers deliver hot meals daily to frail elderly residents living alone.（社区志愿者每天为独居的体弱老人配送热餐。）
+  - *搭配*: frail health / elderly 体弱/年迈体衰的老人
+
+#### G98 · genuine / authentic / legitimate / valid
+> **辨析总纲**：近义范畴：真实的、正宗的、合法的与有效的。区分真挚非伪造（genuine）、经鉴定属实/地道（authentic）、合法正当（legitimate）与证件/论据有效（valid）。
+
+- **genuine** `adj.` /ˈdʒenjuɪn/ — 真正的，真品的；真诚的，发自内心的
+  - *Collins*: Genuine is used to describe people and things that are exactly what they appear to be, and are not false or an imitation.
+  - *例句*: Her genuine curiosity about local dialects immediately put the interviewees at ease.（她对当地风土方言真诚的好奇心立刻让受访者放松下来。）
+  - *搭配*: genuine leather / concern / interest 真皮/真诚的关切/由衷的兴趣
+- **authentic** `adj.` /ɔːˈθentɪk/ — 真迹的，确凿可信的；地道的，正宗的（菜肴、文化体验）
+  - *Collins*: If something is authentic, it is real, true, or what people say it is, rather than a copy or imitation.
+  - *例句*: Curators used pigment analysis to verify that the landscape scroll was authentic.（策展人通过颜料分析证实这幅山水卷轴系真迹。）
+  - *搭配*: authentic documents / cuisine / voice 真实文献/地道菜肴/真实声音
+- **legitimate** `adj. / v.` /lɪˈdʒɪtɪmət/ — 合法的，依法认可的；合情合理的，正当的
+  - *Collins*: Something that is legitimate is acceptable according to the law, or reasonable and fair.
+  - *例句*: Residents raised legitimate concerns about noise levels near the proposed freight depot.（居民们就拟建货运站附近的噪音水平提出了合情合理的关切。）
+  - *搭配*: a legitimate concern / claim / business 正当关切/合法诉求/正当生意
+- **valid** `adj.` /ˈvælɪd/ — 有效的（证件、合同、车票）；有根据的，站得住脚的（论点、理由）
+  - *Collins*: A valid argument, comment, or idea is based on sensible reasoning. A valid ticket or passport is legally acceptable and has not expired.
+  - *例句*: All international applicants must hold a passport valid for at least six months.（所有国际申请人必须持有有效期至少六个月的护照。）
+  - *搭配*: a valid passport / ticket / reason / point 有效护照/车票/站得住脚的理由/有理的观点；be valid for 有效期为……
+
+#### G99 · affluent / prosperous / impoverished / destitute
+> **辨析总纲**：近义与反义对照范畴：富裕、繁荣与赤贫。专四阅读与选择题高频高阶形容词组。
+
+- **affluent** `adj.` /ˈæfluənt/ — 富裕的，富足的（常指个人、阶层、社区或社会）
+  - *Collins*: If you are affluent, you have a lot of money and a high standard of living.
+  - *例句*: Public transit investment should serve working-class districts as well as affluent suburbs.（公共交通投资不仅应服务富裕郊区，也应惠及工薪社区。）
+  - *搭配*: an affluent society / neighbourhood / background 富裕社会/富人区/优渥家境
+- **prosperous** `adj.` /ˈprɒspərəs/ — 繁荣的，兴旺的，欣欣向荣的（常指国家、城市、贸易或时期）
+  - *Collins*: Prosperous people, places, and economies are rich and financially successful.
+  - *例句*: Maritime trade turned the once sleepy fishing village into a prosperous commercial port.（海上贸易将这座昔日沉寂的渔村变成了繁荣的商港。）
+  - *搭配*: a prosperous economy / region / future 繁荣的经济/兴旺地区/光明前景
+- **impoverished** `adj.` /ɪmˈpɒvərɪʃt/ — 贫困的，赤贫的；贫瘠的（土壤）；枯竭的
+  - *Collins*: An impoverished person or country is very poor. Impoverished soil lacks the nutrients needed for crops to grow.
+  - *例句*: Micro-loans have helped women in impoverished rural villages start sustainable crafts.（小额贷款帮助贫困乡村的女性创办了可持续手工艺坊。）
+  - *搭配*: impoverished areas / communities / soil 贫困地区/社区/贫瘠土壤
+- **destitute** `adj.` /ˈdestɪtjuːt/ — 极度贫困的，身无分文的，一无所有的（程度重于 poor）
+  - *Collins*: People who are destitute have no money or possessions and cannot afford basic necessities such as food and shelter.
+  - *例句*: Emergency shelters were opened to support families left destitute by the wildfire.（应急庇护所已开放，以援助因山火而一无所有的家庭。）
+  - *搭配*: leave sb. destitute 使某人陷入赤贫；be destitute of 缺乏……
+
+#### G100 · custom / habit / convention / tradition
+> **辨析总纲**：近义范畴：习俗、习惯、惯例与传统。经典专四辨析：habit（个人习惯）vs custom（社会风俗）vs convention （行业/社交惯例）vs tradition（世代相传的传统）。
+
+- **custom** `n.` /ˈkʌstəm/ — 风俗，习俗（社会群体共同遵循）；（复数 Customs）海关，关税
+  - *Collins*: A custom is an activity, a way of behaving, or an event which is usual or traditional in a particular society or in particular circumstances.
+  - *例句*: Removing one's shoes before entering a private home is a widespread custom across East Asia.（进入私宅前脱鞋是东亚地区普遍的习俗。）
+  - *搭配*: local / social customs 当地/社会风俗；go through customs 过海关
+- **habit** `n.` /ˈhæbɪt/ — 习惯，嗜好（个人长期养成的日常行为模式）
+  - *Collins*: A habit is something that you do often or regularly, sometimes without realizing that you are doing it.
+  - *例句*: Keeping a daily vocabulary notebook is a simple habit that pays off before exams.（坚持每天记词汇笔记是一个简单却在考前大有回报的习惯。）
+  - *搭配*: get into / form / break a habit 养成/戒掉习惯；out of habit 出于习惯
+- **convention** `n.` /kənˈvenʃn/ — 惯例，常规（社交、文学、学术）；大会，会议；国际公约
+  - *Collins*: A convention is a way of behaving that is considered to be correct or polite by most people in a society. A convention is also a large formal meeting or an official international agreement.
+  - *例句*: Academic citation conventions vary considerably between the humanities and natural sciences.（人文学科与自然科学之间的学术引文惯例存在显著差异。）
+  - *搭配*: social / literary convention 社会习俗/文学惯例；defy / break with convention 打破常规；international convention 国际公约
+- **tradition** `n.` /trəˈdɪʃn/ — 传统，世代相传的信仰、技艺或习俗
+  - *Collins*: A tradition is a custom or belief that has existed for a long time and is passed down from one generation to the next.
+  - *例句*: The town has preserved its centuries-old tradition of hand-carved lantern making.（这座小镇保留了延续数百年之久的手工雕花灯笼制作传统。）
+  - *搭配*: in the tradition of 秉承……的传统；break with tradition 打破传统；oral tradition 口头传统
+
+## Part 8 TEM-4 中低频与偏难词汇辨析全编（50组 / 200词 / 308义项 / 150题）
+
+### 第一篇：中低频高难形近与同根词辨析（Advanced Confusables · Group 01–25）
+
+直击专四失分重灾区：adverse/averse、disinterested/uninterested、censor/censure、flaunt/flout 等 25 组高难形近词与熟词生义。
+
+#### G01 · adverse / averse / perverse / converse
+> **辨析总纲**：四词均含词根 -vers-（转向），核心区别在于前缀指向：adverse 表外部条件“不利的/有害的”，averse 表主观心理“厌恶/反对的”（常接 to），perverse 表行为或结果“反常/故意作对的”，converse 表逻辑“相反的”或动词“交谈”。
+
+- **adverse** `adj.` /ˈædvɜːs/ — 不利的；有害的；反对的
+  - **义项 1** (`adj.`): 不利的；有害的；逆向的
+    - *Collins*: Adverse decisions, conditions, or effects are unfavourable to you and make it difficult for something to happen or succeed.
+    - *例句*: Prolonged exposure to fine particulate matter can have a severely adverse impact on cardiovascular health.（长期暴露于细颗粒物中会对心血管健康造成严重的不利影响。）
+    - *搭配*: adverse effect 不良影响；adverse weather conditions 恶劣天气条件；adverse circumstances 逆境
+  - **义项 2** (`adj.`): 反对的；敌对的；负面的
+    - *Collins*: If someone gives an adverse reaction or criticism, they express strong disapproval or opposition.
+    - *例句*: The proposed austerity measures drew overwhelmingly adverse criticism from both labour unions and independent economists.（拟议的紧缩措施招致了工会和独立经济学家压倒性的负面批评。）
+    - *搭配*: adverse criticism 负面批评；adverse publicity 负面宣传；adverse reaction 不良反应/反对反应
+- **averse** `adj.` /əˈvɜːs/ — 反对的；不乐意的；厌恶的
+  - **义项 1** (`adj.`): 反对的；不乐意的；厌恶的
+    - *Collins*: If you say that you are not averse to something, or are averse to it, you mean that you have a strong feeling of dislike or unwillingness toward it.
+    - *例句*: Having suffered heavy losses during the dot-com bubble, many institutional investors remained deeply averse to speculative tech stocks.（在互联网泡沫期间蒙受惨重损失后，许多机构投资者对投机性科技股仍深怀厌恶。）
+    - *搭配*: be averse to 反对/厌恶……；risk-averse 规避风险的；not averse to 并不反对/乐于……
+- **perverse** `adj.` /pəˈvɜːs/ — 固执作对的；反常的；违背情理的
+  - **义项 1** (`adj.`): 固执己见的；故意作对的；任性的
+    - *Collins*: If you describe someone as perverse, you mean that they deliberately behave in an unreasonable or unacceptable way, often doing the opposite of what is expected.
+    - *例句*: He seemed to take a perverse pleasure in contradicting every consensus reached by the editorial board.（他似乎以反驳编辑委员会达成的每一项共识为乐，显得格外偏执作对。）
+    - *搭配*: perverse pleasure 变态的/幸灾乐祸的快感；perverse stubbornness 固执己见；perverse refusal 执意拒绝
+  - **义项 2** (`adj.`): 反常的；违背情理的；事与愿违的
+    - *Collins*: A perverse decision, incentive, or outcome is strange, illogical, or contrary to what is reasonable and intended.
+    - *例句*: Critics warned that tying hospital funding strictly to readmission rates could create a perverse incentive to turn away high-risk patients.（批评人士警告称，将医院拨款严格与再入院率挂钩可能会产生事与愿违的反向激励，导致医院拒收高风险患者。）
+    - *搭配*: perverse incentive 反向激励/逆向激励；perverse outcome 事与愿违的结果；perverse logic 荒谬的逻辑
+- **converse** `v. / n. / adj.` /kənˈvɜːs/ (v.); /ˈkɒnvɜːs/ (n., adj.) — 交谈；相反的事物；相反的
+  - **义项 1** (`v.`): 交谈；谈话（较正式）
+    - *Collins*: If you converse with someone, you talk to them, especially in a formal or thoughtful manner.
+    - *例句*: Despite having lived abroad for only two years, she could already converse fluently with native scholars on literary theory.（尽管只在国外生活了两年，她已经能够用流利的语言与母语学者探讨文学理论。）
+    - *搭配*: converse with sb 与某人交谈；converse fluently 流利交谈；converse on a topic 就某话题交谈
+  - **义项 2** (`n.`): 相反的事物；反面；逆命题
+    - *Collins*: The converse of a statement, fact, or idea is the exact opposite of it.
+    - *例句*: High inflation often erodes consumer purchasing power, yet the converse does not automatically guarantee robust economic growth.（高通胀往往会侵蚀消费者的购买力，但反过来并不一定能自动保证强劲的经济增长。）
+    - *搭配*: the converse is true 反之亦然；the converse of a proposition 命题的逆命题；hold the converse 持相反观点
+  - **义项 3** (`adj.`): 相反的；逆向的；颠倒的
+    - *Collins*: Converse ideas, situations, or trends are completely opposite to each other.
+    - *例句*: While urban centres experienced rapid gentrification, several surrounding industrial towns underwent the converse process of depopulation.（当城市中心经历快速绅士化时，周边几个工业城镇却经历了相反的人口流失过程。）
+    - *搭配*: converse relationship 逆向关系；converse trend 相反趋势；converse view 相反看法
+
+**随堂辨析例题（G01）**
+
+- **1.** Although the new vaccine proved highly effective in clinical trials, regulators closely monitored elderly recipients for any ________ side effects. (A. adverse / B. averse / C. perverse / D. converse)
+  - **答案**：A｜**解析**：句意为监管机构密切监测老年接种者是否出现任何“不良/有害的”副作用，adverse side effects 为固定搭配。averse 表主观厌恶且常作表语，perverse 表反常/故意作对，converse 表相反的，均不合语境。
+- **2.** Known for his cautious fiscal philosophy, the central bank governor is strongly ________ to cutting interest rates before inflation stabilises. (A. adverse / B. averse / C. perverse / D. converse)
+  - **答案**：B｜**解析**：be averse to doing sth 为专四高频固定搭配，意为“反对/不情愿做某事”，符合“央行行长强烈反对在通胀企稳前降息”的句意。adverse 通常修饰事物而非人的主观意愿。
+- **3.** By penalising schools solely for low graduation rates, the policy produced the ________ effect of encouraging administrators to lower academic standards. (A. adverse / B. averse / C. perverse / D. converse)
+  - **答案**：C｜**解析**：句意强调政策“事与愿违地”促使校方降低学术标准，perverse effect/incentive 特指违背初衷、荒谬反常的逆向效果，比单纯表示“不利的” adverse 更精准贴合语境。
+
+#### G02 · allude / elude / delude / preclude
+> **辨析总纲**：四词均由拉丁词根 -lud-/-clud- 演变而来：allude 侧重“暗指/间接提及”（常接 to），elude 侧重“逃脱/使无法理解”，delude 侧重“欺骗/使自欺”，preclude 侧重“事先排除/阻止……发生”。
+
+- **allude** `v.` /əˈluːd/ — 暗指；间接提到
+  - **义项 1** (`v.`): 暗指；间接提到
+    - *Collins*: If you allude to something, you mention it in an indirect way without naming it explicitly.
+    - *例句*: During the diplomatic briefing, the ambassador subtly alluded to unresolved territorial disputes without naming any specific country.（在外交吹风会上，大使巧妙地暗指了尚未解决的领土争端，而没有点名任何具体国家。）
+    - *搭配*: allude to 暗指/间接提到；briefly allude to 简略提及；allude to a historical event 暗引某历史事件
+- **elude** `v.` /iˈluːd/ — 逃避；躲开；使无法理解
+  - **义项 1** (`v.`): 逃避；躲开；避开（追捕或危险）
+    - *Collins*: If you elude someone or something that is chasing or trying to catch you, you manage to escape from them.
+    - *例句*: The fugitive managed to elude border patrols for nearly three weeks by travelling solely along unmarked mountain trails.（这名逃犯仅沿着未标记的山间小道行进，成功躲避边境巡逻队近三周之久。）
+    - *搭配*: elude capture 逃脱追捕；elude the authorities 躲避当局追查；elude detection 逃避侦测
+  - **义项 2** (`v.`): 使无法理解；使想不起来；使无法获得
+    - *Collins*: If something such as a fact, memory, or achievement eludes you, you fail to understand it, remember it, or achieve it.
+    - *例句*: Despite decades of intensive research, a unified theory reconciling quantum mechanics and general relativity continues to elude physicists.（尽管经过数十年的深入研究，调和量子力学与广义相对论的统一理论仍然让物理学家难以企及。）
+    - *搭配*: elude comprehension 令人难以理解；elude one's memory 使某人想不起来；elude a solution 难以找到解决办法
+- **delude** `v.` /dɪˈluːd/ — 欺骗；哄骗；使产生错觉
+  - **义项 1** (`v.`): 欺骗；哄骗；使产生错觉
+    - *Collins*: If someone deludes you, or if you delude yourself, they make you believe something that is not true.
+    - *例句*: Investors should not delude themselves into believing that past quarterly gains guarantee immunity from a market downturn.（投资者不应自欺欺人地以为过去的季度收益能保证自己免受市场下行冲击。）
+    - *搭配*: delude oneself into doing 自欺欺人地……；delude the public 欺骗公众；delude sb with false promises 用虚假承诺哄骗某人
+- **preclude** `v.` /prɪˈkluːd/ — 阻止；排除；使成为不可能
+  - **义项 1** (`v.`): 阻止；排除；使成为不可能
+    - *Collins*: If something precludes an event or action, it prevents it from happening or makes it impossible.
+    - *例句*: A lack of formal legal training does not necessarily preclude a candidate from serving effectively on the ethics committee.（缺乏正规法学训练并不必然排除候选人在伦理委员会有效履职的可能。）
+    - *搭配*: preclude sb from doing 阻止某人做某事；preclude the possibility of 排除……的可能性；mutually preclude 相互排斥
+
+**随堂辨析例题（G02）**
+
+- **1.** In her memoir, the former minister ________ briefly to the cabinet reshuffle of 2018, though she declined to reveal who engineered it. (A. alluded / B. eluded / C. deluded / D. precluded)
+  - **答案**：A｜**解析**：题干空白后有介词 to，allude to 为固定搭配，意为“间接提及/暗指”，与后半句“拒绝透露幕后策划者”形成照应。其余三词均为及物动词，不与 to 搭配。
+- **2.** The exact origin of the ancient bronze script continues to ________ archaeologists despite the recent excavation of several intact tombs. (A. allude / B. elude / C. delude / D. preclude)
+  - **答案**：B｜**解析**：elude 作及物动词可表示“使无法理解/使难以查明”，主语常为抽象事物（如 origin, meaning,solution），句意为“古代青铜铭文的确切起源仍令考古学家难以破解”。
+- **3.** Severe renal impairment will ________ the patient from participating in the experimental drug trial for safety reasons. (A. allude / B. elude / C. delude / D. preclude)
+  - **答案**：D｜**解析**：preclude sb from doing sth 为正式书面搭配，意为“阻止/排除某人参与某事”，契合医学临床试验排除标准的语境。
+
+#### G03 · amoral / immoral / mortal / immortal
+> **辨析总纲**：核心在于辨析前缀 a- 与 im- 及词根 moral（道德）与 mortal（死亡）的形近混淆：amoral 表“无关道德/缺乏道德观念的”，immoral 表“违背道德/邪恶的”，mortal 表“终有一死的/致命的”，immortal 表“永生不朽的”。
+
+- **amoral** `adj.` /ˌeɪˈmɒrəl/ — 无道德观念的；与道德无关的
+  - **义项 1** (`adj.`): 无道德观念的；与道德无关的
+    - *Collins*: If you describe a person, system, or action as amoral, you mean that it is not concerned with moral standards of right and wrong.
+    - *例句*: Algorithms themselves are fundamentally amoral; any discriminatory outcome stems from the biased data on which they are trained.（算法本身本质上是无关道德的；任何歧视性结果都源于训练它们时所使用的有偏见的数据。）
+    - *搭配*: amoral attitude 非道德态度；amoral universe 无道德属性的宇宙；amoral pursuit of profit 不顾道德准则的逐利行为
+- **immoral** `adj.` /ɪˈmɒrəl/ — 不道德的；邪恶的；违背道德的
+  - **义项 1** (`adj.`): 不道德的；邪恶的；违背道德的
+    - *Collins*: If you describe a person or their behaviour as immoral, you believe that they deliberately violate accepted standards of right and wrong.
+    - *例句*: Whistleblowers condemned the pharmaceutical firm's concealment of lethal side effects as profoundly immoral.（吹哨人谴责这家制药公司隐瞒致命副作用的行为极其不道德。）
+    - *搭配*: immoral conduct 不道德行为；immoral earnings 非法/不义之财；morally indefensible and immoral 道德上站不住脚且不道德的
+- **mortal** `adj. / n.` /ˈmɔːtl/ — 终有一死的；致命的；凡人
+  - **义项 1** (`adj.`): 终有一死的；凡人的
+    - *Collins*: Mortal beings are human beings or creatures that cannot live forever and will eventually die.
+    - *例句*: Classical tragedies often explore the hubris of heroes who forget their own mortal limitations.（古典悲剧经常探讨那些忘记自身凡人局限的英雄所表现出的傲慢。）
+    - *搭配*: mortal life 凡人的一生；mortal remains 遗体/遗骸；all men are mortal 人皆有一死
+  - **义项 2** (`adj.`): 致命的；不共戴天的；极度的
+    - *Collins*: A mortal wound, danger, or enemy is one that can cause death, or involves extreme fear or hatred.
+    - *例句*: The two rival factions remained locked in mortal combat over control of the strategic mountain pass.（这两个敌对派系为了争夺战略山口的控制权陷入了生死搏斗。）
+    - *搭配*: mortal blow 致命一击；mortal enemy 不共戴天的死敌；in mortal danger 处于生命危险中
+  - **义项 3** (`n.`): 凡人；普通人（常用于 mere mortals）
+    - *Collins*: You can refer to ordinary human beings as mortals, especially when contrasting them with gods or exceptionally gifted people.
+    - *例句*: The physicist's latest paper on string theory proved largely impenetrable to mere mortals outside the field.（这位物理学家关于弦理论的最新论文对该领域之外的普通人来说几乎晦涩难懂。）
+    - *搭配*: mere mortals 寻常凡人；lesser mortals 平庸之辈；ordinary mortals 普通人
+- **immortal** `adj. / n.` /ɪˈmɔːtl/ — 永生的；不朽的；神仙
+  - **义项 1** (`adj.`): 永生的；流芳百世的；不朽的
+    - *Collins*: Someone or something that is immortal will live or last forever and never be forgotten.
+    - *例句*: Through his sonnets and tragedies, Shakespeare achieved an immortal stature in world literature.（凭借其十四行诗与悲剧作品，莎士比亚在世界文学史上取得了不朽的地位。）
+    - *搭配*: immortal fame 不朽声名；immortal soul 不朽的灵魂；immortal works 不朽名作
+  - **义项 2** (`n.`): 神仙；永生者；不朽人物
+    - *Collins*: An immortal is a god or mythical being that never dies, or a historical figure whose fame endures forever.
+    - *例句*: In Greek mythology, the immortals of Mount Olympus frequently intervened in human affairs.（在希腊神话中，奥林匹斯山的众神经常干预人间事务。）
+    - *搭配*: the immortals 众神/不朽者；literary immortals 文坛不朽巨匠；sporting immortals 体坛传奇人物
+
+**随堂辨析例题（G03）**
+
+- **1.** Natural selection is neither compassionate nor cruel; it is an entirely ________ biological mechanism operating without ethical intent. (A. amoral / B. immoral / C. mortal / D. immortal)
+  - **答案**：A｜**解析**：句意强调自然选择既非仁慈也非残酷，而是一种“无关道德、不具伦理意图”的生物机制，应选 amoral（非道德的）。immoral 指违背道德准则的，带有负面道德评判。
+- **2.** The sudden collapse of its largest creditor dealt a ________ blow to the regional bank, forcing it into liquidation within days. (A. amoral / B. immoral / C. mortal / D. immortal)
+  - **答案**：C｜**解析**：a mortal blow 为固定搭配，意为“致命一击”，与后文“几天内被迫破产清算”高度吻合。
+- **3.** Many ethicists argue that exploiting vulnerable patients through deceptive medical claims is not merely illegal but deeply ________. (A. amoral / B. immoral / C. mortal / D. immortal)
+  - **答案**：B｜**解析**：句意为通过欺骗性医疗宣传剥削弱势患者不仅违法，而且极其“不道德”，带有明确的道德谴责，故选 immoral。
+
+#### G04 · censor / censure / sensor / census
+> **辨析总纲**：四词拼写与发音极易混淆：censor 指“审查/删改（内容）”，censure 指“严厉指责/公开谴责”，sensor 指电子“传感器”，census 指官方“人口普查”。
+
+- **censor** `v. / n.` /ˈsensə(r)/ — 审查；删改；审查员
+  - **义项 1** (`v.`): 审查；删改（书刊、电影、信件、报道等）
+    - *Collins*: If someone in authority censors a book, film, or letter, they examine it and remove parts considered offensive, sensitive, or politically unacceptable.
+    - *例句*: Wartime authorities routinely censored correspondence from the front lines to prevent sensitive troop movements from leaking.（战时当局例行审查来自前线的信件，以防止敏感的部队调动信息泄露。）
+    - *搭配*: censor the press 审查新闻媒体；heavily censored 遭到大幅删改的；self-censor 自我审查
+  - **义项 2** (`n.`): 审查员；检查官
+    - *Collins*: A censor is an official who examines books, films, or news reports and has the power to suppress or cut parts of them.
+    - *例句*: The playwright fought a lengthy battle with the state censor to keep the final monologue intact.（这位剧作家与国家审查官展开了漫长的拉锯战，以保留最后一幕的独白。）
+    - *搭配*: film censor 电影审查员；state censor 国家审查官；bypass the censor 绕过审查员
+- **censure** `v. / n.` /ˈsenʃə(r)/ — 严厉指责；正式谴责
+  - **义项 1** (`v.`): 严厉指责；正式谴责
+    - *Collins*: If someone in authority censures you, they formally and strongly express disapproval of your actions.
+    - *例句*: The parliamentary ethics committee voted overwhelmingly to censure the representative for failing to disclose financial conflicts of interest.（议会伦理委员会以压倒性票数通过决议，正式谴责该议员未能披露经济利益冲突。）
+    - *搭配*: censure sb for sth 因某事谴责某人；publicly censure 公开谴责；formally censure 正式申斥
+  - **义项 2** (`n.`): 严厉批评；正式谴责
+    - *Collins*: Censure is strong, formal disapproval or criticism of a person's conduct or policy.
+    - *例句*: The leaked audit report exposed the municipal administration to widespread public censure.（泄露的审计报告使市政府面临广泛的公众谴责。）
+    - *搭配*: vote of censure 谴责动议/不信任投票；draw public censure 招致公众谴责；motion of censure 谴责案
+- **sensor** `n.` /ˈsensə(r)/ — 传感器；感应器
+  - **义项 1** (`n.`): 传感器；感应器
+    - *Collins*: A sensor is an instrument or device that detects and measures physical changes such as heat, light, pressure, or motion.
+    - *例句*: Autonomous vehicles rely on an array of optical and radar sensors to map surrounding obstacles in real time.（自动驾驶汽车依靠一系列光学和雷达传感器实时绘制周围障碍物图谱。）
+    - *搭配*: motion sensor 运动传感器；thermal sensor 热感应器；optical sensor 光学传感器
+- **census** `n.` /ˈsensəs/ — 人口普查；官方统计调查
+  - **义项 1** (`n.`): 人口普查；官方统计调查
+    - *Collins*: A census is an official count and survey of a country's population, collecting details such as age, occupation, and housing.
+    - *例句*: Figures from the decennial national census revealed a marked demographic shift from rural counties to coastal metropolitan areas.（十年一次的全国人口普查数据显示，人口明显从农村县域向沿海大都市圈迁移。）
+    - *搭配*: conduct a census 进行人口普查；national census 全国人口普查；census data 普查数据
+
+**随堂辨析例题（G04）**
+
+- **1.** The board of governors issued a formal motion of ________ against the director after investigators uncovered unauthorised transfers of charity funds. (A. censor / B. censure / C. sensor / D. census)
+  - **答案**：B｜**解析**：a motion of censure 为固定短语，意为“谴责动议”，符合董事会对挪用善款的主管发出正式谴责的语境。censor 意为“审查（员）”，与句意不符。
+- **2.** Historical archives show that several passages in the novelist's original manuscript were ________ before the book was cleared for publication. (A. censored / B. censured / C. sensored / D. censused)
+  - **答案**：A｜**解析**：句意为手稿中的若干段落获准出版前遭到“删改/审查”，应使用 censor 的过去分词 censored。censured 意为“受到谴责”，通常接人或行为而非手稿段落。
+- **3.** According to the latest national ________, the proportion of citizens aged over sixty-five has risen sharply over the past decade. (A. censor / B. censure / C. sensor / D. census)
+  - **答案**：D｜**解析**：national census 意为“全国人口普查”，与后文统计65岁以上公民比例上升的人口数据语境完全匹配。
+
+#### G05 · complaisant / compliant / complicit / explicit
+> **辨析总纲**：前两词均含“顺从”义，但 complaisant 偏重“殷勤讨好、乐于迎合”，compliant 偏重“遵守规章/顺从屈服”；后两词共享词根 -plic-（折叠），complicit 指“参与不法行为的同谋”，explicit 指表达“清楚明确/露骨的”。
+
+- **complaisant** `adj.` /kəmˈpleɪzənt/ — 顺从的；殷勤迎合的
+  - **义项 1** (`adj.`): 顺从的；殷勤迎合的
+    - *Collins*: If you describe someone as complaisant, you mean that they are willing to accept other people's wishes or behaviour in order to please them or avoid conflict.
+    - *例句*: A democracy cannot thrive when the press becomes overly complaisant toward those holding executive power.（当新闻媒体对掌握行政权力者过于逢迎顺从时，民主便难以蓬勃发展。）
+    - *搭配*: complaisant attitude 迎合顺从的态度；complaisant media 唯唯诺诺的媒体；complaisant smile 讨好般的微笑
+- **compliant** `adj.` /kəmˈplaɪənt/ — 遵守规定的；符合标准的；顺从的
+  - **义项 1** (`adj.`): 遵守规定的；符合标准的（常与 with 连用）
+    - *Collins*: If a product, company, or system is compliant with a law or standard, it obeys or meets all of its official requirements.
+    - *例句*: All imported medical devices must be fully compliant with the European Union's revised safety directives before entering the market.（所有进口医疗器械在进入市场前必须完全符合欧盟修订后的安全指令。）
+    - *搭配*: be compliant with 符合/遵守……；tax-compliant 依法纳税的；environmentally compliant 符合环保标准的
+  - **义项 2** (`adj.`): 顺从的；温顺的；易于屈服的
+    - *Collins*: A compliant person is willing to do what other people ask or tell them to do without protesting.
+    - *例句*: The authoritarian regime replaced independent judges with a more compliant judiciary.（该专制政权用更为顺从的司法机构取代了独立法官。）
+    - *搭配*: a compliant workforce 顺从的员工队伍；compliant behaviour 顺从行为；docile and compliant 温顺服从的
+- **complicit** `adj.` /kəmˈplɪsɪt/ — 串通的；同谋的；参与（不法行为）的
+  - **义项 1** (`adj.`): 串通的；同谋的；参与（不法行为）的
+    - *Collins*: If someone is complicit in a crime or wrongdoing, they are involved in it or help to allow it to happen.
+    - *例句*: By turning a blind eye to forged customs declarations, several senior logistics managers became complicit in the smuggling ring.（由于对伪造的报关单睁一只眼闭一只眼，几名高级物流经理成了走私团伙的共谋。）
+    - *搭配*: be complicit in 参与/串通于……；complicit silence 纵容式的沉默；willingly complicit 甘当同谋的
+- **explicit** `adj.` /ɪkˈsplɪsɪt/ — 清楚明确的；直截了当的；露骨的
+  - **义项 1** (`adj.`): 清楚明确的；详尽的；直截了当的
+    - *Collins*: Something that is explicit is expressed or shown clearly and openly, leaving no room for confusion or doubt.
+    - *例句*: The contract contained explicit clauses outlining the exact penalties for late delivery of raw materials.（合同中包含明确条款，详细规定了原材料延迟交付的具体违约金。）
+    - *搭配*: explicit instructions 明确的指示；explicit consent 明确同意；make sth explicit 阐明某事
+  - **义项 2** (`adj.`): 露骨的；直言不讳的（尤指涉及暴力或色情内容）
+    - *Collins*: Explicit language, films, or descriptions show or refer to sex or violence very openly and in detail.
+    - *例句*: Broadcasters attached a viewer advisory to the documentary owing to its explicit footage of battlefield casualties.（由于该纪录片包含直白露骨的战场伤亡画面，广播机构为其附加了观众警示。）
+    - *搭配*: explicit content 露骨内容；explicit language 粗俗/露骨的语言；explicitly graphic 画面极其直白的
+
+**随堂辨析例题（G05）**
+
+- **1.** Investigators concluded that the accounting firm was ________ in concealing billions of dollars in off-balance-sheet debt. (A. complaisant / B. compliant / C. complicit / D. explicit)
+  - **答案**：C｜**解析**：be complicit in doing sth 意为“参与/共谋（违法或不端行为）”，符合会计师事务所串通隐瞒表外债务的语境。
+- **2.** Before exporting agricultural products to Japan, suppliers must verify that their pesticide levels are fully ________ with local food-safety regulations. (A. complaisant / B. compliant / C. complicit / D. explicit)
+  - **答案**：B｜**解析**：be compliant with 为固定搭配，意为“符合/遵守（法规、标准）”，专四常在商贸与法规语境中考查此义项。
+- **3.** The research protocol requires obtaining ________ written consent from every volunteer before any genetic data can be sequenced. (A. complaisant / B. compliant / C. complicit / D. explicit)
+  - **答案**：D｜**解析**：explicit written consent 意为“明确的书面同意”，强调表达清晰无歧义，与科研伦理审查语境相符。
+
+#### G06 · comprehensive / comprehensible / apprehensive / reprehensible
+> **辨析总纲**：四词共享词根 -prehens-（抓住/领会），易混点在前缀与后缀：comprehensive 表范围“全面综合的”，comprehensible 表内容“可理解的”，apprehensive 表心理“忧虑不安的”，reprehensible 表道德“应受谴责的”。
+
+- **comprehensive** `adj.` /ˌkɒmprɪˈhensɪv/ — 全面的；综合的；详尽的
+  - **义项 1** (`adj.`): 全面的；综合的；详尽的
+    - *Collins*: Something that is comprehensive includes everything that is needed or relevant, covering all or nearly all aspects of a subject.
+    - *例句*: The commission published a comprehensive review of urban transport infrastructure, examining rail, bus, and cycling networks alike.（该委员会发布了一份关于城市交通基础设施的全面评估报告，对铁路、公交和自行车网络均进行了考察。）
+    - *搭配*: comprehensive review 全面评估；comprehensive insurance 综合保险；comprehensive reform 全面改革
+- **comprehensible** `adj.` /ˌkɒmprɪˈhensəbl/ — 可理解的；易懂的
+  - **义项 1** (`adj.`): 可理解的；易懂的
+    - *Collins*: Something that is comprehensible is clear enough to be understood by someone.
+    - *例句*: A skilled science journalist can translate dense epidemiological models into prose that is readily comprehensible to the general public.（一位娴熟的科学记者能够将晦涩的流行病学模型转化为普通公众易于理解的文字。）
+    - *搭配*: readily comprehensible 易于理解的；comprehensible to the layman 外行也能懂的；barely comprehensible 几乎难以理解的
+- **apprehensive** `adj.` /ˌæprɪˈhensɪv/ — 忧虑的；担心的；不安的
+  - **义项 1** (`adj.`): 忧虑的；担心的；不安的
+    - *Collins*: Someone who is apprehensive is afraid or worried that something bad or unpleasant might happen.
+    - *例句*: Small business owners grew increasingly apprehensive about the impact of rising borrowing costs on seasonal cash flow.（小企业主对借贷成本上升给季节性现金流带来的冲击愈发感到忧虑。）
+    - *搭配*: be apprehensive about 对……感到忧虑；apprehensive glance 不安的一瞥；deeply apprehensive 深感担忧的
+- **reprehensible** `adj.` /ˌreprɪˈhensəbl/ — 应受谴责的；可耻的；极其恶劣的
+  - **义项 1** (`adj.`): 应受谴责的；可耻的；极其恶劣的
+    - *Collins*: If you describe an action or behaviour as reprehensible, you think it is morally very bad and deserves severe criticism.
+    - *例句*: The tribunal described the deliberate targeting of humanitarian convoys as a morally reprehensible violation of international law.（法庭称蓄意袭击人道主义车队的行径是对国际法在道义上应受严厉谴责的践踏。）
+    - *搭配*: morally reprehensible 道德上应受谴责的；reprehensible conduct 恶劣行径；utterly reprehensible 极其可耻的
+
+**随堂辨析例题（G06）**
+
+- **1.** Although the manual was packed with technical jargon, the updated diagrams finally made the assembly procedure ________ to first-time users. (A. comprehensive / B. comprehensible / C. apprehensive / D. reprehensible)
+  - **答案**：B｜**解析**：句意为更新后的示意图最终使组装流程对初次使用者而言“易于理解”，comprehensible to sb 为典型搭配。comprehensive 表“全面的”，不与 to sb 构成“为某人所理解”之意。
+- **2.** Residents living near the coastal refinery became deeply ________ about groundwater contamination following the chemical spill. (A. comprehensive / B. comprehensible / C. apprehensive / D. reprehensible)
+  - **答案**：C｜**解析**：be apprehensive about sth 意为“对……感到忧虑/不安”，符合化学品泄漏后居民担心地下水污染的语境。
+- **3.** The judge condemned the caregiver's systematic neglect of elderly patients as utterly ________ and imposed the maximum custodial sentence. (A. comprehensive / B. comprehensible / C. apprehensive / D. reprehensible)
+  - **答案**：D｜**解析**：reprehensible 意为“应受谴责的/极其恶劣的”，与前文动词 condemned（谴责）及后文顶格判刑形成强语义照应。
+
+#### G07 · conscience / conscious / conscientious / consensus
+> **辨析总纲**：前三词同源于词根 -sci-（知晓），conscience 是名词“良心”，conscious 是形容词“有意识的/清醒的”，conscientious 是形容词“勤勉尽责的”；第四词 consensus 源于 -sens-（感觉/意见），意为名词“共识”。
+
+- **conscience** `n.` /ˈkɒnʃəns/ — 良心；良知；内疚感
+  - **义项 1** (`n.`): 良心；良知；内疚感
+    - *Collins*: Your conscience is the part of your mind that tells you whether your actions are morally right or wrong, making you feel guilty when you do something bad.
+    - *例句*: Unable to reconcile the firm's environmental violations with his own conscience, the chief engineer tendered his resignation.（由于无法让公司的环境违规行为与自己的良知相安，总工程师递交了辞呈。）
+    - *搭配*: a clear conscience 问心无愧；a guilty conscience 良心不安/心虚；prisoner of conscience 良心犯
+- **conscious** `adj.` /ˈkɒnʃəs/ — 意识到的；清醒的；有意的
+  - **义项 1** (`adj.`): 意识到的；觉察到的（常与 of 或 that 从句连用）
+    - *Collins*: If you are conscious of something, you notice it or realize that it is happening or exists.
+    - *例句*: Negotiators were acutely conscious of the narrow window remaining before the trade truce expired.（谈判代表敏锐地意识到距离贸易休战期满所剩的时间窗口已十分有限。）
+    - *搭配*: be conscious of 意识到……；acutely conscious 敏锐地意识到；self-conscious 局促不安的/在意外界看法的
+  - **义项 2** (`adj.`): 神志清醒的；有知觉的
+    - *Collins*: Someone who is conscious is awake rather than asleep or unconscious, and is able to think and notice what is happening around them.
+    - *例句*: Although badly shaken by the collision, the cyclist remained fully conscious when paramedics arrived.（尽管因碰撞而惊魂未定，但急救人员赶到时，这名骑行者仍保持完全清醒。）
+    - *搭配*: remain conscious 保持清醒；fully conscious 神志完全清醒；become conscious 恢复知觉
+  - **义项 3** (`adj.`): 有意的；刻意的；注重……的
+    - *Collins*: A conscious effort or decision is one that you make deliberately and with clear awareness.
+    - *例句*: The architect made a conscious effort to incorporate reclaimed timber throughout the community library.（这位建筑师刻意在整座社区图书馆中融入了再生木材。）
+    - *搭配*: make a conscious effort 刻意努力；a conscious decision 有意识的决定；environmentally conscious 有环保意识的
+- **conscientious** `adj.` /ˌkɒnʃiˈenʃəs/ — 勤勉认真的；尽职尽责的；凭良心的
+  - **义项 1** (`adj.`): 勤勉认真的；尽职尽责的；凭良心的
+    - *Collins*: Someone who is conscientious is very careful to do their work properly and thoroughly, or acts strictly according to their moral principles.
+    - *例句*: Her conscientious attention to archival citations earned her monograph praise from historians across Europe.（她对档案引文一丝不苟的严谨态度为其专著赢得了全欧历史学家的赞誉。）
+    - *搭配*: conscientious worker 尽职尽责的员工；conscientious objector 出于良知拒服兵役者；conscientious research 严谨认真的研究
+- **consensus** `n.` /kənˈsensəs/ — 共识；一致意见
+  - **义项 1** (`n.`): 共识；一致意见
+    - *Collins*: A consensus is general agreement among a group of people about a particular issue or course of action.
+    - *例句*: After three days of tense multilateral talks, delegates finally forged a fragile consensus on carbon-pricing benchmarks.（经过三天紧张的多边会谈，与会代表最终就碳定价基准达成了脆弱的共识。）
+    - *搭配*: reach a consensus 达成共识；scientific consensus 科学界共识；broad consensus 广泛共识
+
+**随堂辨析例题（G07）**
+
+- **1.** Despite protracted debates over funding allocations, the faculty senate eventually reached a broad ________ on revising the core curriculum. (A. conscience / B. conscious / C. conscientious / D. consensus)
+  - **答案**：D｜**解析**：reach a broad consensus on sth 为高频固定搭配，意为“就某事达成广泛共识”，且空白处需填名词，排除形容词 B 和 C，conscience（良心）不合语境。
+- **2.** As a remarkably ________ auditor, she cross-checked every single subsidiary ledger rather than relying on summary spreadsheets. (A. conscience / B. conscious / C. conscientious / D. consensus)
+  - **答案**：C｜**解析**：句意强调该审计员“勤勉尽责、一丝不苟”，逐一核对每本明细账，应选形容词 conscientious。
+- **3.** He insisted he could resign with a clear ________, having repeatedly warned the board about the unsustainable debt structure. (A. conscience / B. conscious / C. conscientious / D. consensus)
+  - **答案**：A｜**解析**：with a clear conscience 意为“问心无愧地”，符合其曾多次向董事会预警债务风险、辞职时无愧于心的语境。
+
+#### G08 · contemptible / contemptuous / susceptible / perceptible
+> **辨析总纲**：前两词互为“被动/主动”视角辨析：contemptible 指“卑劣可鄙的（令人轻蔑）”，contemptuous 指“傲慢轻蔑的（轻蔑他人）”；后两词以 -ceptible 结尾：susceptible 表“易受影响的/易感染的”，perceptible 表“可察觉的”。
+
+- **contemptible** `adj.` /kənˈtemptəbl/ — 可鄙的；卑劣的；令人轻蔑的
+  - **义项 1** (`adj.`): 可鄙的；卑劣的；令人轻蔑的
+    - *Collins*: If you describe a person or their behaviour as contemptible, you mean they deserve to be despised because they are cowardly, dishonest, or morally worthless.
+    - *例句*: Placing the blame for his own administrative blunder on a junior intern was widely regarded as a contemptible act of cowardice.（把自己的行政失误推卸给一名初级实习生，被普遍视为卑劣懦弱的行径。）
+    - *搭配*: contemptible act 卑劣行径；contemptible cowardice 可鄙的懦弱；utterly contemptible 极其可鄙的
+- **contemptuous** `adj.` /kənˈtemptʃuəs/ — 轻蔑的；鄙视的；傲慢的
+  - **义项 1** (`adj.`): 轻蔑的；鄙视的；傲慢的
+    - *Collins*: If you are contemptuous of someone or something, you show that you have no respect for them and consider them worthless.
+    - *例句*: The veteran critic was openly contemptuous of commercially driven bestsellers that prioritized sensationalism over craft.（这位资深评论家对那些重噱头轻技艺的商业畅销书公然流露出轻蔑之情。）
+    - *搭配*: be contemptuous of 轻蔑/鄙视……；contemptuous tone 轻蔑的口吻；contemptuous dismissal 不屑一顾的驳回
+- **susceptible** `adj.` /səˈseptəbl/ — 易受影响的；易感染的；可经受……的
+  - **义项 1** (`adj.`): 易受影响的；易感染的；敏感的（常与 to 连用）
+    - *Collins*: If you are susceptible to a disease, influence, or harm, you are very likely to be affected by it.
+    - *例句*: Coastal marshes stripped of native mangroves become far more susceptible to erosion during severe tropical cyclones.（失去原生红树林的沿海沼泽在强热带气旋期间更容易受到侵蚀。）
+    - *搭配*: be susceptible to 易受……影响/易患……；susceptible to infection 易受感染；susceptible to flattery 容易听信奉承
+  - **义项 2** (`adj.`): 允许……的；可经受……的（较正式，常接 of/to）
+    - *Collins*: If a statement, problem, or text is susceptible of or to a particular treatment or interpretation, it is capable of receiving it.
+    - *例句*: The ambiguously worded treaty clause proved susceptible to two radically divergent legal interpretations.（这项措辞模糊的条约条款容许两种截然不同的法律解释。）
+    - *搭配*: susceptible to interpretation 可作解释的；susceptible of proof 可加以证明的；susceptible to verification 可经受检验的
+- **perceptible** `adj.` /pəˈseptəbl/ — 可察觉的；可感知的；明显的
+  - **义项 1** (`adj.`): 可察觉的；可感知的；明显的
+    - *Collins*: Something that is perceptible can be seen, heard, felt, or noticed, even if it is slight.
+    - *例句*: Following the acoustic renovation of the concert hall, there was a perceptible improvement in clarity across the upper balconies.（音乐厅经过声学改造后，上层楼座的音质清晰度有了可察觉的提升。）
+    - *搭配*: perceptible change 可察觉的变化；barely perceptible 几乎难以察觉的；perceptible to the naked eye 肉眼可见的
+
+**随堂辨析例题（G08）**
+
+- **1.** Throughout the cross-examination, the witness remained openly ________ of the prosecutor's line of questioning, answering only with sarcastic remarks. (A. contemptible / B. contemptuous / C. susceptible / D. perceptible)
+  - **答案**：B｜**解析**：be contemptuous of 意为“对……表现出轻蔑/不屑”，与后文“只用讽刺性言辞作答”呼应；contemptible 表示“令人鄙视的”，不接 of。
+- **2.** Infants and immunocompromised patients are particularly ________ to respiratory complications during the winter flu season. (A. contemptible / B. contemptuous / C. susceptible / D. perceptible)
+  - **答案**：C｜**解析**：be susceptible to 为医学与健康类专四高频搭配，意为“易感染/易受……侵害”。
+- **3.** Even after three months of aggressive rate hikes, there was barely a ________ slowdown in core service-sector inflation. (A. contemptible / B. contemptuous / C. susceptible / D. perceptible)
+  - **答案**：D｜**解析**：barely a perceptible slowdown 意为“几乎没有可察觉的放缓”，perceptible 准确表达“能被察觉/感知的”。
+
+#### G09 · corporal / corporate / corps / corpse
+> **辨析总纲**：四词均源自拉丁语 corpus（身体/实体），但语义分化极大：corporal 指“肉体的”或军衔“下士”，corporate 指“公司的/团体的”，corps（尾字母 p/s 不发音）指“军团/专业团队”，corpse 指“尸体”。
+
+- **corporal** `adj. / n.` /ˈkɔːpərəl/ — 肉体的；身体的；下士
+  - **义项 1** (`adj.`): 肉体的；身体的
+    - *Collins*: Corporal means relating to the human body, especially in the phrase corporal punishment.
+    - *例句*: Most European education ministries abolished corporal punishment in state schools during the latter half of the twentieth century.（大多数欧洲教育部在20世纪后半叶废除了公立学校的体罚制度。）
+    - *搭配*: corporal punishment 体罚；corporal needs 身体需求；corporal harm 肉体伤害
+  - **义项 2** (`n.`): （陆军、海军陆战队或空军的）下士
+    - *Collins*: A corporal is a non-commissioned officer of relatively low rank in the army, marines, or air force.
+    - *例句*: After demonstrating exceptional leadership during the rescue mission, the corporal was recommended for promotion to sergeant.（在救援任务中展现出卓越的领导力后，这名下士获推荐晋升为中士。）
+    - *搭配*: lance corporal 一等兵/代理下士；promoted to corporal 晋升为下士；army corporal 陆军下士
+- **corporate** `adj.` /ˈkɔːpərət/ — 公司的；企业的；共同的
+  - **义项 1** (`adj.`): 公司的；企业的；法人的
+    - *Collins*: Corporate means relating to large companies or business organizations.
+    - *例句*: Shareholder activists pressed the conglomerate to strengthen its corporate governance standards following the accounting scandal.（会计丑闻曝光后，激进股东向这家企业集团施压，要求加强其公司治理标准。）
+    - *搭配*: corporate governance 公司治理；corporate culture 企业文化；corporate social responsibility 企业社会责任
+  - **义项 2** (`adj.`): 共同的；团体的；集体的
+    - *Collins*: Corporate actions, identities, or responsibilities are shared by all the members of a group or institution.
+    - *例句*: The university sought to cultivate a strong sense of corporate identity among its federated colleges.（这所大学力图在其下属联邦学院之间培养强烈的集体认同感。）
+    - *搭配*: corporate identity 集体认同/企业形象；corporate responsibility 集体责任；corporate effort 共同努力
+- **corps** `n.` /kɔː(r)/ (pl. /kɔːz/) — 兵团；特种部队；专业团队
+  - **义项 1** (`n.`): 兵团；特种部队；军团（单复数同形）
+    - *Collins*: A corps is a large organized section of an army or a specialized military branch with a particular function.
+    - *例句*: The army engineering corps worked overnight to erect a temporary pontoon bridge across the swollen river.（陆军工程兵团连夜奋战，在暴涨的河面上架起了一座临时浮桥。）
+    - *搭配*: engineering corps 工程兵团；medical corps 医疗兵团；Marine Corps 海军陆战队
+  - **义项 2** (`n.`): 专业人员团队；工作组（如外交使团、记者团）
+    - *Collins*: A corps is a group of people who share the same profession or work together on a specific task.
+    - *例句*: Members of the diplomatic corps gathered at the foreign ministry for an urgent briefing on the regional ceasefire.（外交使团成员齐聚外交部，听取关于地区停火的紧急吹风。）
+    - *搭配*: diplomatic corps 外交使团；press corps 记者团；peace corps 和平队
+- **corpse** `n.` /kɔːps/ — 尸体；死尸
+  - **义项 1** (`n.`): 尸体；死尸
+    - *Collins*: A corpse is the dead body of a person.
+    - *例句*: Forensic pathologists examined the remarkably well-preserved corpse unearthed from the Danish peat bog to determine its age.（法医病理学家检查了从丹麦泥炭沼泽中出土的一具保存极其完好的尸体，以测定其年代。）
+    - *搭配*: a decomposing corpse 一具腐烂的尸体；identify a corpse 辨认尸体；exhume a corpse 掘出尸体
+
+**随堂辨析例题（G09）**
+
+- **1.** Under the new child-protection statute, any form of ________ punishment in either public or private schools is strictly prohibited. (A. corporal / B. corporate / C. corps / D. corpse)
+  - **答案**：A｜**解析**：corporal punishment 为专四常考固定搭配，意为“体罚”，不能与 corporate（公司的）混淆。
+- **2.** The White House press ________ accompanied the president throughout the five-day diplomatic tour of Southeast Asia. (A. corporal / B. corporate / C. corps / D. corpse)
+  - **答案**：C｜**解析**：press corps 意为“记者团”，指从事同一专业的工作群体，单复数同形；corpse 意为“尸体”，切勿拼写混淆。
+- **3.** Analysts attributed the sharp rise in ________ tax revenues to unexpected windfall profits in the energy and shipping sectors. (A. corporal / B. corporate / C. corps / D. corpse)
+  - **答案**：B｜**解析**：corporate tax 意为“企业所得税/公司税”，与后文能源和航运行业的意外暴利语境吻合。
+
+#### G10 · deference / difference / deterrence / interference
+> **辨析总纲**：四词均以 -erence 结尾且音形相近：deference 指“敬重/顺从”（常用于 in deference to），difference 指“差异/分歧”，deterrence 指“威慑/遏制”，interference 指“干涉/信号干扰”。
+
+- **deference** `n.` /ˈdefərəns/ — 尊重；敬重；顺从
+  - **义项 1** (`n.`): 尊重；敬重；顺从
+    - *Collins*: Deference is polite and respectful behaviour shown to someone because of their age, status, expertise, or authority.
+    - *例句*: In deference to the local community's religious customs, the archaeological team suspended excavations during the festival.（出于对当地社区宗教习俗的尊重，考古队在节日期间暂停了发掘工作。）
+    - *搭配*: in deference to 出于对……的尊重；show deference to 对……表示敬意；pay deference to 敬重/服从……
+- **difference** `n.` /ˈdɪfrəns/ — 差异；差额；分歧
+  - **义项 1** (`n.`): 差异；不同之处
+    - *Collins*: The difference between two things is the way in which they are unlike each other.
+    - *例句*: Even a marginal improvement in battery energy density can make a decisive difference to the range of electric aircraft.（即便电池能量密度只有微小的提升，也能对电动飞机的续航里程产生决定性影响。）
+    - *搭配*: make a difference 产生影响/起重要作用；subtle difference 细微差别；tell the difference 分辨区别
+  - **义项 2** (`n.`): 差额；差数
+    - *Collins*: The difference between two amounts or numbers is the amount by which one is greater or smaller than the other.
+    - *例句*: Because the insurance payout fell short of the repair estimate, the homeowner had to pay the difference out of pocket.（由于保险赔付款低于维修估价，房主不得不自掏腰包补足差额。）
+    - *搭配*: pay the difference 补足差价；split the difference 折中/平摊差额；price difference 价格差
+  - **义项 3** (`n.`): 分歧；争执（常用复数）
+    - *Collins*: If two people or groups have differences, they disagree strongly about something.
+    - *例句*: The coalition partners vowed to set aside their ideological differences in order to pass the emergency relief bill.（执政联盟伙伴誓言搁置意识形态分歧，以通过紧急救济法案。）
+    - *搭配*: irreconcilable differences 不可调和的分歧；settle one's differences 解决分歧；sink one's differences 消除隔阂
+- **deterrence** `n.` /dɪˈterəns/ — 威慑；制止；遏制
+  - **义项 1** (`n.`): 威慑；制止；遏制
+    - *Collins*: Deterrence is the strategy or act of preventing someone from doing something harmful or illegal by making them fear the consequences.
+    - *例句*: Criminologists have long debated whether harsher mandatory minimum sentences actually strengthen crime deterrence.（犯罪学家长期以来一直在争论，更严厉的强制最低刑期是否真的能增强对犯罪的威慑力。）
+    - *搭配*: nuclear deterrence 核威慑；crime deterrence 犯罪威慑；policy of deterrence 威慑政策
+- **interference** `n.` /ˌɪntəˈfɪərəns/ — 干涉；妨碍；信号干扰
+  - **义项 1** (`n.`): 干涉；干预；妨碍
+    - *Collins*: Interference is unwanted involvement in a situation or process that is not your concern and that often causes disruption.
+    - *例句*: The central bank charter guarantees operational independence, shielding monetary policy from short-term political interference.（央行章程保障其运作独立性，使货币政策免受短期政治干预。）
+    - *搭配*: political interference 政治干预；outside interference 外部干涉；without interference 不受妨碍地
+  - **义项 2** (`n.`): （无线电、电视或电子信号的）干扰
+    - *Collins*: Interference is unwanted electrical or radio signals that distort or interrupt broadcasts, communications, or scientific measurements.
+    - *例句*: Astronomers warned that the proliferation of low-orbit satellites is causing severe radio interference at ground-based observatories.（天文学家警告称，低轨卫星的激增正在对地面天文台造成严重的无线电干扰。）
+    - *搭配*: radio interference 无线电干扰；electromagnetic interference 电磁干扰；signal interference 信号干扰
+
+**随堂辨析例题（G10）**
+
+- **1.** Out of ________ to the senior judge's decades of experience, the younger attorneys listened intently without interrupting. (A. deference / B. difference / C. deterrence / D. interference)
+  - **答案**：A｜**解析**：out of deference to / in deference to 意为“出于对……的敬重/尊重”，与后文年轻律师专心聆听不打断的恭敬举动相符。
+- **2.** Strategic analysts emphasised that credible cybersecurity defences serve not only to repel attacks but also to reinforce ________ against state-sponsored hackers. (A. deference / B. difference / C. deterrence / D. interference)
+  - **答案**：C｜**解析**：deterrence 意为“威慑/遏制”，reinforce deterrence against... 意为“加强对……的威慑”，契合网络安全战略语境。
+- **3.** Independent journalists protested against repeated ministerial ________ in the public broadcaster's editorial decisions. (A. deference / B. difference / C. deterrence / D. interference)
+  - **答案**：D｜**解析**：interference in sth 意为“对……的干涉/干预”，符合独立记者抗议部长屡次干预公共广播机构编辑决策的句意。
+
+#### G11 · defuse / infuse / profuse / suffuse
+> **辨析总纲**：同含词根 -fus-（倾倒、流淌），但前缀决定方向与程度：defuse 侧重“平息/拆弹”，infuse 侧重“注入（活力/泡茶）”，profuse 表“大量溢出/极其丰富”，suffuse 表“（光、色、情绪）弥漫染遍”。
+
+- **defuse** `v.` /ˌdiːˈfjuːz/ — 缓和（紧张局势）；拆除（炸弹的）引信
+  - **义项 1** (`v.`): 缓和，平息（紧张、危险或一触即发的局势）
+    - *Collins*: If you defuse a dangerous or tense situation, you make it calmer or less dangerous by reducing people's anger or fear.
+    - *例句*: The diplomat's timely concession helped to defuse the escalating border crisis before military action became inevitable.（这位外交官及时的让步帮助缓和了不断升级的边境危机，避免了军事行动成为必然。）
+    - *搭配*: defuse tension 缓和紧张气氛；defuse a crisis 平息危机；defuse a volatile situation 化解一触即发的局势
+  - **义项 2** (`v.`): 拆除（炸弹的）引信，使（炸弹）失效
+    - *Collins*: If someone defuses a bomb, they remove the fuse from it so that it cannot explode.
+    - *例句*: Bomb disposal experts worked for nearly four hours to defuse the unexploded ordnance discovered at the construction site.（拆弹专家耗时近四个小时，才将建筑工地发现的未爆弹药拆除引信。）
+    - *搭配*: defuse a bomb 拆除炸弹引信；defuse an explosive device 排除爆炸装置
+- **infuse** `v.` /ɪnˈfjuːz/ — 注入（活力、情感等）；浸泡，泡制
+  - **义项 1** (`v.`): 给……注入，使充满（某种品质、活力或情感）
+    - *Collins*: To infuse someone or something with a quality means to fill them with that quality so that they have a lot of it.
+    - *例句*: The newly appointed artistic director sought to infuse the traditional repertory company with fresh vitality and contemporary relevance.（新任命的艺术总监力图给这家传统轮演剧团注入新鲜活力与当代意义。）
+    - *搭配*: infuse sb/sth with sth 给某人/某物注入……；infuse new life into 为……注入新生命；infuse optimism into 注入乐观精神
+  - **义项 2** (`v.`): 浸泡，泡制（茶叶、草药等以提取味道）
+    - *Collins*: If you infuse leaves or herbs in hot water, you leave them in the water so that their flavour or medicinal properties pass into it.
+    - *例句*: Allow the dried chamomile flowers to infuse in boiling water for at least five minutes before straining.（将干燥的洋甘菊花在沸水中浸泡至少五分钟后再过滤。）
+    - *搭配*: infuse tea leaves 泡茶；infuse oil with herbs 用香草浸泡油
+- **profuse** `adj.` /prəˈfjuːs/ — 极其丰富的，大量的，过多的
+  - **义项 1** (`adj.`): 极其丰富的，大量的，过多的
+    - *Collins*: If something is profuse, it is produced or given in very large quantities.
+    - *例句*: He offered profuse apologies for the clerical error that had delayed the publication of the annual audit.（他为导致年度审计报告推迟发布的文书失误一再深表歉意。）
+    - *搭配*: profuse apologies 连连道歉；profuse sweating 大量出汗；profuse thanks 衷心感谢
+- **suffuse** `v.` /səˈfjuːz/ — （光、色彩、情感等）弥漫于，染遍，充满
+  - **义项 1** (`v.`): （光、色彩、情感等）弥漫于，染遍，充满
+    - *Collins*: If a colour, light, or feeling suffuses something or someone, it gradually spreads all over or through them.
+    - *例句*: A warm amber glow suffused the vaulted cathedral as the late afternoon sun slanted through the stained-glass windows.（午后的斜阳透过彩绘玻璃窗射入，温暖的琥珀色光辉弥漫了整座拱顶大教堂。）
+    - *搭配*: be suffused with 充满着/染遍了……；suffuse the sky 染遍天空；suffuse sb's face with colour 使某人满脸泛起红晕
+
+**随堂辨析例题（G11）**
+
+- **1.** Only a candid dialogue between management and union representatives could ________ the mounting hostility before a nationwide strike broke out. (A. defuse / B. infuse / C. suffuse / D. profuse)
+  - **答案**：A｜**解析**：句意为“只有管理层与工会代表坦诚对话，才能在全国性罢工爆发前缓和日益高涨的敌意”。defuse 表“缓和紧张局势/敌意”，符合语境；infuse 表“注入”，suffuse 表“（光、色、情绪）弥漫”，profuse 为形容词，均不合语法或句意。
+- **2.** The playwright managed to ________ the bleak historical narrative with subtle irony and unexpected warmth. (A. defuse / B. infuse / C. suffuse / D. profuse)
+  - **答案**：B｜**解析**：固定搭配 infuse A with B 意为“给 A 注入 B”，句意指剧作家成功地为阴郁的历史叙事注入了微妙的反讽与意想不到的温情。suffuse 通常以光、色彩、情感作主语，或用被动 be suffused with，不用于人作主语主动“注入”。
+- **3.** Despite his ________ expressions of gratitude, the committee remained sceptical about his genuine commitment to the reform. (A. defused / B. infused / C. profuse / D. suffused)
+  - **答案**：C｜**解析**：空格处需填形容词修饰 expressions of gratitude，profuse 意为“大量的、过多的、不绝于口的”，profuse expressions of gratitude 表示“连声道谢”，与后半句委员会的怀疑形成对比。
+
+#### G12 · deprecate / depreciate / deprive / deride
+> **辨析总纲**：均以 de- 开头，词形极易混淆：deprecate 与 depreciate 仅差一个字母 i，前者指“反对/谴责”，后者指“贬值”；deprive 指“剥夺”，deride 指“嘲弄”。
+
+- **deprecate** `v.` /ˈdeprəkeɪt/ — 强烈反对，谴责；贬低（尤指自谦）
+  - **义项 1** (`v.`): 强烈反对，谴责，不赞成
+    - *Collins*: If you deprecate something, you criticize it strongly and say that you disapprove of it.
+    - *例句*: Senior jurists widely deprecate any legislative attempt to curb the independence of the judiciary.（资深法学家们普遍强烈反对任何试图限制司法独立性的立法企图。）
+    - *搭配*: strongly deprecate 强烈反对；deprecate the use of 反对使用……；deprecate violence 谴责暴力
+  - **义项 2** (`v.`): 贬低，轻视（常用于自谦，如 self-deprecating）
+    - *Collins*: If you deprecate your own abilities or achievements, you speak about them as if they are not important or valuable.
+    - *例句*: Even after winning the prestigious prize, the novelist tended to deprecate his own contribution to modern fiction.（即使赢得了这项享有盛誉的大奖，这位小说家仍习惯于淡化自己对现代小说的贡献。）
+    - *搭配*: self-deprecating humour 自嘲式幽默；deprecate one's own efforts 轻描淡写自己的努力
+- **depreciate** `v.` /dɪˈpriːʃieɪt/ — （货币、资产）贬值，跌价；轻视
+  - **义项 1** (`v.`): （货币、资产等）贬值，折旧，跌价
+    - *Collins*: If something such as a currency or an asset depreciates, it becomes less valuable over a period of time.
+    - *例句*: New automobiles typically depreciate by more than twenty percent within the first year of ownership.（新车通常在购入后的第一年内就会贬值百分之二十以上。）
+    - *搭配*: depreciate in value 贬值；depreciate against the dollar 对美元贬值；rapidly depreciating assets 迅速折旧的资产
+  - **义项 2** (`v.`): 贬低，轻视（某事的价值或重要性）
+    - *Collins*: If you depreciate someone's work or achievements, you suggest that they are worth less than people think.
+    - *例句*: Critics should not depreciate the value of archival research merely because it yields results slowly.（评论家不应仅仅因为档案研究见效慢，就贬低它的价值。）
+    - *搭配*: depreciate the importance of 贬低……的重要性；depreciate sb's achievement 轻视某人的成就
+- **deprive** `v.` /dɪˈpraɪv/ — 剥夺，使丧失
+  - **义项 1** (`v.`): 剥夺，使丧失
+    - *Collins*: If you deprive someone of something that they want or need, you take it away from them or prevent them from having it.
+    - *例句*: Prolonged droughts have deprived thousands of rural households of both drinking water and arable land.（持续的干旱使数以千计的农村家庭失去了饮用水和可耕地。）
+    - *搭配*: deprive sb of sth 剥夺某人某物；sleep-deprived 睡眠不足的；economically deprived areas 经济贫困地区
+- **deride** `v.` /dɪˈraɪd/ — 嘲笑，嘲弄，愚弄
+  - **义项 1** (`v.`): 嘲笑，嘲弄，愚弄
+    - *Collins*: If you deride someone or something, you say that they are stupid or have no value, often in a mocking way.
+    - *例句*: Initially derided as an impractical fantasy, the high-speed rail network soon transformed regional commerce.（这条高速铁路网起初被嘲笑为不切实际的幻想，但很快便彻底改变了区域商业格局。）
+    - *搭配*: deride sb/sth as 把……嘲笑为……；openly deride 公开嘲弄；be widely derided 遭到广泛讥笑
+
+**随堂辨析例题（G12）**
+
+- **1.** Persistent inflation and political instability caused the local currency to ________ sharply against major foreign reserves. (A. deprecate / B. depreciate / C. deprive / D. deride)
+  - **答案**：B｜**解析**：depreciate against 意为“对……贬值”，与 currency（货币）和 inflation（通胀）构成典型经济搭配；deprecate 意为“谴责/反对”，是专四高频形近干扰项。
+- **2.** Many established scientists initially ________ the young researcher's hypothesis as sheer speculation, only to see it confirmed a decade later. (A. deprecated / B. depreciated / C. deprived / D. derided)
+  - **答案**：D｜**解析**：deride sth as sth 意为“把某事嘲笑为……”，符合“将其假说讥笑为纯粹的臆测”的语境。deprecate 侧重严肃反对或谴责，不常与 as 构成“嘲笑为”的结构。
+- **3.** The ethics committee issued a formal statement to ________ the premature release of unverified clinical trial data. (A. deprecate / B. depreciate / C. deprive / D. deride)
+  - **答案**：A｜**解析**：句意为“伦理委员会发表正式声明，强烈反对过早公布未经证实的临床试验数据”。deprecate 表正式的“反对、谴责”，契合伦理委员会的官方语体。
+
+#### G13 · discrete / secrete / concrete / obsolete
+> **辨析总纲**：均以 -ete 结尾，拼写与读音相近：discrete 指“独立/不连续的”（切勿与 discreet“谨慎的”混淆），secrete 指“分泌/藏匿”，concrete 指“具体的/混凝土”，obsolete 指“过时淘汰的”。
+
+- **discrete** `adj.` /dɪˈskriːt/ — 分离的，互不相连的，各自独立的
+  - **义项 1** (`adj.`): 分离的，互不相连的，各自独立的
+    - *Collins*: Ideas or things that are discrete are separate and distinct from each other rather than forming a continuous whole.
+    - *例句*: The training programme is divided into six discrete modules, each addressing a specific aspect of crisis management.（该培训项目被划分为六个各自独立的模块，每个模块针对危机管理的某一个具体方面。）
+    - *搭配*: discrete units 独立单元；discrete categories 互不重叠的类别；discrete data 离散数据
+- **secrete** `v.` /sɪˈkriːt/ — 分泌；藏匿，隐藏
+  - **义项 1** (`v.`): （腺体、细胞、植物等）分泌
+    - *Collins*: If a part of a plant or animal secretes a liquid substance, it produces it and releases it.
+    - *例句*: Under extreme stress, the adrenal glands secrete hormones that rapidly elevate heart rate and blood pressure.（在极度压力下，肾上腺会分泌激素，迅速提高心率和血压。）
+    - *搭配*: secrete hormones 分泌激素；secrete enzymes 分泌酶；secrete mucus 分泌黏液
+  - **义项 2** (`v.`): 藏匿，隐藏（贵重物品或违禁品）
+    - *Collins*: If you secrete an object somewhere, you hide it carefully so that other people will not find it.
+    - *例句*: Customs officers discovered rare manuscripts secreted inside the false bottom of the traveller's trunk.（海关官员在这名旅客行李箱的夹层中发现了藏匿的珍贵手稿。）
+    - *搭配*: secrete sth in/under 把某物藏匿在……；secrete contraband 藏匿违禁品
+- **concrete** `adj. / n.` /ˈkɒŋkriːt/ — 具体的，确凿的；混凝土
+  - **义项 1** (`adj.`): 具体的，确凿的，有形的（与 abstract 相对）
+    - *Collins*: You use concrete to indicate that something is definite, specific, and based on real facts rather than vague ideas.
+    - *例句*: The panel demanded concrete evidence of compliance rather than vague assurances of future goodwill.（评审小组要求提供合规的确凿证据，而非关于未来善意的空泛保证。）
+    - *搭配*: concrete evidence 确凿证据；concrete measures 具体措施；concrete proposals 切实建议
+  - **义项 2** (`n.`): 混凝土
+    - *Collins*: Concrete is a hard building material made by mixing cement, sand, small stones, and water.
+    - *例句*: Reinforced concrete pillars were erected to stabilize the bridge against seismic tremors.（人们竖起了钢筋混凝土桥墩，以增强桥梁的抗震稳定性。）
+    - *搭配*: reinforced concrete 钢筋混凝土；concrete slab 混凝土板
+- **obsolete** `adj.` /ˌɒbsəˈliːt/ — 淘汰的，过时的，废弃的
+  - **义项 1** (`adj.`): 淘汰的，过时的，废弃的
+    - *Collins*: Something that is obsolete is no longer needed or used because something newer and more effective has been invented.
+    - *例句*: Rapid advances in digital imaging have rendered conventional darkroom equipment largely obsolete.（数字成像技术的飞速进步已使传统的暗房设备基本遭到淘汰。）
+    - *搭配*: render sth obsolete 使某物过时淘汰；become obsolete 变得过时；obsolete technology 淘汰的技术
+
+**随堂辨析例题（G13）**
+
+- **1.** Rather than treating the symptom in isolation, the linguist analysed speech sounds as ________ units that combine according to systematic rules. (A. concrete / B. discrete / C. obsolete / D. secreted)
+  - **答案**：B｜**解析**：句意为“语言学家将语音分析为按照系统规则组合的各自独立的单元”。discrete 表“分离的、各自独立的”，与 units 搭配精准。
+- **2.** Many traditional typesetting skills became virtually ________ within a decade of the widespread adoption of desktop publishing software. (A. discrete / B. concrete / C. obsolete / D. secreted)
+  - **答案**：C｜**解析**：become virtually obsolete 意为“几乎完全过时/淘汰”，符合桌面排版软件普及后传统排版技艺被取代的语境。
+- **3.** Certain marine organisms ________ a bioluminescent fluid to startle predators and escape into deeper waters. (A. discrete / B. concrete / C. obsolete / D. secrete)
+  - **答案**：D｜**解析**：空格处缺谓语动词，secrete 意为“分泌”，表示某些海洋生物会分泌生物发光液体以惊吓捕食者；其余三项在此均为形容词或不符合生物分泌语境。
+
+#### G14 · disinterested / uninterested / indifferent / impartial
+> **辨析总纲**：专四经典语义陷阱组：disinterested 核心义为“公正无私的、无利害关系的”，uninterested 才是“不感兴趣的”；indifferent 强调“漠不关心”或“平庸”，impartial 强调裁决上的“不偏不倚”。
+
+- **disinterested** `adj.` /dɪsˈɪntrəstɪd/ — 公正无私的，无利害关系的；（非正式）不感兴趣的
+  - **义项 1** (`adj.`): 公正无私的，无利害关系的，不谋私利的
+    - *Collins*: Someone who is disinterested is not involved in a particular situation or not likely to benefit from it, and can therefore judge it fairly.
+    - *例句*: A truly disinterested arbitrator must disclose any prior financial ties to either party before hearings commence.（一名真正公正无私的仲裁员在听证会开始前，必须披露与任何一方此前存在的财务关联。）
+    - *搭配*: a disinterested observer 客观公正的观察者；disinterested advice 无私的建议；disinterested judgement 客观的判断
+  - **义项 2** (`adj.`): （非正式/有争议用法）不感兴趣的（规范书面语及专四辨析中宜用 uninterested）
+    - *Collins*: Some people use disinterested to mean having no interest in something, although many careful speakers prefer to use uninterested for this meaning.
+    - *例句*: Although disinterested is sometimes heard in casual speech to mean bored, formal writing strictly reserves it for impartiality.（尽管日常口语中偶尔用 disinterested 表示厌倦不感兴趣，但正式书面语严格将其保留用于表示公正无私。）
+    - *搭配*: seem disinterested 显得不感兴趣（口语用法）；disinterested attitude 漠然态度（非正式）
+- **uninterested** `adj.` /ʌnˈɪntrəstɪd/ — 不感兴趣的，无动于衷的
+  - **义项 1** (`adj.`): 不感兴趣的，无动于衷的
+    - *Collins*: If you are uninterested in something, you do not want to know about it or take part in it.
+    - *例句*: He remained conspicuously uninterested in office politics, preferring to devote his energy to laboratory work.（他对办公室政治始终明显毫无兴趣，宁愿把精力投入实验室工作。）
+    - *搭配*: be uninterested in 对……不感兴趣；appear uninterested 显得兴致缺缺；completely uninterested 毫无兴趣
+- **indifferent** `adj.` /ɪnˈdɪfrənt/ — 漠不关心的，冷淡的；平庸的，一般的
+  - **义项 1** (`adj.`): 漠不关心的，冷淡的，不在乎的
+    - *Collins*: If you accuse someone of being indifferent to something, you mean that they have a complete lack of interest in it or concern about it.
+    - *例句*: No responsible government can remain indifferent to the plight of displaced coastal communities.（任何负责任的政府都不能对流离失所的沿海社区民众的困境漠不关心。）
+    - *搭配*: be indifferent to 对……漠不关心；utterly indifferent 完全冷漠；indifferent attitude 冷淡的态度
+  - **义项 2** (`adj.`): 一般的，平庸的，不怎么样的
+    - *Collins*: If you describe something as indifferent, you mean that it is of fairly poor quality and not very good.
+    - *例句*: Despite its lavish stage design, the opera received only indifferent reviews from leading music critics.（尽管舞台设计奢华，这部歌剧从主流乐评人那里只收获了平庸的评价。）
+    - *搭配*: indifferent health 欠佳的健康状况；indifferent performance 平平的表现；indifferent reviews 反响平平的评论
+- **impartial** `adj.` /ɪmˈpɑːʃəl/ — 公正的，不偏不倚的，无偏见的
+  - **义项 1** (`adj.`): 公正的，不偏不倚的，无偏见的
+    - *Collins*: Someone who is impartial is not connected to or influenced by one particular person or group, and is therefore able to give fair opinions or decisions.
+    - *例句*: Public broadcasters are legally obliged to provide impartial coverage of all major political parties during an election.（公共广播机构在法律上有义务在选举期间对所有主要政党进行不偏不倚的报道。）
+    - *搭配*: impartial judge 公正的法官；impartial investigation 公正的调查；remain strictly impartial 保持严格中立
+
+**随堂辨析例题（G14）**
+
+- **1.** Her ________ generosity—donating her entire prize fund anonymously with no expectation of personal gain or recognition—deeply moved the local community. (A. disinterested / B. uninterested / C. indifferent / D. impartial)
+  - **答案**：A｜**解析**：句意强调她匿名捐赠全部奖金、不图私利或名声，故应选 disinterested（无私的、不谋私利的）；impartial 侧重裁判或评估中的“不偏不倚”，不修饰“慷慨”；uninterested 与 indifferent 均表缺乏兴趣或冷漠。
+- **2.** How can you remain so ________ to the suffering of people living barely a few miles from your doorstep? (A. disinterested / B. uninterested / C. indifferent / D. impartial)
+  - **答案**：C｜**解析**：be indifferent to 为固定搭配，意为“对……漠不关心”，且常带责备语气；uninterested 后接介词 in，impartial 和 disinterested 表公正客观，均不与 to 构成此义。
+- **3.** The students appeared completely ________ in the lengthy technical specifications, staring blankly out of the lecture hall windows. (A. disinterested / B. uninterested / C. indifferent / D. impartial)
+  - **答案**：B｜**解析**：be uninterested in 为规范书面语中表示“对……毫无兴趣”的标准搭配，符合学生望着窗外发呆的语境。
+
+#### G15 · illicit / explicit / implicit / solicit
+> **辨析总纲**：均以 -licit 结尾，但词源与词性各异：illicit 指“非法的/违禁的”，explicit 与 implicit 是一对反义词（“明确的/露骨的”对“含蓄的/绝对的”），solicit 为动词，指“恳求/筹集/招揽”。
+
+- **illicit** `adj.` /ɪˈlɪsɪt/ — 非法的，违禁的；不正当的
+  - **义项 1** (`adj.`): 非法的，违法的，违禁的
+    - *Collins*: An illicit activity or substance is not allowed by the law or the rules of society.
+    - *例句*: International task forces have intensified efforts to dismantle networks involved in the illicit trafficking of antiquities.（国际特别工作组加大了打击力度，以摧毁从事非法文物走私的网络。）
+    - *搭配*: illicit trade 非法贸易；illicit drugs 违禁毒品；illicit gains 非法所得
+  - **义项 2** (`adj.`): 不正当的，不见容于社会道德的（尤指恋情）
+    - *Collins*: An illicit relationship is one that is disapproved of by society, especially a secret romantic relationship involving someone who is married.
+    - *例句*: The nineteenth-century novel centres on the social ruin brought about by an illicit affair.（这部十九世纪小说围绕一段不容于世的婚外情所引发的声誉毁灭展开。）
+    - *搭配*: an illicit affair 不正当的恋情；illicit passion 禁忌之恋
+- **explicit** `adj.` /ɪkˈsplɪsɪt/ — 明确的，清楚直白的；露骨的
+  - **义项 1** (`adj.`): 明确的，清楚直白的，详尽无遗的
+    - *Collins*: Something that is explicit is expressed or shown clearly and openly, without any attempt to hide anything or leave room for doubt.
+    - *例句*: The contract lays down explicit guidelines regarding intellectual property ownership and confidentiality.（该合同就知识产权归属和保密义务制定了明确的准则。）
+    - *搭配*: explicit instructions 明确指示；explicit consent 明确同意；be explicit about 对……直言不讳
+  - **义项 2** (`adj.`): （对暴力、性等描写）露骨的，直白的
+    - *Collins*: Explicit films, books, or descriptions show or describe sexual activity or violence in very clear detail.
+    - *例句*: Parents raised concerns over the explicit violence depicted in several newly released video games.（家长们对几款新发行电子游戏中赤裸裸的暴力画面表示担忧。）
+    - *搭配*: explicit content 露骨内容；explicit violence 血腥直白的暴力
+- **implicit** `adj.` /ɪmˈplɪsɪt/ — 含蓄的，隐含的；绝对的，无疑问的
+  - **义项 1** (`adj.`): 含蓄的，不言明的，隐含在内的
+    - *Collins*: Something that is implicit is expressed in an indirect way rather than being stated directly.
+    - *例句*: There was an implicit criticism of the previous administration embedded in the finance minister's keynote address.（财政部长的主题演讲中暗含着对上届政府的批评。）
+    - *搭配*: implicit criticism 含蓄的批评；implicit assumption 隐含假设；be implicit in 隐含在……之中
+  - **义项 2** (`adj.`): 绝对的，无疑问的，无条件的（尤指信任或服从）
+    - *Collins*: If you have implicit trust or faith in someone, you trust them completely without any doubt.
+    - *例句*: The expedition team placed implicit trust in their veteran guide as they crossed the treacherous glacier.（探险队在穿越险峻的冰川时，对经验丰富的向导报以绝对的信任。）
+    - *搭配*: implicit trust 绝对信任；implicit obedience 无条件服从
+- **solicit** `v.` /səˈlɪsɪt/ — 恳求，征求，筹集；招揽
+  - **义项 1** (`v.`): 恳求，征求，筹集（资金、意见、支持等）
+    - *Collins*: If you solicit money, help, support, or an opinion from someone, you ask them for it in a formal or earnest way.
+    - *例句*: Before finalizing the curriculum overhaul, the university dean decided to solicit feedback from both faculty and alumni.（在最终敲定课程改革方案之前，学院院长决定向教职工和校友征求反馈意见。）
+    - *搭配*: solicit advice/feedback 征求意见/反馈；solicit donations 募集捐款；solicit support 寻求支持
+  - **义项 2** (`v.`): 招揽（生意、顾客），兜售
+    - *Collins*: If someone solicits custom or business, they try to persuade people to buy goods or services from them.
+    - *例句*: Municipal regulations strictly prohibit street vendors from soliciting tourists inside the heritage precinct.（市政法规严禁街头商贩在遗产保护区内向游客拉客兜售。）
+    - *搭配*: solicit business/custom 招揽生意；no soliciting 禁止推销
+
+**随堂辨析例题（G15）**
+
+- **1.** Although the spokesperson never named the rival firm directly, the ________ warning in his remarks was unmistakable. (A. illicit / B. explicit / C. implicit / D. solicited)
+  - **答案**：C｜**解析**：由从句 never named... directly（未直接点名）可知，此处警告是“含蓄的、不言明的”，故选 implicit；explicit 意为“直白明确的”，与句意相反。
+- **2.** The non-profit foundation launched a nationwide campaign to ________ private contributions for rural library construction. (A. illicit / B. explicit / C. implicit / D. solicit)
+  - **答案**：D｜**解析**：to 后需接动词原形，solicit contributions 意为“募集捐款”，是正式书面语高频搭配；其余三项均为形容词。
+- **3.** Strict banking transparency laws were enacted to curb the laundering of ________ proceeds generated by organized crime. (A. illicit / B. explicit / C. implicit / D. solicit)
+  - **答案**：A｜**解析**：句意为“颁布严格的银行透明度法律以遏制有组织犯罪产生的非法收益洗钱活动”。illicit proceeds 意为“非法所得”，符合语境。
+
+#### G16 · empathy / sympathy / apathy / antipathy
+> **辨析总纲**：同含词根 -path-（感受、情感），前缀直接决定情感极性：empathy 是“设身处地的共情”，sympathy 是“同情或赞同”，apathy 是“毫无情感的冷漠”，antipathy 是“强烈的反感厌恶”。
+
+- **empathy** `n.` /ˈempəθi/ — 同理心，共情，感同身受
+  - **义项 1** (`n.`): 同理心，共情，感同身受
+    - *Collins*: Empathy is the ability to share another person's feelings and emotions as if they were your own.
+    - *例句*: Effective clinical psychologists combine analytical rigour with deep empathy for their patients' lived experiences.（优秀的临床心理学家既具备严谨的分析能力，又能对患者的人生经历抱有深切的同理心。）
+    - *搭配*: have empathy for/with 对……感同身受；a lack of empathy 缺乏同理心；show genuine empathy 表现出真诚的共情
+- **sympathy** `n.` /ˈsɪmpəθi/ — 同情，怜悯；赞同，支持
+  - **义项 1** (`n.`): 同情，怜悯，慰问
+    - *Collins*: If you have sympathy for someone who is in a bad situation, you are sorry for them and show this in the way you behave towards them.
+    - *例句*: Messages of heartfelt sympathy poured in from around the globe following the devastating earthquake.（毁灭性地震发生后，来自世界各地的诚挚慰问与同情函电如潮水般涌来。）
+    - *搭配*: express sympathy 表达同情/慰问；feel sympathy for 同情某人；out of sympathy 出于同情
+  - **义项 2** (`n.`): 赞同，支持，思想上的共鸣
+    - *Collins*: If you have sympathy with a plan, idea, or group of people, you agree with them and support them.
+    - *例句*: While he had little sympathy with the strikers' tactics, he acknowledged the legitimacy of their grievances.（尽管他不太赞同罢工者的策略，但他承认他们的不满有其合理性。）
+    - *搭配*: in sympathy with 赞同/声援……；have no sympathy with 不赞成……
+- **apathy** `n.` /ˈæpəθi/ — 冷漠，无动于衷，缺乏热情
+  - **义项 1** (`n.`): 冷漠，无动于衷，缺乏热情
+    - *Collins*: You can use apathy to talk about a mental state in which people are unwilling to make an effort or show interest in anything, especially politics or public affairs.
+    - *例句*: Record-low turnout in the municipal election reflected widespread voter apathy and disillusionment with local politics.（市政选举创历史新低的投票率反映出选民普遍的冷漠以及对地方政治的幻灭。）
+    - *搭配*: voter apathy 选民冷漠；widespread apathy 普遍的冷漠；sink into apathy 陷入消沉冷漠
+- **antipathy** `n.` /ænˈtɪpəθi/ — 强烈的反感，厌恶，憎恶
+  - **义项 1** (`n.`): 强烈的反感，厌恶，憎恶
+    - *Collins*: Antipathy is a strong feeling of dislike or hostility towards someone or something.
+    - *例句*: Decades of territorial disputes had bred a deep-seated antipathy between the two neighbouring provinces.（数十年的领土争端在两个相邻省份之间滋生了根深蒂固的反感与敌意。）
+    - *搭配*: deep-seated antipathy 根深蒂固的反感；antipathy towards/to 对……的厌恶；mutual antipathy 相互反感
+
+**随堂辨析例题（G16）**
+
+- **1.** Sociologists warned that growing public ________ toward civic participation could weaken democratic accountability over time. (A. empathy / B. sympathy / C. apathy / D. antipathy)
+  - **答案**：C｜**解析**：句意指公众对公民参与日益增长的“冷漠”（apathy）可能削弱民主问责制；public/voter apathy 为经典搭配，而 antipathy 强调积极的“反感、敌意”，程度与语义不同。
+- **2.** Having once struggled as a first-generation immigrant herself, the social worker felt an immediate ________ with the newly arrived families. (A. empathy / B. sympathy / C. apathy / D. antipathy)
+  - **答案**：A｜**解析**：由前文“她自己曾作为第一代移民苦苦挣扎”可知，她能“设身处地感同身受”，故最契合 empathy （同理心/共情），优于仅表示怜悯的 sympathy。
+- **3.** The critic made no effort to conceal his ________ towards sensationalist journalism, dismissing it as corrosive to public discourse. (A. empathy / B. sympathy / C. apathy / D. antipathy)
+  - **答案**：D｜**解析**：由后文将其斥为“腐蚀公共话语”可知，评论家对耸人听闻的新闻业怀有强烈的“反感/厌恶”，antipathy towards 为标准搭配。
+
+#### G17 · expedient / expeditious / pedestrian / impediment
+> **辨析总纲**：同含词根 -ped-（脚）：expedient 指“权宜之计/权宜的（常含功利色彩）”，expeditious 指“迅速高效的”，pedestrian 除“行人”外专四常考其引申义“平淡乏味的”，impediment 指“障碍/口吃”。
+
+- **expedient** `adj. / n.` /ɪkˈspiːdiənt/ — 权宜的，有利但未必合乎道义的；权宜之计
+  - **义项 1** (`adj.`): 权宜的，方便的，有利的（常暗示虽实用却未必合乎原则或道义）
+    - *Collins*: If it is expedient to do something, it is useful or convenient to do it in a particular situation, even though it may not be morally right or fair.
+    - *例句*: Critics accused the administration of choosing what was politically expedient over what was environmentally sustainable.（批评人士指责政府选择了政治上权宜的做法，而非环境上可持续的方案。）
+    - *搭配*: politically expedient 政治上权宜的；deem it expedient to 认为做……是权宜之举
+  - **义项 2** (`n.`): 权宜之计，临时应急办法
+    - *Collins*: An expedient is an action that achieves a particular purpose, especially a temporary solution adopted in an emergency.
+    - *例句*: Borrowing from the emergency reserve was defended as a temporary expedient to avert insolvency.（动用应急储备金被辩护为避免资不抵债的临时权宜之计。）
+    - *搭配*: a temporary expedient 临时权宜之计；resort to expedients 诉诸权宜手段
+- **expeditious** `adj.` /ˌekspəˈdɪʃəs/ — 迅速而有效的，敏捷高效的
+  - **义项 1** (`adj.`): 迅速而有效的，敏捷高效的
+    - *Collins*: If you describe an action or process as expeditious, you mean that it is done quickly and efficiently.
+    - *例句*: The customs authority introduced electronic screening to ensure the expeditious clearance of perishable goods.（海关部门引入了电子查验系统，以确保易腐货物能够迅速高效地通关。）
+    - *搭配*: expeditious manner 迅速高效的方式；expeditious resolution 迅速解决；expeditious processing 快速处理
+- **pedestrian** `n. / adj.` /pəˈdestriən/ — 行人；乏味的，平淡无奇的
+  - **义项 1** (`n.`): 行人，步行者
+    - *Collins*: A pedestrian is a person who is walking, especially in a town or city, rather than travelling in a vehicle.
+    - *例句*: The historic city centre has been converted into a pedestrian zone closed to private vehicles.（这座历史悠久的市中心已被改造成禁止私家车通行的步行区。）
+    - *搭配*: pedestrian crossing 人行横道；pedestrian zone 步行区
+  - **义项 2** (`adj.`): 平淡无奇的，乏味的，缺乏想象力的
+    - *Collins*: If you describe something such as a piece of writing or a performance as pedestrian, you mean that it is dull, ordinary, and lacking in imagination.
+    - *例句*: Despite an intriguing premise, the documentary was marred by pedestrian narration and predictable editing.（尽管题材引人入胜，但这部纪录片却因平淡乏味的旁白和毫无新意的剪辑而大打折扣。）
+    - *搭配*: pedestrian prose 平淡无奇的散文；pedestrian plot 老套乏味的情节；a pedestrian performance 平庸的演出
+- **impediment** `n.` /ɪmˈpedɪmənt/ — 障碍，妨碍；言语缺陷（口吃等）
+  - **义项 1** (`n.`): 障碍，妨碍，阻力
+    - *Collins*: Something that is an impediment to a person or thing makes their movement, development, or progress difficult.
+    - *例句*: Outdated infrastructure remains a formidable impediment to foreign direct investment in the region.（陈旧的基础设施仍然是该地区吸引外国直接投资的一大障碍。）
+    - *搭配*: an impediment to 对……的障碍；remove impediments 消除障碍；a major impediment 主要阻力
+  - **义项 2** (`n.`): （言语或身体的）缺陷，障碍（尤指口吃）
+    - *Collins*: A speech impediment is a physical condition that makes it difficult for someone to speak clearly, such as a stammer.
+    - *例句*: Through years of dedicated therapy, the young orator overcame a severe speech impediment.（经过多年坚持不懈的矫治训练，这位年轻的演说家克服了严重的言语障碍。）
+    - *搭配*: a speech impediment 言语障碍/口吃；a physical impediment 身体缺陷
+
+**随堂辨析例题（G17）**
+
+- **1.** Reviewers praised the novel's ambitious historical scope but criticized its ________ dialogue, which lacked both wit and emotional nuance. (A. expedient / B. expeditious / C. pedestrian / D. impediment)
+  - **答案**：C｜**解析**：本题考查 pedestrian 的高频偏难形容词义“平淡乏味的、缺乏想象力的”，与后文 lacked both wit and emotional nuance（缺乏机智与情感层次）精准呼应。
+- **2.** The arbitration panel pledged an ________ review of the trade dispute so that stalled shipments could resume without further delay. (A. expedient / B. expeditious / C. pedestrian / D. impediment)
+  - **答案**：B｜**解析**：句意为“仲裁小组承诺对贸易争端进行迅速高效的审查，以便受阻货物不再延误”。expeditious 强调“迅速且高效”，而 expedient 侧重“权宜的、实用但未必合乎原则的”。
+- **3.** Bureaucratic red tape and inconsistent tax regulations have long acted as a serious ________ to small-business innovation. (A. expedient / B. expeditious / C. pedestrian / D. impediment)
+  - **答案**：D｜**解析**：an impediment to sth 为固定搭配，意为“对……的障碍”，符合官僚繁文缛节阻碍小企业创新的语境。
+
+#### G18 · fictional / fictitious / factitious / fractious
+> **辨析总纲**：四词拼写高度相似、堪称专四“眼力杀手”：fictional 指“小说虚构的（中性）”，fictitious 指“捏造不实的（常含欺骗）”，factitious 指“人为做作的”，fractious 指“易怒暴躁或难管束的”。
+
+- **fictional** `adj.` /ˈfɪkʃənəl/ — 小说中的，虚构的
+  - **义项 1** (`adj.`): 小说中的，虚构的
+    - *Collins*: Fictional people, events, or places exist only in stories, novels, or films rather than in real life.
+    - *例句*: Although set in a fictional coastal town, the novel accurately mirrors the economic decline of post-war Britain.（尽管故事背景设定在一座虚构的沿海小镇，这部小说却精准折射出战后英国的经济衰退。）
+    - *搭配*: fictional character 虚构人物；fictional world 虚构世界；a fictional account 小说化的叙述
+- **fictitious** `adj.` /fɪkˈtɪʃəs/ — 捏造的，虚假的，杜撰的
+  - **义项 1** (`adj.`): 捏造的，虚假的，杜撰的
+    - *Collins*: Something that is fictitious is not real or true, and has been invented by someone, often in order to deceive others.
+    - *例句*: Investigators uncovered a network of shell companies registered under fictitious names to conceal illicit transfers.（调查人员发现了一个以虚假姓名注册的空壳公司网络，用来掩盖非法资金转移。）
+    - *搭配*: fictitious name 假名；fictitious address 虚假地址；fictitious claims 捏造的索赔/说法
+- **factitious** `adj.` /fækˈtɪʃəs/ — 人为制造的，不自然的，做作的
+  - **义项 1** (`adj.`): 人为制造的，不自然的，做作的
+    - *Collins*: Something that is factitious is artificially created or developed rather than happening naturally or spontaneously.
+    - *例句*: The sudden surge in online endorsements turned out to be largely factitious, orchestrated by paid marketing agencies.（网络背书的突然激增原来大多是人为炒作的，由付费营销机构一手策划。）
+    - *搭配*: factitious demand 人为制造的需求；factitious enthusiasm 装出来的热情；factitious crisis 人为炮制的危机
+- **fractious** `adj.` /ˈfrækʃəs/ — 易怒暴躁的；难管束的，不服从的
+  - **义项 1** (`adj.`): 易怒的，烦躁的，爱吵闹的（尤指疲倦的儿童或人群）
+    - *Collins*: Someone who is fractious becomes easily upset, annoyed, or quarrelsome.
+    - *例句*: After a six-hour flight delay, even the most patient travellers grew visibly fractious.（航班延误六个小时后，连最有耐心的旅客也明显变得烦躁易怒。）
+    - *搭配*: a fractious child 爱哭闹烦躁的孩子；grow fractious 变得烦躁易怒
+  - **义项 2** (`adj.`): 难以驾驭的，不服管束的，内讧不断的（尤指政党、联盟）
+    - *Collins*: A fractious group or organization is difficult to control because its members frequently argue and refuse to cooperate.
+    - *例句*: Holding together such a fractious coalition required relentless compromise from the prime minister.（要维系这样一个内讧不断、难以驾驭的执政联盟，需要首相不断做出妥协。）
+    - *搭配*: a fractious coalition 难管束的联盟；fractious debate 争吵不休的辩论
+
+**随堂辨析例题（G18）**
+
+- **1.** The fraudster opened seven offshore bank accounts using ________ identities and forged passports. (A. fictional / B. fictitious / C. factitious / D. fractious)
+  - **答案**：B｜**解析**：表示“出于欺骗目的而伪造、杜撰的身份/姓名”应用 fictitious；fictional 仅指文学影视中的虚构，不含欺骗色彩。
+- **2.** The prime minister struggled to maintain unity within an increasingly ________ cabinet divided over fiscal austerity. (A. fictional / B. fictitious / C. factitious / D. fractious)
+  - **答案**：D｜**解析**：由 divided over fiscal austerity（在财政紧缩问题上分歧重重）可知，内阁“难以驾驭、争执不休”，故选 fractious。
+- **3.** Economists cautioned that the real-estate boom was partly ________, inflated by speculative credit rather than genuine housing need. (A. fictional / B. fictitious / C. factitious / D. fractious)
+  - **答案**：C｜**解析**：句意强调房地产繁荣部分是“人为制造、非自然形成的”（由投机信贷吹起，而非真实住房需求），factitious 精准表达“人为的、不自然的”这一含义。
+
+#### G19 · flaunt / flout / taunt / haunt
+> **辨析总纲**：专四极易混用的四组 -aunt/-out 动词：flaunt 与 flout 常被母语者也误用，前者指“炫耀卖弄”，后者指“公然无视/违抗法规”；taunt 指“嘲弄激怒”，haunt 指“（记忆/鬼魂）萦绕困扰”。
+
+- **flaunt** `v.` /flɔːnt/ — 炫耀，卖弄，张扬
+  - **义项 1** (`v.`): 炫耀，卖弄，张扬
+    - *Collins*: If you say that someone flaunts something such as their wealth or abilities, you mean that they show it off in a very obvious and boastful way to attract admiration.
+    - *例句*: In times of widespread economic hardship, openly flaunting luxury possessions is widely viewed as insensitive.（在普遍经济困难时期，公然炫耀奢侈品普遍被视为缺乏同理心之举。）
+    - *搭配*: flaunt one's wealth 炫富；flaunt one's knowledge 卖弄学识；flaunt one's success 张扬成功
+- **flout** `v.` /flaʊt/ — 公然无视，蔑视，违抗（法规、习俗等）
+  - **义项 1** (`v.`): 公然无视，蔑视，违抗（法规、习俗等）
+    - *Collins*: If you flout a rule, law, or convention, you deliberately refuse to obey it in an open and disrespectful way.
+    - *例句*: Corporations that blatantly flout environmental regulations will now face substantially steeper fines.（公然无视环保法规的企业如今将面临大幅提高的罚款。）
+    - *搭配*: flout the law 公然蔑视法律；flout regulations 违抗规定；flout convention 无视惯例
+- **taunt** `v. / n.` /tɔːnt/ — 嘲弄，奚落，激怒；嘲弄的话
+  - **义项 1** (`v.`): 嘲弄，奚落，用言语挑衅或激怒
+    - *Collins*: If someone taunts you, they say unkind or insulting things to you, especially about your weaknesses or failures, to make you angry or upset.
+    - *例句*: Opposition supporters repeatedly taunted the goalkeeper from the stands throughout the tense penalty shoot-out.（在紧张的点球大战中，客队球迷从看台上反复用言语嘲弄挑衅守门员。）
+    - *搭配*: taunt sb about/over sth 因某事嘲弄某人；mercilessly taunt 无情奚落
+  - **义项 2** (`n.`): 嘲弄的话，奚落，辱骂
+    - *Collins*: A taunt is a remark made in order to anger, wound, or provoke someone.
+    - *例句*: She ignored the cynical taunts of her rivals and focused entirely on her final presentation.（她无视竞争对手刻薄的冷嘲热讽，全神贯注于自己的最终陈述。）
+    - *搭配*: ignore sb's taunts 无视某人的嘲弄；hurl taunts at 向……大肆奚落
+- **haunt** `v. / n.` /hɔːnt/ — 长期困扰，萦绕心头；（鬼魂）出没；常去的地方
+  - **义项 1** (`v.`): （不快的记忆、问题、后果等）长期困扰，萦绕心头
+    - *Collins*: If something unpleasant haunts you, it keeps coming back into your mind or continues to cause you trouble over a long period.
+    - *例句*: The reckless policy decisions made during the boom years came back to haunt the administration a decade later.（繁荣时期草率做出的政策决定在十年后反过来令这届政府备受困扰。）
+    - *搭配*: come back to haunt sb 反过来困扰某人；be haunted by guilt 深受愧疚感折磨；haunt one's memory 萦绕在记忆中
+  - **义项 2** (`v.`): （鬼魂）常出没于
+    - *Collins*: If a ghost haunts a place, it appears there regularly.
+    - *例句*: Local folklore claims that the ruined abbey is still haunted by the spirit of a medieval monk.（当地民间传说称，这座废弃的修道院里至今仍有中世纪僧侣的幽灵出没。）
+    - *搭配*: a haunted house 鬼屋；haunted by ghosts 闹鬼的
+  - **义项 3** (`n.`): 常去的地方，老地方
+    - *Collins*: Someone's haunts are the places they visit regularly and enjoy spending time in.
+    - *例句*: The quiet bookshop near the canal was a favourite haunt of poets and university lecturers.（运河边那家安静的书店曾是诗人和大学讲师们最爱光顾的老地方。）
+    - *搭配*: a favourite haunt 最常去的地方；old haunts 旧日老地方
+
+**随堂辨析例题（G19）**
+
+- **1.** Despite repeated warnings from aviation authorities, several unlicensed drone operators continued to ________ restricted-airspace rules. (A. flaunt / B. flout / C. taunt / D. haunt)
+  - **答案**：B｜**解析**：flout rules 意为“公然无视、违抗规定”，是专四最高频考点之一；flaunt 意为“炫耀”，切忌与 flout 混淆。
+- **2.** Rather than quietly enjoying his newfound fortune, he seemed determined to ________ it with extravagant parties and rare sports cars. (A. flaunt / B. flout / C. taunt / D. haunt)
+  - **答案**：A｜**解析**：由前文“没有低调享受新得财富”及后文“奢华派对和稀有跑车”可知，他执意“炫耀”财富，故选 flaunt。
+- **3.** Memories of the botched rescue mission continued to ________ the veteran commander long after his retirement. (A. flaunt / B. flout / C. taunt / D. haunt)
+  - **答案**：D｜**解析**：haunt 在此意为“（不愉快的记忆）长期萦绕心头、折磨某人”，符合失败救援行动的记忆在退休后依然困扰指挥官的语境。
+
+#### G20 · fortuitous / fortunate / gratuitous / circuitous
+> **辨析总纲**：均以 -tous/-tate 等相似韵尾收尾：fortuitous 强调“偶然的/巧合的”（并非“幸运的”之直接同义词），fortunate 才是“幸运的”；gratuitous 指“无端不必要的/无偿的”，circuitous 指“迂回绕弯的”。
+
+- **fortuitous** `adj.` /fɔːˈtjuːɪtəs/ — 偶然的，意外发生的（常指巧合且带来好运的）
+  - **义项 1** (`adj.`): 偶然的，意外发生的（常指巧合且带来好运的）
+    - *Collins*: You describe something as fortuitous when it happens by chance rather than by planning, often with a lucky or advantageous result.
+    - *例句*: The discovery of penicillin was a fortuitous event resulting from an accidentally contaminated culture plate.（青霉素的发现是一次偶然事件，源于一块意外被污染的培养皿。）
+    - *搭配*: a fortuitous coincidence 巧合；a fortuitous meeting 偶遇；fortuitous timing 凑巧的时机
+- **fortunate** `adj.` /ˈfɔːtʃənət/ — 幸运的，交好运的，吉利的
+  - **义项 1** (`adj.`): 幸运的，交好运的，吉利的
+    - *Collins*: If you describe someone or something as fortunate, you mean that they have good luck or are in a favourable situation.
+    - *例句*: We were remarkably fortunate to secure the last remaining seats on the overnight train before the storm halted all departures.（我们非常幸运，在暴风雨导致所有列车停运前抢到了夜班火车最后剩下的座位。）
+    - *搭配*: be fortunate enough to 有幸能够……；the less fortunate 境遇欠佳的人；a fortunate turn of events 幸运的转机
+- **gratuitous** `adj.` /ɡrəˈtjuːɪtəs/ — 无端不必要的，无正当理由的；无偿的
+  - **义项 1** (`adj.`): 无端的，不必要的，毫无正当理由的（尤指暴力、侮辱、批评）
+    - *Collins*: If you describe something such as violence or an insult as gratuitous, you disapprove of it because it is completely unnecessary and has no reasonable purpose.
+    - *例句*: The film drew sharp criticism for its gratuitous violence, which contributed nothing to character development.（这部电影因毫无必要的暴力镜头而招致尖锐批评，这些镜头对人物塑造毫无助益。）
+    - *搭配*: gratuitous violence 无端暴力；gratuitous insult 无端侮辱；gratuitous cruelty 毫无理由的残忍
+  - **义项 2** (`adj.`): （正式/法律）无偿的，免费的
+    - *Collins*: In formal or legal contexts, something that is gratuitous is given or done free of charge, without expecting payment.
+    - *例句*: Under the statute, a gratuitous promise without legal consideration is generally unenforceable in court.（根据该成文法，缺乏法律对价的无偿承诺在法庭上通常不具强制执行力。）
+    - *搭配*: gratuitous services 免费服务；gratuitous transfer 无偿转让
+- **circuitous** `adj.` /sɜːˈkjuːɪtəs/ — 迂回的，绕弯子的，曲折的
+  - **义项 1** (`adj.`): 迂回的，绕弯子的，曲折的
+    - *Collins*: A circuitous route or way of doing something is longer and more indirect than necessary.
+    - *例句*: Because the coastal highway was blocked by a landslide, we had to take a circuitous mountain road that added two hours to the journey.（由于沿海公路因山体滑坡受阻，我们不得不绕行一条迂回的山路，使行程多花了两个小时。）
+    - *搭配*: a circuitous route 迂回路线；circuitous reasoning 绕弯子的推理；a circuitous approach 拐弯抹角的方法
+
+**随堂辨析例题（G20）**
+
+- **1.** Many viewers objected to the thriller's ________ cruelty, arguing that the graphic scenes served merely to shock rather than advance the plot. (A. fortuitous / B. fortunate / C. gratuitous / D. circuitous)
+  - **答案**：C｜**解析**：gratuitous cruelty 意为“无端不必要的残忍”，与后文“只为博眼球而不推动情节”完全契合。
+- **2.** Rather than answering the senator's question directly, the witness offered a ________ explanation that left the committee none the wiser. (A. fortuitous / B. fortunate / C. gratuitous / D. circuitous)
+  - **答案**：D｜**解析**：由 Rather than answering... directly（没有直接回答）可知，证人的解释是“拐弯抹角、迂回曲折的”，故选 circuitous。
+- **3.** Their breakthrough collaboration began with a ________ encounter at an airport lounge when both flights were delayed by fog. (A. fortuitous / B. fortunate / C. gratuitous / D. circuitous)
+  - **答案**：A｜**解析**：fortuitous encounter 意为“偶然的邂逅/巧遇”，准确表达“因大雾延误在机场休息室意外碰面”这一非计划性的巧合；fortunate 侧重“幸运的”，不强调“偶然性”。
+
+#### G21 · militate / meditate / mediate / remediate
+> **辨析总纲**：四词拼写高度相近且均以 -ate 结尾，专四常考 militate against（起不利作用）与 mediate（调解）的介词搭配及词义陷阱，以及 meditate（冥想/沉思）与 remediate（补救/治理）的语境区分。
+
+- **militate** `v.` /ˈmɪlɪteɪt/ — 起不利作用；妨碍；与……相抵触（常与 against 连用）
+  - **义项 1** (`v.`): 起不利作用；妨碍；与……相抵触（常与 against 连用）
+    - *Collins*: If a fact or situation militates against a particular result, it makes that result less likely to happen.
+    - *例句*: Lack of sustained funding and fragmented local governance militate against the long-term success of the rural revitalization project.（缺乏持续的资金支持以及零散的地方治理，对乡村振兴项目的长期成功起到了不利作用。）
+    - *搭配*: militate against 对……起不利作用/妨碍；strongly militate against 强烈阻碍；factors militating against success 妨碍成功的因素
+- **meditate** `v.` /ˈmedɪteɪt/ — 冥想，静坐；沉思，深思熟虑
+  - **义项 1** (`v.`): 冥想；打坐；静思默祷
+    - *Collins*: If you meditate, you remain in a silent and calm state for a period of time, as part of a religious training, or so that you are more able to deal with the problems of everyday life.
+    - *例句*: She sets aside twenty minutes every dawn to meditate in silence before facing the demands of the courtroom.（每天清晨面对法庭的繁重工作前，她都会留出二十分钟静坐冥想。）
+    - *搭配*: meditate in silence 静默冥想；meditate daily 每日冥想；guided meditation 引导式冥想
+  - **义项 2** (`v.`): 沉思；深思熟虑；谋划（常与 on/upon 连用）
+    - *Collins*: If you meditate on something, you think about it very carefully and deeply for a long time.
+    - *例句*: The historian spent years meditating on the subtle economic forces that precipitated the collapse of the empire.（这位历史学家花费数年时间深入思考促成帝国崩溃的微妙经济力量。）
+    - *搭配*: meditate on/upon 深入思考/沉思；meditate a change of policy 考虑改变政策；meditate over one's mistakes 反思自己的过错
+- **mediate** `v.` /ˈmiːdieɪt/ — 调解，斡旋；介导，作为媒介促成
+  - **义项 1** (`v.`): 调解；斡旋；调停（争端或冲突）
+    - *Collins*: If someone mediates between two groups of people, or mediates an agreement between them, they try to settle an argument between them by talking to both groups and finding things that they can both agree to.
+    - *例句*: An independent envoy was appointed to mediate between the rival factions and broker a durable ceasefire.（一位独立特使被委派在敌对派系之间进行斡旋，以促成持久的停火协议。）
+    - *搭配*: mediate between A and B 在A与B之间调解；mediate a dispute 调解争端；mediate a settlement 斡旋达成和解
+  - **义项 2** (`v.`): 介导；居中传导；在……中起媒介作用
+    - *Collins*: If one thing mediates another, or mediates between two things, it acts as a link or channel through which an effect, meaning, or process is passed.
+    - *例句*: In modern societies, public perceptions of distant geopolitical crises are heavily mediated by algorithmic news feeds.（在现代社会，公众对遥远地缘政治危机的认知在很大程度上受算法新闻推送的媒介影响。）
+    - *搭配*: mediate an effect 介导某种效应；socially mediated 经由社会媒介传递的；mediate access to information 为获取信息提供中介
+- **remediate** `v.` /rɪˈmiːdieɪt/ — 补救，纠正（缺陷/学业不足）；修复，治理（污染）
+  - **义项 1** (`v.`): 补救；纠正；矫正（缺点、漏洞或学业薄弱环节）
+    - *Collins*: If you remediate a problem, deficiency, or mistake, you take action to correct it or improve a weak area.
+    - *例句*: The university introduced intensive writing workshops to remediate the analytical weaknesses observed in first-year essays.（该大学开设了强化写作工作坊，以补救大一学生论文中暴露出的分析能力薄弱问题。）
+    - *搭配*: remediate a deficiency 弥补缺陷；remediate learning gaps 弥补学习差距；remediate security vulnerabilities 修复安全漏洞
+  - **义项 2** (`v.`): 治理；修复（受污染的土壤、水体或工业场地）
+    - *Collins*: If authorities remediate a polluted site or environment, they clean it up and reverse the environmental damage that has been caused.
+    - *例句*: Engineers deployed specialized microbes to remediate the heavy-metal-contaminated soil around the abandoned smelter.（工程师们利用特种微生物治理废弃冶炼厂周边受重金属污染的土壤。）
+    - *搭配*: remediate contaminated soil 修复受污染土壤；remediate a brownfield site 治理工业棕地；environmental remediation 环境修复
+
+**随堂辨析例题（G21）**
+
+- **1.** Severe winter storms and inadequate rail infrastructure ________ against the timely delivery of emergency supplies to the mountainous region. (A. militated / B. meditated / C. mediated / D. remediated)
+  - **答案**：A｜**解析**：句意为“严酷的暴风雪和不足的铁路基础设施妨碍了应急物资及时运往山区”。militate against 为固定搭配，意为“对……起不利作用，妨碍”，符合句意；meditate 意为“冥想/沉思”，mediate 意为“调解”，remediate 意为“补救/治理”，均不与 against 构成此义。
+- **2.** When negotiations between the teachers' union and the school board reached a deadlock, a retired judge was called in to ________. (A. militate / B. meditate / C. mediate / D. remediate)
+  - **答案**：C｜**解析**：题干语境为工会与校董会谈判陷入僵局，请退休法官出面“调解”。mediate 意为“调解，斡旋”，准确契合谈判语境；其余三项词义均不符。
+- **3.** Under the new environmental mandate, the chemical plant must fully ________ the toxic groundwater before the land can be rezoned for residential use. (A. militate / B. meditate / C. mediate / D. remediate)
+  - **答案**：D｜**解析**：句意指化工厂必须彻底“治理/修复”有毒地下水，土地才能重新规划为住宅用地。remediate 作及物动词时常用于环境治理语境，表示“修复，清理污染”。
+
+#### G22 · ordinance / ordnance / subordinate / coordinate
+> **辨析总纲**：同源于拉丁语词根 ordin-（秩序/排列），专四重点辨析仅差一字母的 ordinance（法令）与 ordnance（军械），以及 subordinate（从属/下属）与 coordinate（协调/坐标）的多词性用法。
+
+- **ordinance** `n.` /ˈɔːdɪnəns/ — 法令，条例，市政法规；宗教仪式，圣礼
+  - **义项 1** (`n.`): 法令；条例；市政法规
+    - *Collins*: An ordinance is an official rule or order made by a government or local authority.
+    - *例句*: The city council passed a strict noise ordinance prohibiting construction work in residential districts after ten o'clock at night.（市议会通过了一项严格的噪声管理条例，禁止晚上十点后在居民区进行施工。）
+    - *搭配*: municipal/local ordinance 市政/地方法令；zoning ordinance 分区规划条例；enact/enforce an ordinance 颁布/执行条例
+  - **义项 2** (`n.`): 宗教仪式；圣礼
+    - *Collins*: In some religions, an ordinance is a formal religious ceremony or practice prescribed by religious authority.
+    - *例句*: The monograph examines how early Protestant communities interpreted the sacred ordinances of baptism and communion.（这部专著探讨了早期新教群体如何诠释洗礼和圣餐等神圣宗教仪式。）
+    - *搭配*: religious ordinance 宗教圣礼；observe an ordinance 遵守宗教仪轨；sacred ordinance 神圣礼仪
+- **ordnance** `n.` /ˈɔːdnəns/ — 军械，大炮，弹药；军械部，（英）地形测绘局
+  - **义项 1** (`n.`): 军械；重型火炮；弹药（不可数）
+    - *Collins*: Ordnance refers to military supplies, especially heavy guns, bombs, and ammunition.
+    - *例句*: Specialists were summoned to safely detonate unexploded ordnance unearthed during the excavation of the metro line.（专家们被召来安全引爆地铁线路挖掘过程中出土的未爆弹药。）
+    - *搭配*: unexploded ordnance (UXO) 未爆弹药；heavy ordnance 重型火炮；ordnance depot 军械库
+  - **义项 2** (`n.`): 军械部门；（英国）国家测绘局（Ordnance Survey）
+    - *Collins*: Ordnance is also used in the names of official military supply departments or national mapping agencies originally established for military purposes.
+    - *例句*: Hikers in the Scottish Highlands rely heavily on detailed Ordnance Survey maps to navigate remote terrain.（苏格兰高地的徒步者高度依赖详尽的英国国家测绘局地图在偏远地形中导航。）
+    - *搭配*: Ordnance Survey 英国国家测绘局；ordnance map 军用/地形测绘图；Army Ordnance Corps 陆军军械兵团
+- **subordinate** `adj./n./v.` /səˈbɔːdɪnət/ (adj./n.); /səˈbɔːdɪneɪt/ (v.) — 从属的，次要的；下属；使居次要地位，使服从
+  - **义项 1** (`adj.`): 从属的；下级的；次要的（常与 to 连用）
+    - *Collins*: If something or someone is subordinate to another thing or person, they have less power, authority, or importance than them.
+    - *例句*: Under the new charter, regional branches remain legally subordinate to the central executive committee.（根据新章程，地区分支机构在法律上仍从属于中央执行委员会。）
+    - *搭配*: be subordinate to 从属于/次于；subordinate clause 从句；subordinate role 从属角色
+  - **义项 2** (`n.`): 下属；部下；下级
+    - *Collins*: Someone's subordinate is a person who has a less important position than them in an organization and has to obey their orders.
+    - *例句*: An effective leader delegates responsibility clearly rather than micromanaging every decision made by subordinates.（高效的领导者会清晰地分配职责，而不是对下属的每一个决定都事无巨细地干预。）
+    - *搭配*: immediate subordinate 直属下级；treat subordinates fairly 公平对待下属；superiors and subordinates 上级与下级
+  - **义项 3** (`v.`): 使居次要地位；使服从于（subordinate A to B）
+    - *Collins*: If you subordinate one thing to another, you treat it as less important than the other thing.
+    - *例句*: Critics argued that the corporation consistently subordinated environmental safety to short-term quarterly profits.（批评人士指出，该公司一贯将环境安全置于短期季度利润之下。）
+    - *搭配*: subordinate A to B 使A服从于B/把A置于B之下；subordinate personal ambition 压低个人野心；subordinate one's interests 牺牲个人利益
+- **coordinate** `v./n./adj.` /kəʊˈɔːdɪneɪt/ (v.); /kəʊˈɔːdɪnət/ (n./adj.) — 协调，配合；坐标；同等的，并列的
+  - **义项 1** (`v.`): 协调；统筹安排；使动作/步调一致
+    - *Collins*: If you coordinate an activity or a group of people, you organize the various parts or people so that they work together effectively.
+    - *例句*: Relief agencies worked around the clock to coordinate medical evacuations and food distribution across the flooded province.（救援机构昼夜不停地工作，统筹协调受灾省份的医疗撤离与食品分发。）
+    - *搭配*: coordinate efforts 协调各方努力；coordinate with 与……协同配合；hand-eye coordination 手眼协调
+  - **义项 2** (`n.`): 坐标（常用复数）；配套服装
+    - *Collins*: The coordinates of a point on a map or graph are the two sets of numbers or letters that you need in order to find that point.
+    - *例句*: The rescue helicopter locked onto the exact GPS coordinates transmitted by the stranded climbers' beacon.（救援直升机锁定了被困登山者信标传回的精确全球定位系统坐标。）
+    - *搭配*: GPS coordinates GPS坐标；Cartesian coordinates 笛卡尔坐标；geographical coordinates 地理坐标
+  - **义项 3** (`adj.`): 同等的；并列的（语法或行政层级上）
+    - *Collins*: Coordinate clauses, structures, or bodies are equal in rank, status, or grammatical importance.
+    - *例句*: In English syntax, coordinate clauses are typically linked by conjunctions such as 'and', 'but', or 'yet'.（在英语语法中，并列分句通常由 and、but 或 yet 等连词连接。）
+    - *搭配*: coordinate clause 并列分句；coordinate conjunction 并列连词；coordinate branches of government 政府的平等分支机构
+
+**随堂辨析例题（G22）**
+
+- **1.** To curb plastic waste, the municipal government enacted a new ________ banning single-use checkout bags at all supermarkets. (A. ordinance / B. ordnance / C. subordinate / D. coordinate)
+  - **答案**：A｜**解析**：句意为“市政府颁布了一项新条例，禁止所有超市使用一次性购物袋”。ordinance 意为“法令，市政条例”；ordnance 意为“军械，弹药”，两者仅差一字母，是专四经典形近陷阱。
+- **2.** Construction on the harbor extension was halted immediately after divers discovered rusted World War II ________ on the seabed. (A. ordinance / B. ordnance / C. subordinates / D. coordinates)
+  - **答案**：B｜**解析**：潜水员在海底发现生锈的二战遗留物导致工程停工，显然指“弹药/军械”。ordnance 不可数，意为“军械，火炮，弹药”。
+- **3.** A principled scientist refuses to ________ empirical evidence to ideological bias, regardless of external political pressure. (A. ordinance / B. ordnance / C. subordinate / D. coordinate)
+  - **答案**：C｜**解析**：句意为“有原则的科学家拒绝让经验证据服从于意识形态偏见”。subordinate A to B 为高频书面搭配，意为“使A从属于B/把A置于B之下”。
+
+#### G23 · perpetuate / permeate / penetrate / precipitate
+> **辨析总纲**：四词均以 pe-/pre- 开头且以 -ate 结尾，均为专四阅读与完形高频学术动词：perpetuate 强调“使延续（多为弊端）”，permeate 侧重“弥漫/渗透”，penetrate 侧重“穿透/洞察”，precipitate 侧重“促使突变/鲁莽”。
+
+- **perpetuate** `v.` /pəˈpetʃueɪt/ — 使永久化，使长期存在，使（不良现象/误解）延续
+  - **义项 1** (`v.`): 使永久化，使长期存在，使（不良现象/误解）延续
+    - *Collins*: If someone perpetuates a situation, system, or belief, especially a bad one, they cause it to continue for a long time.
+    - *例句*: Unequal access to early childhood education tends to perpetuate cycles of intergenerational poverty.（学前教育机会的不平等往往会使代际贫困的恶性循环持续下去。）
+    - *搭配*: perpetuate a myth/stereotype 使谬见/刻板印象延续；perpetuate inequality 加剧并延续不平等；perpetuate the cycle of poverty 延续贫困循环
+- **permeate** `v.` /ˈpɜːmieɪt/ — 弥漫，渗入（气味/液体）；渗透，充斥（思想/氛围）
+  - **义项 1** (`v.`): 弥漫；渗透；扩散到……的各个角落（液体、气体或气味）
+    - *Collins*: If a liquid, gas, or smell permeates a substance or place, it spreads through every part of it.
+    - *例句*: The pungent aroma of roasted coffee beans permeated the narrow cobblestone alley every morning.（每天早晨，烘焙咖啡豆的浓郁香气弥漫在狭窄的鹅卵石小巷里。）
+    - *搭配*: permeate the air 弥漫在空气中；permeate through the soil 渗入土壤；permeate the entire building 弥漫整栋大楼
+  - **义项 2** (`v.`): 渗透；充斥；遍布（情绪、思想、文化或制度）
+    - *Collins*: If an attitude, feeling, or idea permeates a group or society, it affects every part of it and is felt by everyone.
+    - *例句*: A quiet sense of skepticism permeated the boardroom as the consultant presented his overly optimistic revenue forecast.（当顾问展示其过于乐观的营收预测时，一种无声的怀疑情绪充斥着整个会议室。）
+    - *搭配*: permeate society 渗透整个社会；permeate every aspect of life 渗透到生活的方方面面；be permeated with/by 充满/浸透着
+- **penetrate** `v.` /ˈpenɪtreɪt/ — 穿透，渗入；打入（市场/组织）；洞察，看穿
+  - **义项 1** (`v.`): 穿透；刺入；渗入（强调突破障碍进入内部）
+    - *Collins*: If something or someone penetrates a physical object or an area, they succeed in getting into it or passing through it.
+    - *例句*: Because the forest canopy was extraordinarily dense, very little direct sunlight could penetrate to the mossy floor below.（由于树冠极其茂密，极少有阳光能直接穿透到达下方长满青苔的地面。）
+    - *搭配*: penetrate the barrier 突破屏障；penetrate deep into 深入到……内部；penetrate the skin 穿透皮肤
+  - **义项 2** (`v.`): 打入（市场）；渗透进（敌方或秘密组织）
+    - *Collins*: If a company penetrates a market, or if an agent penetrates an organization, they succeed in entering it and gaining a foothold or influence there.
+    - *例句*: The domestic electric-vehicle manufacturer adopted an aggressive pricing strategy to penetrate the European market.（这家本土电动汽车制造商采取了激进的定价策略，以打入欧洲市场。）
+    - *搭配*: penetrate a market 打入市场；market penetration 市场渗透率；penetrate a network 渗透进网络/组织
+  - **义项 3** (`v.`): 洞察；看穿；理解（复杂或晦涩的事物）
+    - *Collins*: If you penetrate a mystery or a complicated subject, you succeed in understanding it.
+    - *例句*: Few lay readers can easily penetrate the dense legal jargon of international maritime treaties.（很少有普通读者能够轻易看懂国际海事条约中晦涩难懂的法律术语。）
+    - *搭配*: penetrate a mystery 揭开谜团；penetrate the disguise 识破伪装；penetrating insight 敏锐的洞察力
+- **precipitate** `v./adj./n.` /prɪˈsɪpɪteɪt/ (v.); /prɪˈsɪpɪtət/ (adj./n.) — 促使……突然发生，加速；仓促的，鲁莽的；使沉淀
+  - **义项 1** (`v.`): 促使（危机、冲突或重大事件）突然发生；加速
+    - *Collins*: If something precipitates an event or situation, usually a bad one, it causes it to happen suddenly or sooner than normal.
+    - *例句*: The sudden default of the regional bank precipitated a wave of panic selling across global bond markets.（这家地区性银行的突然违约引发了全球债券市场的一波恐慌性抛售。）
+    - *搭配*: precipitate a crisis 引发危机；precipitate a collapse 加速崩溃；precipitate a fierce debate 引发激烈争论
+  - **义项 2** (`adj.`): 仓促的；鲁莽的；草率的（未经深思熟虑的）
+    - *Collins*: A precipitate action or decision happens very quickly and suddenly, without enough thought or planning.
+    - *例句*: Senior advisors urged the prime minister not to take precipitate military action before diplomatic channels were exhausted.（高级顾问敦促首相在外交途径耗尽之前，切勿采取草率的军事行动。）
+    - *搭配*: precipitate action 仓促行动；precipitate decision 草率的决定；precipitate withdrawal 仓促撤军
+  - **义项 3** (`v.`): 【化/气】使沉淀；使（水蒸气）凝结降落
+    - *Collins*: In chemistry, if a substance precipitates or is precipitated from a solution, it separates out as a solid; in meteorology, water vapour precipitates as rain or snow.
+    - *例句*: Adding the reagent to the clear solution immediately precipitated a fine white crystalline powder.（向澄清溶液中加入该试剂后，立即沉淀出细腻的白色结晶粉末。）
+    - *搭配*: precipitate out 沉淀析出；chemical precipitate 化学沉淀物；annual precipitation 年降水量
+
+**随堂辨析例题（G23）**
+
+- **1.** Sensationalist headlines that rely on outdated clichés only serve to ________ harmful cultural stereotypes. (A. perpetuate / B. permeate / C. penetrate / D. precipitate)
+  - **答案**：A｜**解析**：句意为“依赖过时陈词滥调的耸人听闻标题只会使有害的文化刻板印象延续下去”。perpetuate stereotypes 为专四高频固定搭配，意为“使刻板印象永久化/延续”。
+- **2.** A subtle undercurrent of anxiety ________ the entire campus as students awaited the announcement of the scholarship results. (A. perpetuated / B. permeated / C. penetrated / D. precipitated)
+  - **答案**：B｜**解析**：句意为“一种微妙的焦虑暗流弥漫在整个校园里”。permeate 常用于描述情绪、氛围或气味“弥漫、充斥”于某一空间或群体之中。
+- **3.** The abrupt resignation of the finance minister ________ a sharp decline in the national currency and rattled foreign investors. (A. perpetuated / B. permeated / C. penetrated / D. precipitated)
+  - **答案**：D｜**解析**：句意为“财政部长的突然辞职引发了本币急剧下跌，并令外国投资者感到不安”。precipitate 作动词时特指“促使（不良事件、危机等）突然发生”。
+
+#### G24 · proscribe / transcribe / circumscribe / conscript
+> **辨析总纲**：同源于拉丁语词根 scrib-/script-（写），核心在于前缀定向辨义：pro-（公开写明→明令禁止）、trans-（转写→转录）、circum-（画圈→限制）、con-（登记入册→征兵）。
+
+- **proscribe** `v.` /prəˈskraɪb/ — 正式禁止，宣布……为非法，取缔（注意与 prescribe 开处方/规定区分）
+  - **义项 1** (`v.`): 正式禁止，宣布……为非法，取缔（注意与 prescribe 开处方/规定区分）
+    - *Collins*: If an authority proscribes an organization, activity, or book, it officially forbids it and makes it illegal.
+    - *例句*: International conventions strictly proscribe the use of chemical weapons in any form of armed conflict.（国际公约明令禁止在任何形式的武装冲突中使用化学武器。）
+    - *搭配*: proscribe an organization 取缔某组织；proscribed substance 违禁物质；strictly proscribe 严令禁止
+- **transcribe** `v.` /trænˈskraɪb/ — 转录，抄录（将录音/口述整理成文字）；改编（乐曲）；注音
+  - **义项 1** (`v.`): 转录；抄录；将（录音、访谈或手稿）整理成文字
+    - *Collins*: If you transcribe a speech, conversation, or recorded text, you write it out in full from notes or from a recording.
+    - *例句*: The research assistant spent three days transcribing the lengthy oral history interviews with retired textile workers.（研究助理花了三天时间将对退休纺织工人的长篇口述史访谈整理成文字。）
+    - *搭配*: transcribe an interview 将访谈整理成文字；transcribe from recordings 从录音中转录；verbatim transcription 逐字转录稿
+  - **义项 2** (`v.`): 改编（乐曲供其他乐器演奏）；用音标标出；【生】转录（DNA）
+    - *Collins*: If a musician transcribes a piece of music, they arrange it for a different instrument; in linguistics, to transcribe speech is to represent it in phonetic symbols.
+    - *例句*: Liszt famously transcribed several of Beethoven's symphonies for solo piano so that wider audiences could hear them.（李斯特曾将贝多芬的几部交响曲改编为钢琴独奏曲，以便让更广泛的听众欣赏。）
+    - *搭配*: transcribe for piano 改编为钢琴曲；phonetic transcription 语音标音；transcribe genetic information 转录遗传信息
+- **circumscribe** `v.` /ˈsɜːkəmskraɪb/ — 限制，约束（权力/自由/范围）；【几何】外接
+  - **义项 1** (`v.`): 限制；约束；划定界限（尤指权力、自由或活动范围）
+    - *Collins*: If someone's power, freedom, or activity is circumscribed, it is restricted within narrow limits.
+    - *例句*: Although the governor holds executive authority, his budget decisions are tightly circumscribed by legislative oversight.（尽管州长握有行政权，但他的预算决策受到立法监督的严格制约。）
+    - *搭配*: tightly/narrowly circumscribed 受到严格限制的；circumscribe one's authority 限制某人的权力；circumscribe freedom of movement 限制行动自由
+  - **义项 2** (`v.`): 【几何】在……外画圆；外接
+    - *Collins*: In geometry, to circumscribe a shape is to draw a circle or figure around it so that it touches as many points of the inner shape as possible.
+    - *例句*: Students were asked to circumscribe a circle around the scalene triangle using only a compass and straightedge.（学生们被要求仅用圆规和直尺为这个不等边三角形作外接圆。）
+    - *搭配*: circumscribed circle 外接圆；circumscribe a polygon 作多边形的外接图形
+- **conscript** `v./n.` /kənˈskrɪpt/ (v.); /ˈkɒnskrɪpt/ (n.) — 征召入伍，强征；应征入伍者，新兵
+  - **义项 1** (`v.`): 征召（入伍）；强制征用
+    - *Collins*: If someone is conscripted into the armed forces, they are officially ordered by the government to join and serve.
+    - *例句*: During the prolonged conflict, thousands of young men were conscripted into the army straight out of secondary school.（在旷日持久的冲突期间，数千名刚中学毕业的年轻男子被征召入伍。）
+    - *搭配*: conscript into the army 征召入伍；military conscription 义务兵役制；conscript labour 强征劳工
+  - **义项 2** (`n.`): 应征入伍者；义务兵
+    - *Collins*: A conscript is a person who has been officially ordered to join the armed forces.
+    - *例句*: The newly arrived conscripts underwent six weeks of rigorous basic training before being assigned to frontier posts.（新报到的义务兵在被派往边防哨所之前，接受了为期六周的严格基础训练。）
+    - *搭配*: raw conscript 新兵蛋子；army conscript 陆军义务兵；conscript army 义务兵军队
+
+**随堂辨析例题（G24）**
+
+- **1.** The revised sports code explicitly ________ the use of any synthetic hormone designed to enhance endurance artificially. (A. proscribes / B. transcribes / C. circumscribes / D. conscripts)
+  - **答案**：A｜**解析**：句意为“修订后的体育准则明令禁止使用任何旨在人为提高耐力的合成激素”。proscribe 意为“正式禁止，取缔”，符合法规禁用违禁品的语境。
+- **2.** Constitutional checks and balances are specifically designed to ________ the discretionary power of any single branch of government. (A. proscribe / B. transcribe / C. circumscribe / D. conscript)
+  - **答案**：C｜**解析**：句意为“宪政制衡机制专门用来限制政府单一部门的自由裁量权”。circumscribe 意为“限制，约束（权力或范围）”，区别于 proscribe（彻底禁止）。
+- **3.** Before analyzing the dialectal variations, the linguists had to ________ over forty hours of field recordings into standard phonetic script. (A. proscribe / B. transcribe / C. circumscribe / D. conscript)
+  - **答案**：B｜**解析**：句意为“语言学家必须将四十多小时的田野录音转录为标准音标文本”。transcribe 意为“转录，标音”，符合语言学田野调查语境。
+
+#### G25 · venal / venial / banal / penal
+> **辨析总纲**：四词同以 -al 结尾且拼写极易混淆：专四核心区分仅差一字母的 venal（贪腐的/可收买的）与 venial（轻微可恕的），同时掌握 banal（陈腐平庸的）与 penal（刑法的/严苛的）。
+
+- **venal** `adj.` /ˈviːnl/ — 贪赃枉法的，唯利是图的，容易被收买的
+  - **义项 1** (`adj.`): 贪赃枉法的，唯利是图的，容易被收买的
+    - *Collins*: If you describe someone, especially a politician or official, as venal, you mean they are dishonest and willing to use their power or influence in return for money.
+    - *例句*: Investigative journalists exposed a network of venal customs officials who accepted bribes to overlook smuggled timber.（调查记者揭露了一个由贪腐海关官员组成的网络，他们收受贿赂并对走私木材睁一只眼闭一只眼。）
+    - *搭配*: venal politician/official 贪腐的政客/官员；venal motives 唯利是图的动机；venal administration 腐败的行政当局
+- **venial** `adj.` /ˈviːniəl/ — （过错、罪行等）轻微的，可宽恕的，情有可原的
+  - **义项 1** (`adj.`): （过错、罪行等）轻微的，可宽恕的，情有可原的
+    - *Collins*: A venial fault, mistake, or sin is not very serious and can easily be forgiven.
+    - *例句*: Arriving five minutes late for an informal seminar is a venial offense, whereas plagiarizing a thesis is unforgivable.（非正式研讨会迟到五分钟是情有可原的小过失，而抄袭毕业论文则不可饶恕。）
+    - *搭配*: venial sin/offense 轻微的罪过/小错；venial error 可宽恕的失误；venial lapse 无伤大雅的疏忽
+- **banal** `adj.` /bəˈnɑːl/ — 陈腐的，平庸的，老生常谈的，毫无新意的
+  - **义项 1** (`adj.`): 陈腐的，平庸的，老生常谈的，毫无新意的
+    - *Collins*: If you describe something as banal, you do not like it because you think that it is so ordinary that it is not at all effective or interesting.
+    - *例句*: Despite its lavish cinematography, the film was weighed down by banal dialogue and a predictable ending.（尽管摄影华美，但这部电影因老套平庸的台词和毫无悬念的结局而失色不少。）
+    - *搭配*: banal remark/comment 老生常谈的言论；banal plot 俗套的情节；banality of everyday life 日常生活的平庸
+- **penal** `adj.` /ˈpiːnl/ — 刑法的，刑事的，惩罚性的；极其严苛的
+  - **义项 1** (`adj.`): 刑法的；刑事的；有关刑罚或监狱制度的
+    - *Collins*: Penal is used to describe things that are connected with the punishment of criminals by law.
+    - *例句*: Legal scholars have long debated whether the penal system should prioritize rehabilitation over retributive incarceration.（法学学者长期以来一直在争论，刑罚制度究竟应优先考虑矫治改造还是报应性监禁。）
+    - *搭配*: penal code 刑法典；penal system/institution 刑罚制度/监狱机构；penal reform 刑罚改革
+  - **义项 2** (`adj.`): （税率、利息、条款等）惩罚性的；极其严苛的
+    - *Collins*: Penal rates of tax or interest are unfairly or extremely high, as if intended to punish people.
+    - *例句*: Small exporters warned that the penal tariffs would effectively price their merchandise out of the overseas market.（小型出口商警告称，这些惩罚性关税实际上会将他们的商品挤出海外市场。）
+    - *搭配*: penal rate of interest 惩罚性高利率；penal taxation 苛捐杂税/惩罚性税收；penal clause 违约罚则条款
+
+**随堂辨析例题（G25）**
+
+- **1.** Public trust in the judiciary eroded rapidly after prosecutors uncovered evidence that several ________ judges had sold favorable rulings. (A. venal / B. venial / C. banal / D. penal)
+  - **答案**：A｜**解析**：句意为“检方发现几名贪腐法官收钱卖判决的证据后，公众对司法机构的信任迅速崩塌”。venal 意为“贪赃枉法的，可收买的”；venial 意为“轻微可恕的”，切勿混淆。
+- **2.** The editor dismissed the typographical slip as a ________ mistake that hardly warranted reprinting the entire journal issue. (A. venal / B. venial / C. banal / D. penal)
+  - **答案**：B｜**解析**：编辑认为这处排印小失误不值得重印整期期刊，说明是“轻微可原谅的”。venial 专指“（过错）轻微的，情有可原的”。
+- **3.** Reviewers panned the memoir for reducing a tumultuous historical era to a string of ________ platitudes. (A. venal / B. venial / C. banal / D. penal)
+  - **答案**：C｜**解析**：句意为“书评人痛批这部回忆录将动荡的历史时期简化为一系列陈腐的陈词滥调”。banal 意为“陈腐的，老生常谈的”，与 platitudes（陈词滥调）高度契合。
+
+### 第二篇：中低频书面与学术近义词辨析（Formal & Academic Synonyms · Group 26–50）
+
+聚焦专四书面语体、情感极性与学术语境辨析：appease/mollify、exonerate/vindicate、curtail/abridge、ubiquitous/rampant 等 25 组进阶近义词。
+
+#### G26 · abstain / refrain / detain / retain
+> **辨析总纲**：第二篇书面/学术近义词开篇：同含词根 -tain（持/拿），重点区分 abstain from（长期戒除/投票弃权）与 refrain from（克制不做某动作），以及 detain（拘留/耽搁）与 retain（保留/聘请）。
+
+- **abstain** `v.` /əbˈsteɪn/ — 戒除，节制（烟酒/嗜好）；投票弃权
+  - **义项 1** (`v.`): 戒除；节制；避免享受（烟、酒或特定食物等，常与 from 连用）
+    - *Collins*: If you abstain from something, usually something you want to do or consume, you deliberately do not do it or have it, often for health or moral reasons.
+    - *例句*: Athletes are advised to abstain from alcohol and heavily processed foods during the final month of pre-competition conditioning.（运动员被建议在赛前最后一个月的体能调整期戒酒并避免食用高度加工食品。）
+    - *搭配*: abstain from alcohol/smoking 戒酒/戒烟；abstain from meat 戒荤；total abstinence 完全戒绝
+  - **义项 2** (`v.`): 弃权（在投票中既不赞成也不反对）
+    - *Collins*: If you abstain during a vote, you formally choose not to vote either for or against a proposal.
+    - *例句*: Twelve member states voted in favor of the resolution, three opposed it, and five chose to abstain.（十二个成员国投票赞成该决议，三国反对，五国选择弃权。）
+    - *搭配*: abstain from voting 投票弃权；abstain on a resolution 对某决议弃权；register an abstention 登记弃权
+- **refrain** `v./n.` /rɪˈfreɪn/ — 克制，忍住，避免做某事；副歌，叠句
+  - **义项 1** (`v.`): 克制；忍住；避免做某事（常与 from + doing/n. 连用，侧重克制一时冲动或具体行为）
+    - *Collins*: If you refrain from doing something, you deliberately do not do it, especially when you are tempted to do so.
+    - *例句*: Passengers are kindly requested to refrain from using flash photography inside the fragile fresco gallery.（请各位参观者在脆弱的壁画展厅内切勿使用闪光灯拍照。）
+    - *搭配*: refrain from commenting 忍住不发表评论；refrain from laughing 忍住不笑；refrain from smoking 请勿吸烟
+  - **义项 2** (`n.`): 副歌；叠句；老调重弹的话
+    - *Collins*: A refrain is a short part of a song or poem that is repeated, or a remark that someone says very frequently.
+    - *例句*: The complaint that young people no longer read serious literature has become a familiar refrain among cultural commentators.（抱怨年轻人不再阅读严肃文学已成为文化评论家们老生常谈的论调。）
+    - *搭配*: a familiar refrain 老调重弹；join in the refrain 齐唱副歌；constant refrain 反复提及的抱怨
+- **detain** `v.` /dɪˈteɪn/ — 拘留，扣押；耽搁，留住
+  - **义项 1** (`v.`): 拘留；扣押；羁押（由警方或官方暂时限制自由）
+    - *Collins*: When people such as the police detain someone, they keep them in a place under their control, usually for questioning or investigation.
+    - *例句*: Border authorities detained two suspects for questioning after discovering undeclared antiquities in their luggage.（边境当局在两名嫌疑人的行李中发现未申报的文物后，将其扣留审讯。）
+    - *搭配*: detain for questioning 拘留审讯；detain without trial 未经审判拘留；immigration detention 移民拘留
+  - **义项 2** (`v.`): 耽搁；留住；使延误（常用于礼貌或正式场合）
+    - *Collins*: If something or someone detains you, they delay you or prevent you from leaving at the time you intended.
+    - *例句*: I apologize for being late; an urgent conference call with our overseas office detained me at the last minute.（抱歉我迟到了，临出门前海外办事处的一通紧急电话会议耽搁了我。）
+    - *搭配*: be detained by business 因公务耽搁；detain someone unnecessarily 无谓地耽搁某人；I won't detain you long 我不会耽误您太久
+- **retain** `v.` /rɪˈteɪn/ — 保留，保持；记住，铭记；聘请，留用
+  - **义项 1** (`v.`): 保留；保持；继续拥有（权利、地位、水分或特性）
+    - *Collins*: To retain something means to continue to have that thing or keep it in place.
+    - *例句*: Despite rapid urban modernization, the historic quarter has managed to retain much of its nineteenth-century architectural charm.（尽管城市现代化进程迅猛，这座历史街区仍设法保留了十九世纪的大部分建筑韵味。）
+    - *搭配*: retain control/ownership 保留控制权/所有权；retain moisture 保持水分；retain one's independence 保持独立性
+  - **义项 2** (`v.`): 记住；铭记（信息、细节）
+    - *Collins*: If you retain information or facts, you are able to remember them over time.
+    - *例句*: Active recall exercises help learners retain complex vocabulary far more effectively than passive rereading.（主动回忆练习比被动重读能更有效地帮助学习者记住复杂词汇。）
+    - *搭配*: retain information/facts 记住信息/事实；memory retention 记忆保持；retain details 记住细节
+  - **义项 3** (`v.`): 聘请；留用（律师、顾问或专业人士）
+    - *Collins*: If you retain a lawyer or other specialist, you pay them a fee so that they will work for you when you need them.
+    - *例句*: The pharmaceutical firm retained a prominent intellectual-property attorney to defend its flagship patent.（这家制药公司聘请了一位知名的知识产权律师为其核心专利辩护。）
+    - *搭配*: retain a lawyer/consultant 聘请律师/顾问；retain talent 留住人才；on a retainer 支付聘用定金
+
+**随堂辨析例题（G26）**
+
+- **1.** Because of a potential conflict of interest, two board members formally announced that they would ________ from voting on the merger. (A. abstain / B. refrain / C. detain / D. retain)
+  - **答案**：A｜**解析**：句意为“由于存在潜在利益冲突，两名董事会成员正式宣布在并购表决中弃权”。abstain from voting 为固定表达，专指“投票弃权”，不可用 refrain 替代。
+- **2.** Although provoked by the reporter's insinuations, the spokesperson managed to ________ from making any defensive remarks. (A. abstain / B. refrain / C. detain / D. retain)
+  - **答案**：B｜**解析**：句意为“尽管受到记者暗讽的挑衅，发言人还是克制住了，没有发表任何辩解性言论”。refrain from doing 侧重“克制一时冲动、忍住不做某具体动作”。
+- **3.** Airport customs officers ________ the courier for several hours until the authenticity of his diplomatic credentials could be verified. (A. abstained / B. refrained / C. detained / D. retained)
+  - **答案**：C｜**解析**：句意为“机场海关人员将这名信使扣留了数小时，直至核实其外交证件的真实性”。detain 意为“拘留，扣押”，符合海关审查语境。
+
+#### G27 · acrimonious / hostile / antagonistic / vindictive
+> **辨析总纲**：四词均表“敌意/不睦”的负面态度，区分核心在于表现方式：acrimonious 侧重言辞/争论“尖刻充满怨恨”，hostile 泛指“敌对/条件恶劣”，antagonistic 强调“针锋相对的对抗”，vindictive 专指“怀恨图报复”。
+
+- **acrimonious** `adj.` /ˌækrɪˈməʊniəs/ — （言辞、争论、分手等）尖刻的，充满怨恨的，激烈的
+  - **义项 1** (`adj.`): （言辞、争论、分手等）尖刻的，充满怨恨的，激烈的
+    - *Collins*: Acrimonious words, quarrels, or relationships are full of bitterness, anger, and sharp resentment.
+    - *例句*: What began as a minor disagreement over royalty shares soon escalated into an acrimonious legal battle.（最初关于版税分配的小分歧很快升级为一场充满怨恨的激烈官司。）
+    - *搭配*: acrimonious debate/dispute 尖刻激烈的争论/纠纷；acrimonious divorce/split 充满怨恨的离婚/决裂；acrimonious exchange 唇枪舌剑的交锋
+- **hostile** `adj.` /ˈhɒstaɪl/ — 敌对的，充满敌意的；强烈反对的；恶劣不利的
+  - **义项 1** (`adj.`): 敌对的；不友好的；怀有敌意的
+    - *Collins*: If you are hostile to another person or group, you behave in an unfriendly or aggressive way towards them.
+    - *例句*: The visiting delegation received a noticeably hostile reception from protesters gathered outside the summit venue.（来访代表团遭到了聚集在峰会场馆外抗议者的明显敌意对待。）
+    - *搭配*: hostile reception/crowd 充满敌意的接待/人群；hostile takeover 恶意收购；openly hostile 公开敌视的
+  - **义项 2** (`adj.`): 强烈反对的；抵制的（常与 to/towards 连用）
+    - *Collins*: If you are hostile to an idea, proposal, or change, you strongly disagree with it and oppose it.
+    - *例句*: Local shopkeepers remained hostile to the proposal to convert the main thoroughfare into a pedestrian-only zone.（当地店主们依然强烈反对将主干道改为纯步行区的提议。）
+    - *搭配*: be hostile to a proposal 强烈反对某提议；hostile attitude 抵触态度；hostile to reform 反对改革
+  - **义项 3** (`adj.`): （环境、气候、条件）恶劣的，不利于生存或发展的
+    - *Collins*: A hostile environment or climate is very harsh and difficult to live, grow, or operate in.
+    - *例句*: Certain extremophile bacteria thrive in hostile deep-sea vents where temperatures exceed the boiling point of water.（某些嗜极细菌能在温度超过水沸点的恶劣深海热液喷口中繁衍生息。）
+    - *搭配*: hostile environment/climate 恶劣环境/气候；hostile terrain 险恶地形；hostile economic conditions 不利的经济条件
+- **antagonistic** `adj.` /ænˌtæɡəˈnɪstɪk/ — 对抗的，敌对的，格格不入的；【生/化】拮抗的
+  - **义项 1** (`adj.`): 对抗的；对立的；针锋相对的（常与 towards/to 连用）
+    - *Collins*: If someone is antagonistic towards another person or idea, they actively oppose them and show strong dislike or hostility.
+    - *例句*: Her blunt, antagonistic questioning style alienated several neutral committee members who might otherwise have supported the bill.（她直白且针锋相对的质询风格疏远了几位原本可能支持该法案的中立委员。）
+    - *搭配*: antagonistic towards/to 对……持对抗态度；antagonistic relationship 对立关系；antagonistic tone 充满对抗意味的语气
+  - **义项 2** (`adj.`): 【生/化】拮抗的；相互抵消作用的
+    - *Collins*: In biology or chemistry, antagonistic muscles or substances work against each other or counteract each other's effects.
+    - *例句*: The biceps and triceps function as antagonistic muscle pairs, contracting alternately to bend and straighten the arm.（肱二头肌和肱三头肌作为拮抗肌群发挥作用，交替收缩以弯曲和伸直手臂。）
+    - *搭配*: antagonistic muscles 拮抗肌；antagonistic effect 拮抗效应；antagonistic interaction 相互抵消的作用
+- **vindictive** `adj.` /vɪnˈdɪktɪv/ — 怀恨在心的，报复心重的，存心报复的
+  - **义项 1** (`adj.`): 怀恨在心的，报复心重的，存心报复的
+    - *Collins*: If you describe someone as vindictive, you are critical of them because they deliberately try to hurt or punish someone who they think has harmed them.
+    - *例句*: Rather than seeking constructive accountability, the ousted director launched a vindictive campaign to ruin his successor's reputation.（被罢免的主管非但没有寻求建设性问责，反而发起了一场蓄意报复的行动，企图毁掉继任者的声誉。）
+    - *搭配*: vindictive act/measure 报复性举动/措施；vindictive streak 报复心肠；vindictive lawsuit 报复性诉讼
+
+**随堂辨析例题（G27）**
+
+- **1.** After months of ________ negotiations marked by personal insults and leaked memos, the two media conglomerates abandoned their merger talks. (A. acrimonious / B. hostile / C. antagonistic / D. vindictive)
+  - **答案**：A｜**解析**：题干中 personal insults（人身攻击）和 leaked memos（泄露备忘录）突出谈判充满怨恨与尖刻言辞。acrimonious 专门修饰争论、谈判或关系“尖刻且充满怨恨”，最为贴切。
+- **2.** Critics denounced the sudden demotion of the whistleblower as a ________ act of retaliation by senior management. (A. acrimonious / B. hostile / C. antagonistic / D. vindictive)
+  - **答案**：D｜**解析**：题干出现 retaliation（报复）及举报人被突然降职的语境，明确指向“怀恨报复的”。vindictive 意为“报复心重的，存心报复的”。
+- **3.** Desert succulents have evolved thick waxy cuticles that allow them to conserve water in an otherwise ________ environment. (A. acrimonious / B. hostile / C. antagonistic / D. vindictive)
+  - **答案**：B｜**解析**：四词中只有 hostile 可用于描述自然环境或气候“恶劣的、不利于生存的”（hostile environment），其余三词均用于人际态度或言行。
+
+#### G28 · admonish / reprimand / castigate / chide
+> **辨析总纲**：四词均表示“责备/批评”，专四辨析按语气轻重与正式程度分层：chide（温和轻责）< admonish（严肃告诫/劝诫）< reprimand（官方正式训斥/申诫）< castigate（公开严厉痛斥/抨击）。
+
+- **admonish** `v.` /ədˈmɒnɪʃ/ — 告诫，责备（温和而严肃）；劝诫，敦促
+  - **义项 1** (`v.`): 告诫；责备（以严肃但通常不过于粗暴的口吻批评过失）
+    - *Collins*: If you admonish someone, you tell them very seriously that they have done something wrong.
+    - *例句*: The presiding judge gently admonished the defense attorney for interrupting the witness before she could finish her testimony.（主审法官严肃地告诫辩护律师，不应在证人尚未作完证词前打断她。）
+    - *搭配*: admonish someone for doing 因某事告诫/责备某人；mildly/sternly admonish 温和地/严厉地告诫；gentle admonition 善意的告诫
+  - **义项 2** (`v.`): 劝诫；敦促（某人采取谨慎或正当的行动）
+    - *Collins*: If you admonish someone to do something, you advise or urge them firmly to do it.
+    - *例句*: In his farewell address, the dean admonished graduates never to compromise intellectual integrity for expedient applause.（在告别演说中，院长劝诫毕业生们切勿为了一时的掌声而牺牲学术操守。）
+    - *搭配*: admonish someone to do 劝诫某人做某事；admonish against 告诫不要做某事；solemn admonition 郑重劝诫
+- **reprimand** `v./n.` /ˈreprɪmɑːnd/ — 正式训斥，申诫，严厉指责；训斥，处分
+  - **义项 1** (`v.`): 正式训斥；申诫（多指上级、机构或官方对下属/成员的严厉批评）
+    - *Collins*: If someone in authority reprimands you, they speak to you angrily or seriously because you have done something wrong or broken a rule.
+    - *例句*: The ethics committee formally reprimanded the senator for failing to disclose his financial ties to the lobbying firm.（道德委员会正式训斥了这位参议员，因其未披露与游说公司的财务联系。）
+    - *搭配*: formally/severely reprimand 正式/严厉训斥；reprimand an employee 申诫员工；reprimand for misconduct 因失职而训斥
+  - **义项 2** (`n.`): 训斥；申诫；官方处分
+    - *Collins*: A reprimand is an official expression of disapproval given to someone who has broken a rule or behaved badly.
+    - *例句*: Although he avoided dismissal, the officer received a written reprimand that remained on his permanent service record.（尽管避免了被解雇，这名官员仍收到了书面申诫，并记入其永久履历档案。）
+    - *搭配*: written/official reprimand 书面/正式申诫；receive a stern reprimand 受到严厉训斥；issue a reprimand 发出申诫
+- **castigate** `v.` /ˈkæstɪɡeɪt/ — 严厉抨击，痛斥，苛责（语气最重）
+  - **义项 1** (`v.`): 严厉抨击，痛斥，苛责（语气最重）
+    - *Collins*: If you castigate someone or something, you criticize them very severely and often publicly.
+    - *例句*: In a blistering editorial, the newspaper castigated the utility company for raising tariffs while neglecting aging power grids.（在一篇措辞激烈的社论中，该报痛斥电力公司一边上调费率，一边却忽视老化的电网。）
+    - *搭配*: castigate someone for 因某事痛斥某人；publicly castigate 公开抨击；fiercely castigate 严厉苛责
+- **chide** `v.` /tʃaɪd/ — 轻责，数落，温和地责备（语气最轻）
+  - **义项 1** (`v.`): 轻责，数落，温和地责备（语气最轻）
+    - *Collins*: If you chide someone, you tell them mildly that they have done something wrong or foolish.
+    - *例句*: She gently chided herself for worrying over such a trivial setback when larger challenges lay ahead.（她轻轻责备自己，前方还有更大的挑战，却为这点微不足道的挫折忧心忡忡。）
+    - *搭配*: gently/mildly chide 温和地轻责；chide oneself for 自责于；chiding tone 带着责备意味的语气
+
+**随堂辨析例题（G28）**
+
+- **1.** In a stern yet measured tone, the mentor ________ the graduate student to verify every primary source before submitting the manuscript. (A. admonished / B. reprimanded / C. castigated / D. chided)
+  - **答案**：A｜**解析**：句中出现结构 verb + sb. + to do（劝诫/敦促某人做某事），且语气严肃而有分寸。四词中只有 admonish 可接不定式作宾补（admonish sb. to do），意为“劝诫，敦促”。
+- **2.** After breaching patient confidentiality, the hospital administrator was formally ________ by the medical licensing board and placed on probation. (A. admonished / B. reprimanded / C. castigated / D. chided)
+  - **答案**：B｜**解析**：句意为“因泄露患者隐私，该医院管理人员受到医疗执照委员会的正式申诫并被察看”。formally reprimand 为官方或权威机构给予“正式训斥/申诫”的典型搭配。
+- **3.** Opposition lawmakers ________ the cabinet in a scathing parliamentary debate, accusing ministers of gross negligence during the flood crisis. (A. admonished / B. reprimanded / C. castigated / D. chided)
+  - **答案**：C｜**解析**：句中 scathing（尖锐猛烈的）和 gross negligence（严重失职）表明批评极其严厉且公开。castigate 语气最重，专指“严厉抨击，痛斥”，远强于 chide（轻责）与 admonish（告诫）。
+
+#### G29 · altruistic / benevolent / philanthropic / magnanimous
+> **辨析总纲**：四词均为高阶正面品质形容词：altruistic 强调“无私利他（反义为自私）”，benevolent 侧重“仁慈和善/慈善性质”，philanthropic 专指“捐资助人、热心公益”，magnanimous 强调“对对手或败者宽宏大量”。
+
+- **altruistic** `adj.` /ˌæltruˈɪstɪk/ — 利他主义的，无私的，不图回报的
+  - **义项 1** (`adj.`): 利他主义的，无私的，不图回报的
+    - *Collins*: If your behaviour or motives are altruistic, you show unselfish concern for the welfare of other people rather than your own advantage.
+    - *例句*: Evolutionary biologists have long studied why certain social insects exhibit seemingly altruistic behavior that risks their own survival.（进化生物学家长期研究为何某些社会性昆虫会表现出看似冒着自身生命危险的利他行为。）
+    - *搭配*: altruistic motive/act 利他动机/无私举动；purely altruistic 纯粹无私的；altruistic behavior 利他行为
+- **benevolent** `adj.` /bəˈnevələnt/ — 仁慈的，和蔼的；慈善性质的，救济的
+  - **义项 1** (`adj.`): 仁慈的；善意的；和蔼可亲的（常带有上位者对下位者的关爱意味）
+    - *Collins*: If you describe a person in authority as benevolent, you mean that they are kind, helpful, and generous.
+    - *例句*: Historians caution against idealizing eighteenth-century monarchs as purely benevolent rulers driven solely by public welfare.（历史学家告诫人们，不要将十八世纪的君主理想化为完全出于公共福祉而施政的仁慈统治者。）
+    - *搭配*: benevolent ruler/dictator 仁慈的统治者/开明专制者；benevolent smile 和蔼的微笑；benevolent attitude 善意的态度
+  - **义项 2** (`adj.`): 慈善的；救济性的（用于组织、基金或机构名称）
+    - *Collins*: A benevolent fund or organization exists to help people in need rather than to make a profit.
+    - *例句*: Proceeds from the annual concert are donated directly to a benevolent fund supporting retired orchestral musicians.（年度音乐会的收益将直接捐赠给一家资助退休管弦乐队音乐家的慈善基金。）
+    - *搭配*: benevolent fund 慈善救济基金；benevolent society 慈善互助协会；benevolent institution 慈善机构
+- **philanthropic** `adj.` /ˌfɪlənˈθrɒpɪk/ — 慈善的，博爱的，乐善好施的（尤指捐资助学、公益事业）
+  - **义项 1** (`adj.`): 慈善的，博爱的，乐善好施的（尤指捐资助学、公益事业）
+    - *Collins*: A philanthropic person or organization freely gives money or other help to people who need it, especially to promote public welfare.
+    - *例句*: Through his philanthropic foundation, the industrialist endowed scholarships for thousands of first-generation university students.（通过其慈善基金会，这位实业家为数千名家庭第一代大学生设立了奖学金。）
+    - *搭配*: philanthropic foundation/organization 慈善基金会/机构；philanthropic work/endeavor 慈善公益事业；philanthropic donation 慈善捐赠
+- **magnanimous** `adj.` /mæɡˈnænɪməs/ — 宽宏大量的，大度的，不计前嫌的（尤指对竞争对手或败者）
+  - **义项 1** (`adj.`): 宽宏大量的，大度的，不计前嫌的（尤指对竞争对手或败者）
+    - *Collins*: If you are magnanimous, you behave kindly and generously towards someone, especially after defeating them or being treated badly by them.
+    - *例句*: In a magnanimous gesture after winning the championship, she praised her opponent's resilience and sportsmanship.（夺冠后，她以宽宏大度的姿态称赞了对手的韧性与体育精神。）
+    - *搭配*: magnanimous in victory 胜而不骄、大度宽容；magnanimous gesture 宽宏大度的举动；magnanimous spirit 宽广的胸怀
+
+**随堂辨析例题（G29）**
+
+- **1.** True to his reputation for sportsmanship, the champion was remarkably ________ in victory, crediting his rival for pushing him to his best performance. (A. altruistic / B. benevolent / C. philanthropic / D. magnanimous)
+  - **答案**：D｜**解析**：句意为“冠军在获胜后显得格外宽宏大度，将自己发挥出最佳水平归功于对手的激励”。magnanimous in victory 为经典搭配，专指对竞争对手或败者的宽广胸怀。
+- **2.** Skeptics questioned whether the tech giant's free coding bootcamps were driven by purely ________ motives or by a long-term strategy to recruit cheap labor. (A. altruistic / B. benevolent / C. philanthropic / D. magnanimous)
+  - **答案**：A｜**解析**：句中将“纯粹无私的动机”与“招募廉价劳动力的长期策略（自利）”形成对比。altruistic 强调“无私利他的”，与自私功利直接相对。
+- **3.** The newly established ________ trust has pledged fifty million dollars to build rural clinics and fund infectious-disease research. (A. altruistic / B. benevolent / C. philanthropic / D. magnanimous)
+  - **答案**：C｜**解析**：句意指新成立的慈善信托基金承诺出资五千万美元修建乡村诊所和资助传染病研究。philanthropic 侧重通过巨额资金捐赠推动教育、医疗等社会公益事业。
+
+#### G30 · anomalous / erratic / eccentric / aberrant
+> **辨析总纲**：四词均含“异常/偏离常规”之义，辨析维度清晰：anomalous 侧重数据或现象“不符合规律/预期”，erratic 强调“飘忽不定、毫无规律”，eccentric 指人或言行“古怪有癖好”，aberrant 强调“偏离正轨/越轨（常含贬义或病理意味）”。
+
+- **anomalous** `adj.` /əˈnɒmələs/ — 反常的，异常的，不符合常规或预期的（多用于科学数据或制度）
+  - **义项 1** (`adj.`): 反常的，异常的，不符合常规或预期的（多用于科学数据或制度）
+    - *Collins*: If you describe something as anomalous, you mean that it is different from what is usual, expected, or standard in a particular situation.
+    - *例句*: Meteorologists scrambled to explain the anomalous heatwave that struck the Arctic Circle in the middle of winter.（气象学家们急忙解释隆冬季节袭击北极圈的这场反常热浪。）
+    - *搭配*: anomalous result/data 反常的结果/数据；anomalous position 尴尬反常的处境；anomalous behavior 异常表现
+- **erratic** `adj.` /ɪˈrætɪk/ — 不规则的，飘忽不定的，反复无常的，难以预测的
+  - **义项 1** (`adj.`): 不规则的，飘忽不定的，反复无常的，难以预测的
+    - *Collins*: Something that is erratic does not follow any regular pattern and is therefore unpredictable and inconsistent.
+    - *例句*: Because of erratic monsoon rainfall over the past decade, farmers have struggled to plan their planting schedules reliably.（由于过去十年季风降雨飘忽不定，农民们难以可靠地安排种植计划。）
+    - *搭配*: erratic behavior/mood 反复无常的行为/情绪；erratic performance 时好时坏的表现；erratic weather/rainfall 变化无常的天气/降雨
+- **eccentric** `adj./n.` /ɪkˈsentrɪk/ — 古怪的，怪癖的；行为古怪的人，怪人
+  - **义项 1** (`adj.`): 古怪的；异乎寻常的；有怪癖的（多用于人、穿着或习惯，常带中性或轻微善意）
+    - *Collins*: If you say that someone is eccentric, you mean that they behave in a strange or unusual way that is very different from most other people.
+    - *例句*: The retired professor was famous for his eccentric habit of delivering impromptu Shakespearean monologues to his garden roses.（这位退休教授以一个古怪的习惯闻名——对着花园里的玫瑰即兴朗诵莎士比亚独白。）
+    - *搭配*: eccentric habit/behavior 古怪的习惯/举止；eccentric genius 怪才；eccentric dress sense 奇特的穿衣风格
+  - **义项 2** (`n.`): 怪人；行为古怪者
+    - *Collins*: An eccentric is a person who behaves in an unusual and slightly strange way.
+    - *例句*: Initially dismissed as a harmless eccentric, the inventor eventually stunned skeptics with a breakthrough battery design.（这位发明家起初被当成无伤大雅的怪人，最终却凭借一项突破性的电池设计令怀疑者大吃一惊。）
+    - *搭配*: a harmless eccentric 无伤大雅的怪人；a wealthy eccentric 富有的怪人；a lovable eccentric 可爱的怪人
+- **aberrant** `adj.` /əˈberənt/ — 偏离正轨的，反常的，越轨的（常含贬义或病理/社会学意味）
+  - **义项 1** (`adj.`): 偏离正轨的，反常的，越轨的（常含贬义或病理/社会学意味）
+    - *Collins*: Aberrant behaviour or an aberrant event is unusual and unacceptable because it departs sharply from what is considered normal or right.
+    - *例句*: The commission concluded that the financial misconduct was not an aberrant episode but a symptom of systemic oversight failure.（委员会得出结论，这起财务不当行为并非偶发的越轨事件，而是系统性监管失效的症候。）
+    - *搭配*: aberrant behavior 越轨/异常行为；aberrant cell growth 异常细胞增殖；aberrant conduct 失范举止
+
+**随堂辨析例题（G30）**
+
+- **1.** Physicists repeated the experiment three times to determine whether the ________ reading was a genuine discovery or a calibration error. (A. anomalous / B. erratic / C. eccentric / D. aberrant)
+  - **答案**：A｜**解析**：句意为“物理学家将实验重复了三次，以确定这一反常读数究竟是真正的新发现还是校准误差”。anomalous 常用于科学实验或统计语境，指“不符合预期的反常数据”。
+- **2.** Police pulled the sedan over immediately after noticing its ________ swerving across three lanes of the expressway. (A. anomalous / B. erratic / C. eccentric / D. aberrant)
+  - **答案**：B｜**解析**：句意为“警方注意到那辆轿车在高速公路三条车道间忽左忽右、毫无规律地变道，立即将其拦停”。erratic 侧重运动、节奏或表现“不规则的，飘忽不定的”。
+- **3.** The ethics panel stressed that the researcher's data fabrication was not an isolated ________ lapse, but rather a deliberate violation of academic integrity. (A. anomalous / B. erratic / C. eccentric / D. aberrant)
+  - **答案**：D｜**解析**：句意为“伦理委员会强调，该研究者伪造数据的行为并非孤立的越轨失范，而是蓄意违背学术诚信”。aberrant 常含贬义，强调“偏离道德或规范正轨的、越轨的”。
+
+#### G31 · appease / placate / pacify / mollify
+> **辨析总纲**：本组均表“平息、安抚”，专四常考其情感色彩与适用对象：appease 含“妥协姑息”的贬义，placate 侧重消除愤怒以恢复和睦，pacify 可指以武力或手段平定动乱或安抚哭闹，mollify 侧重使严厉或愤怒的态度趋于柔和。
+
+- **appease** `v.` /əˈpiːz/ — 姑息，绥靖；满足，缓和（饥饿、良心等）
+  - **义项 1** (`v.`): 姑息，绥靖，迎合（常指通过让步平息无理要求或敌对势力）
+    - *Collins*: If you try to appease someone, you try to stop them from being angry by giving them what they want.
+    - *例句*: Critics argued that the administration's unilateral concessions only served to appease the aggressive faction rather than secure lasting stability.（批评者认为，政府的单方面让步不过是在姑息激进派系，而非确保长久稳定。）
+    - *搭配*: appease critics 平息批评者；appease an aggressor 姑息侵略者；policy of appeasement 绥靖政策
+  - **义项 2** (`v.`): 满足，缓和（饥饿、欲望或内疚感）
+    - *Collins*: If you appease a desire, hunger, or feeling of guilt, you satisfy it or make it less strong.
+    - *例句*: He donated a modest sum to charity, hoping to appease his troubled conscience after years of ruthless business practices.（他向慈善机构捐赠了一笔不大的款项，希望在多年冷酷经商之后抚平自己不安的良心。）
+    - *搭配*: appease one's conscience 抚平良心；appease one's hunger 充饥；appease one's curiosity 满足好奇心
+- **placate** `v.` /pləˈkeɪt/ — 安抚，抚慰（使愤怒或不满者消气）
+  - **义项 1** (`v.`): 安抚，抚慰（使愤怒或不满者消气）
+    - *Collins*: If you placate someone, you do or say something to make them stop feeling angry.
+    - *例句*: The airline offered complimentary vouchers and hotel stays in a bid to placate hundreds of stranded passengers.（该航空公司提供了免费代金券和酒店住宿，试图安抚数百名滞留旅客。）
+    - *搭配*: placate angry customers 安抚愤怒的顾客；placate the opposition 抚慰反对派；hard to placate 难以安抚
+- **pacify** `v.` /ˈpæsɪfaɪ/ — 使平静，安抚；平定，绥靖（动乱地区）
+  - **义项 1** (`v.`): 使平静，安抚（情绪激动或哭闹的人）
+    - *Collins*: If you pacify someone who is angry, upset, or crying, you succeed in making them calm.
+    - *例句*: Nothing the mediator said could pacify the outraged shareholders who had lost millions in the sudden collapse.（调解员说的任何话都无法平息那些在突然崩盘中损失数百万的股东们的怒火。）
+    - *搭配*: pacify a crying child 哄住哭闹的孩子；pacify an angry crowd 平息愤怒的人群；try to pacify sb 试图安抚某人
+  - **义项 2** (`v.`): 平定，使恢复和平（尤指动乱或敌对地区）
+    - *Collins*: To pacify an area where there is fighting or unrest means to bring peace to it, often by using military force.
+    - *例句*: Peacekeeping troops were deployed along the border to pacify the volatile province after months of sectarian clashes.（在经历了数月的教派冲突后，维和部队被部署到边境地区，以平定这个局势动荡的省份。）
+    - *搭配*: pacify a rebellious region 平定叛乱地区；pacify the borderlands 使边境恢复和平；pacification campaign 平定行动
+- **mollify** `v.` /ˈmɒlɪfaɪ/ — 缓和，平息（使怒气、焦虑或严厉态度减轻）
+  - **义项 1** (`v.`): 缓和，平息（使怒气、焦虑或严厉态度减轻）
+    - *Collins*: If you mollify someone, you make them feel less angry or upset about something.
+    - *例句*: A formal apology from the chief editor did little to mollify the academics whose research had been grossly misrepresented.（主编的正式道歉几乎未能缓和那些研究成果被严重曲解的学者们的愤慨。）
+    - *搭配*: mollify one's anger 平息某人的怒气；mollify resentful voters 缓和不满选民的情绪；a mollifying tone 温和安抚的语气
+
+**随堂辨析例题（G31）**
+
+- **1.** Historians widely agree that the 1938 Munich Agreement was a misguided attempt to ________ an expansionist regime at the expense of a smaller nation. (A. appease / B. pacify / C. mollify / D. placate)
+  - **答案**：A｜**解析**：题干涉及1938年《慕尼黑协定》对扩张政权的“姑息绥靖”，appease 特指以牺牲原则或让步来迎合敌对势力，最契合语境。
+- **2.** After weeks of violent riots in the northern territories, the central government dispatched additional forces to ________ the region. (A. appease / B. mollify / C. pacify / D. placate)
+  - **答案**：C｜**解析**：pacify 具有“平定（动乱地区）、使恢复和平”的义项，常与军队或维和行动搭配，其余三词均不表示平定地区冲突。
+- **3.** Even though the CEO's sincere apology helped ________ the most vocal critics, several board members remained skeptical of the restructuring plan. (A. pacify / B. mollify / C. appease / D. placate)
+  - **答案**：B｜**解析**：mollify 强调使原本严厉或不满的态度趋于缓和，与语境中“诚挚道歉缓和批评者情绪但仍存疑虑”高度契合；appease 含贬义，pacify 侧重平息剧烈躁动。
+
+#### G32 · arduous / strenuous / laborious / onerous
+> **辨析总纲**：本组均表“费力的、艰巨的”，辨析核心在于负担来源：arduous 强调长途或长期任务的艰辛，strenuous 强调高强度体力或极力争取，laborious 强调繁琐耗时或显得吃力，onerous 专指责任、义务或税负的沉重。
+
+- **arduous** `adj.` /ˈɑːdʒuəs/ — 艰巨的，艰难的，费力的
+  - **义项 1** (`adj.`): 艰巨的，艰难的，费力的
+    - *Collins*: Something that is arduous is difficult and tiring, and involves a lot of effort.
+    - *例句*: Restoring the centuries-old frescoes proved to be an arduous undertaking that required nearly a decade of painstaking work.（修复这些有着数百年历史的壁画被证明是一项艰巨的工程，耗费了近十年的心血。）
+    - *搭配*: an arduous journey 艰辛的旅程；an arduous task 艰巨的任务；arduous training 艰苦的训练
+- **strenuous** `adj.` /ˈstrenjuəs/ — 费力的，剧烈的；奋力的，坚决的
+  - **义项 1** (`adj.`): 剧烈的，费力的（需要极大体力或精力）
+    - *Collins*: A strenuous activity or action involves a lot of energy or effort.
+    - *例句*: Patients recovering from cardiac surgery are advised to refrain from strenuous physical exertion for at least six weeks.（接受心脏手术后正在康复的患者被建议至少六周内避免剧烈体力活动。）
+    - *搭配*: strenuous exercise 剧烈运动；strenuous physical labor 繁重的体力劳动；avoid strenuous activity 避免剧烈活动
+  - **义项 2** (`adj.`): 奋力的，坚决的，极力的（指态度或反对非常强烈）
+    - *Collins*: If someone makes strenuous efforts or strenuous objections, they show great determination and energy.
+    - *例句*: Despite strenuous objections from local environmental groups, the municipal council approved the highway expansion.（尽管遭到当地环保组织的强烈反对，市议会还是批准了高速公路扩建计划。）
+    - *搭配*: strenuous efforts 奋力的努力；strenuous objections 强烈反对；strenuous resistance 顽强抵抗
+- **laborious** `adj.` /ləˈbɔːriəs/ — 耗时费力的，繁琐辛苦的；吃力的，生硬的
+  - **义项 1** (`adj.`): 耗时费力的，繁琐辛苦的
+    - *Collins*: If you describe a job or task as laborious, you mean that it takes a lot of time and effort.
+    - *例句*: Before the advent of digital indexing, compiling a comprehensive bibliography was a slow and laborious process.（在数字索引出现之前，编制一份全面的参考书目是一个缓慢而繁琐费力的过程。）
+    - *搭配*: a laborious process 繁琐耗时的过程；laborious research 辛勤的研究；laborious verification 耗时费力的核查
+  - **义项 2** (`adj.`): 吃力的，不自然的（指文风、呼吸或动作显得生硬）
+    - *Collins*: If a style of writing, speaking, or breathing is laborious, it seems forced and lacking in natural ease.
+    - *例句*: The novel's opening chapters suffer from a laborious prose style that slows the narrative momentum.（这部小说开篇几章的散文风格显得生硬吃力，拖慢了叙事节奏。）
+    - *搭配*: laborious prose 生硬晦涩的文风；laborious breathing 吃力的呼吸；laborious style 矫揉造作的风格
+- **onerous** `adj.` /ˈəʊnərəs/ — 繁重的，沉重的（指责任、义务或条件难以承受）
+  - **义项 1** (`adj.`): 繁重的，沉重的（指责任、义务或条件难以承受）
+    - *Collins*: If you describe a duty, responsibility, or task as onerous, you mean that it is very difficult or unpleasant to carry out.
+    - *例句*: Small startups often struggle to comply with onerous regulatory requirements designed primarily for multinational corporations.（小型初创企业往往难以遵守那些主要针对跨国公司制定的繁重监管要求。）
+    - *搭配*: onerous duties 繁重的职责；onerous tax burden 沉重的税负；onerous regulations 严苛繁琐的法规
+
+**随堂辨析例题（G32）**
+
+- **1.** Small businesses complained that the newly enacted compliance rules imposed an ________ administrative burden on companies with fewer than ten employees. (A. arduous / B. strenuous / C. laborious / D. onerous)
+  - **答案**：D｜**解析**：onerous 专指法规、税负或职责等“沉重、令人不堪重负的”，与 administrative burden 搭配最为地道。
+- **2.** The physician warned him not to engage in any ________ exercise until his torn ligament had completely healed. (A. onerous / B. strenuous / C. laborious / D. arduous)
+  - **答案**：B｜**解析**：strenuous exercise 为固定高频搭配，意为“剧烈运动”，强调瞬时或高强度的体力消耗。
+- **3.** Manually cross-checking thousands of archival census records was a tedious and ________ task before automated scanning became available. (A. laborious / B. onerous / C. strenuous / D. arduous)
+  - **答案**：A｜**解析**：题干强调人工核对数千份档案的“枯燥与繁琐耗时”，laborious 侧重机械重复、费时费力，与 tedious 并列最贴切。
+
+#### G33 · assiduous / diligent / meticulous / scrupulous
+> **辨析总纲**：本组均表“勤勉、严谨”，辨析在于侧重点不同：diligent 指日常勤奋尽责，assiduous 更书面且强调持之以恒地钻研，meticulous 强调对微小细节一丝不苟，scrupulous 既指严谨细致又特指恪守道德原则。
+
+- **assiduous** `adj.` /əˈsɪdʒuəs/ — 勤勉的，刻苦钻研的，锲而不舍的
+  - **义项 1** (`adj.`): 勤勉的，刻苦钻研的，锲而不舍的
+    - *Collins*: Someone who is assiduous works hard or does things very thoroughly and persistently.
+    - *例句*: Through assiduous archival research, the historian uncovered previously unknown letters that reshaped our understanding of the treaty.（通过锲而不舍的档案研究，这位历史学家发现了此前鲜为人知的信件，重塑了我们对那项条约的理解。）
+    - *搭配*: assiduous research 刻苦钻研；assiduous attention 持续专注；assiduous efforts 不懈努力
+- **diligent** `adj.` /ˈdɪlɪdʒənt/ — 勤奋的，兢兢业业的，认真尽责的
+  - **义项 1** (`adj.`): 勤奋的，兢兢业业的，认真尽责的
+    - *Collins*: Someone who is diligent works hard in a careful and thorough way.
+    - *例句*: Although not the most flamboyant speaker in the department, she was widely respected as a diligent and reliable scholar.（尽管她不是系里最侃侃而谈的演说家，但作为一名勤奋可靠的学者，她广受尊敬。）
+    - *搭配*: a diligent student 勤奋的学生；diligent preparation 认真准备；due diligence 尽职调查
+- **meticulous** `adj.` /məˈtɪkjələs/ — 一丝不苟的，极其注重细节的
+  - **义项 1** (`adj.`): 一丝不苟的，极其注重细节的
+    - *Collins*: If you describe someone as meticulous, you mean that they do things very carefully and with great attention to detail.
+    - *例句*: The forensic accountant kept meticulous records of every transaction, leaving no discrepancy unexplained.（这位法务会计师对每一笔交易都做了极其详尽的记录，不留任何未解释的差异。）
+    - *搭配*: meticulous planning 周密细致的计划；meticulous attention to detail 对细节一丝不苟的关注；meticulous craftsmanship 精雕细琢的工艺
+- **scrupulous** `adj.` /ˈskruːpjələs/ — 审慎严谨的；恪守道德原则的，正直廉洁的
+  - **义项 1** (`adj.`): 审慎的，严谨细致的
+    - *Collins*: Someone who is scrupulous takes great care to do what is right or to get every detail exact.
+    - *例句*: Laboratory technicians must maintain scrupulous hygiene standards to prevent any contamination of the cell cultures.（实验室技术人员必须保持极其严格的卫生标准，以防止细胞培养物受到任何污染。）
+    - *搭配*: scrupulous accuracy 极高的精确度；scrupulous care 审慎细心；scrupulous cleanliness 一尘不染
+  - **义项 2** (`adj.`): 恪守道德原则的，正直的，有良知的
+    - *Collins*: If you are scrupulous, you are extremely honest and careful not to do anything morally wrong.
+    - *例句*: She was scrupulous about disclosing potential conflicts of interest before participating in the peer-review panel.（在参与同行评审小组之前，她严格恪守职业操守，主动披露了潜在的利益冲突。）
+    - *搭配*: scrupulous honesty 恪守诚信；scrupulous fairness 严格公正；scrupulous regard for ethics 严格遵守伦理
+
+**随堂辨析例题（G33）**
+
+- **1.** As a judge, he was ________ about recusing himself from any case in which he had even the slightest personal connection. (A. assiduous / B. diligent / C. meticulous / D. scrupulous)
+  - **答案**：D｜**解析**：题干强调法官在利益回避问题上“恪守道德与职业操守”，只有 scrupulous 兼有“严谨守原则、正直廉洁”的含义。
+- **2.** The watchmaker's reputation rests on his ________ attention to every microscopic gear and spring inside the timepiece. (A. meticulous / B. diligent / C. assiduous / D. scrupulous)
+  - **答案**：A｜**解析**：meticulous attention to detail/every gear 强调对细微之处“一丝不苟”，与 microscopic gear and spring 完美呼应。
+- **3.** Her ________ cultivation of diplomatic ties over two decades eventually paved the way for the historic trade pact. (A. meticulous / B. scrupulous / C. assiduous / D. diligent)
+  - **答案**：C｜**解析**：assiduous 侧重长期、坚持不懈地经营与钻研（over two decades），书面色彩浓厚，常用于修饰抽象名词 cultivation 或 research。
+
+#### G34 · augment / bolster / corroborate / substantiate
+> **辨析总纲**：本组均含“增强、支持或证实”之意，辨析关键在于宾语类型：augment 指增加数量或规模，bolster 指增强信心、经济或论点，corroborate 指用独立旁证印证已有陈述，substantiate 指用确凿证据证实某主张属实。
+
+- **augment** `v.` /ɔːɡˈment/ — 增加，扩大，扩充（数量、价值或收入）
+  - **义项 1** (`v.`): 增加，扩大，扩充（数量、价值或收入）
+    - *Collins*: To augment something means to make it larger, stronger, or more effective by adding something to it.
+    - *例句*: Many doctoral candidates take on part-time tutoring assignments to augment their modest research stipends.（许多博士生通过兼职辅导来贴补他们微薄的研究津贴。）
+    - *搭配*: augment one's income 增加收入；augment the workforce 扩充劳动力；augmented reality 增强现实
+- **bolster** `v. / n.` /ˈbəʊlstə(r)/ — (v.) 增强，巩固，支持；(n.) 长枕，垫枕
+  - **义项 1** (`v.`): 增强，提振，巩固（信心、经济、防务或论点）
+    - *Collins*: If you bolster something such as someone's confidence or an argument, you make it stronger or more successful.
+    - *例句*: The central bank lowered interest rates in a concerted effort to bolster investor confidence during the downturn.（央行下调了利率，齐心协力在经济低迷时期提振投资者信心。）
+    - *搭配*: bolster confidence 提振信心；bolster the economy 提振经济；bolster an argument 强化论点
+  - **义项 2** (`n.`): 长枕，圆枕；垫木
+    - *Collins*: A bolster is a long, firm pillow, usually shaped like a tube, placed at the head of a bed or on a sofa.
+    - *例句*: She propped an embroidered velvet bolster behind her back before settling down to read the manuscript.（她在背后垫了一个绣花丝绒长枕，然后坐下来开始阅读手稿。）
+    - *搭配*: a velvet bolster 丝绒长枕；bolster cushion 长条靠垫
+- **corroborate** `v.` /kəˈrɒbəreɪt/ — 印证，佐证（以新证据支持已有说法或理论）
+  - **义项 1** (`v.`): 印证，佐证（以新证据支持已有说法或理论）
+    - *Collins*: To corroborate something that has been said or reported means to provide evidence or information that supports it.
+    - *例句*: Independent ice-core samples from Antarctica corroborate the climate scientists' findings regarding historical carbon levels.（来自南极洲的独立冰芯样本印证了气候科学家关于历史碳含量的研究发现。）
+    - *搭配*: corroborate a testimony 印证证词；corroborate a theory 佐证理论；corroborating evidence 旁证
+- **substantiate** `v.` /səbˈstænʃieɪt/ — 证实，证明（用确凿事实证明某说法成立）
+  - **义项 1** (`v.`): 证实，证明（用确凿事实证明某说法成立）
+    - *Collins*: To substantiate a statement, claim, or story means to prove that it is true by providing solid evidence.
+    - *例句*: The investigative committee concluded that there was insufficient documentary evidence to substantiate the allegations of embezzlement.（调查委员会得出结论，认为缺乏足够的书面证据来证实贪污指控。）
+    - *搭配*: substantiate a claim 证实主张；substantiate an allegation 证实指控；unsubstantiated rumors 毫无根据的谣言
+
+**随堂辨析例题（G34）**
+
+- **1.** Without audited financial statements or witness accounts, the journalist could not ________ the serious allegations against the charity. (A. augment / B. bolster / C. corroborate / D. substantiate)
+  - **答案**：D｜**解析**：substantiate allegations 为高频学术与新闻搭配，意为“用确凿证据证实指控”；corroborate 通常指旁证印证已有证据。
+- **2.** The emergency stimulus package was designed to ________ domestic consumption and prevent the economy from sliding into recession. (A. bolster / B. corroborate / C. substantiate / D. augment)
+  - **答案**：A｜**解析**：bolster 常用于表示“提振、巩固”信心、经济或消费（bolster domestic consumption），符合宏观经济语境。
+- **3.** Two independent eyewitnesses came forward to ________ the defendant's alibi that he had been miles away at the time of the robbery. (A. augment / B. bolster / C. corroborate / D. substantiate)
+  - **答案**：C｜**解析**：题干中两位独立目击证人站出来“印证”被告的不在场证明（alibi），corroborate 最准确地体现“独立旁证相互印证”的含义。
+
+#### G35 · austere / frugal / thrifty / parsimonious
+> **辨析总纲**：本组均与“节俭、简朴”相关，褒贬色彩分明：austere 侧重简朴严峻或经济紧缩，frugal 指生活朴素不浪费（中性偏褒），thrifty 指精明理财善于积蓄（褒义），parsimonious 指过度节俭近乎吝啬（贬义）。
+
+- **austere** `adj.` /ɔːˈstɪə(r)/ — 简朴的，朴素无华的；严厉冷峻的；紧缩的
+  - **义项 1** (`adj.`): 简朴的，朴素无华的（毫无奢华装饰）
+    - *Collins*: If you describe a place or a way of life as austere, you mean that it is very plain, simple, and without any unnecessary comforts or decorations.
+    - *例句*: The monastery's austere limestone walls and bare wooden benches reflected the monks' vow of voluntary poverty.（修道院简朴的石灰岩墙壁和光秃秃的木凳反映了修士们自愿安贫的誓言。）
+    - *搭配*: an austere lifestyle 简朴的生活方式；austere architecture 朴素极简的建筑；austere beauty 质朴之美
+  - **义项 2** (`adj.`): 严厉的，冷峻的，不苟言笑的
+    - *Collins*: Someone who is austere is very strict, serious, and unsympathetic in appearance or manner.
+    - *例句*: Beneath his austere demeanor, the retired headmaster possessed a surprisingly gentle sense of humor.（在严肃冷峻的外表之下，这位退休校长有着出人意料的温和幽默感。）
+    - *搭配*: an austere manner 严肃冷峻的态度；an austere figure 严厉的人物
+  - **义项 3** (`adj.`): 紧缩的，厉行节约的（指经济政策或时期）
+    - *Collins*: Austere economic conditions or policies involve severe reductions in public spending and living standards.
+    - *例句*: Voters grew increasingly frustrated after five consecutive years of austere fiscal policies and stagnant wages.（在连续五年实行紧缩财政政策且工资停滞不前之后，选民们愈发感到沮丧。）
+    - *搭配*: austere fiscal policy 紧缩财政政策；austerity measures 紧缩措施
+- **frugal** `adj.` /ˈfruːɡl/ — 节俭的，朴素的（精打细算、不铺张浪费）
+  - **义项 1** (`adj.`): 节俭的，朴素的（精打细算、不铺张浪费）
+    - *Collins*: People who are frugal, or who live frugal lives, do not eat much or spend much money on themselves.
+    - *例句*: Despite amassing a considerable fortune, the industrialist maintained remarkably frugal habits, driving a decade-old sedan.（尽管积累了巨额财富，这位实业家仍保持着极为节俭的习惯，开着一辆用了十年的旧轿车。）
+    - *搭配*: a frugal meal 简朴的一餐；frugal habits 节俭的习惯；live a frugal life 过俭朴的生活
+- **thrifty** `adj.` /ˈθrɪfti/ — 节俭的，善于持家的，精打细算的
+  - **义项 1** (`adj.`): 节俭的，善于持家的，精打细算的
+    - *Collins*: If you say that someone is thrifty, you are praising them for saving money, not buying things they do not need, and not wasting things.
+    - *例句*: Raised during the post-war rationing era, my grandmother was exceptionally thrifty and could stretch a modest budget across an entire month.（在战后配给时代长大的祖母格外勤俭持家，能把一笔不大的预算精打细算地撑满整整一个月。）
+    - *搭配*: a thrifty shopper 精打细算的购物者；thrifty management 节俭的理财方式；thrift store 旧货慈善商店
+- **parsimonious** `adj.` /ˌpɑːsɪˈməʊniəs/ — 吝啬的，小气的，过度节俭的
+  - **义项 1** (`adj.`): 吝啬的，小气的，过度节俭的
+    - *Collins*: Someone who is parsimonious is very unwilling to spend money or use resources.
+    - *例句*: The museum's parsimonious board refused to allocate even minimal funds for climate control, putting priceless textiles at risk.（博物馆吝啬的董事会甚至拒绝为温湿度控制拨出最基本的资金，使无价的纺织品面临风险。）
+    - *搭配*: parsimonious funding 捉襟见肘的吝啬拨款；a parsimonious employer 抠门的雇主；parsimonious with praise 吝于赞美
+
+**随堂辨析例题（G35）**
+
+- **1.** Employees resigned in droves after the ________ management cut basic office supplies while executives awarded themselves hefty bonuses. (A. austere / B. frugal / C. thrifty / D. parsimonious)
+  - **答案**：D｜**解析**：题干批评管理层削减基本办公用品却给高管发巨额奖金，明显含强烈贬义，parsimonious（吝啬的、抠门的）最契合语境。
+- **2.** Minimalist architects often admire the ________ elegance of traditional Japanese tea rooms, where every superfluous ornament is stripped away. (A. austere / B. thrifty / C. parsimonious / D. frugal)
+  - **答案**：A｜**解析**：austere 可修饰建筑或美学风格，表示“质朴无华、极简庄重的”，与 stripped away superfluous ornament 对应。
+- **3.** Thanks to her ________ approach to household finances, she managed to pay off her mortgage five years ahead of schedule. (A. parsimonious / B. austere / C. thrifty / D. frugal)
+  - **答案**：C｜**解析**：thrifty 带有明确褒义，侧重“勤俭持家、精明理财以实现储蓄目标”，与提前还清房贷的语境最为吻合。
+
+#### G36 · clandestine / covert / furtive / surreptitious
+> **辨析总纲**：本组均表“秘密的、暗中的”，辨析重在语体与行为特征：clandestine 多指非法或政治敏感的地下秘密活动，covert 多指情报、军事等隐蔽行动（反义 overt），furtive 侧重神情举止“鬼鬼祟祟、心虚躲闪”，surreptitious 强调“避人耳目、偷偷摸摸地实施某动作”。
+
+- **clandestine** `adj.` /klænˈdestɪn/ — 秘密的，暗中进行的（常指非法或敏感活动）
+  - **义项 1** (`adj.`): 秘密的，暗中进行的（常指非法或敏感活动）
+    - *Collins*: Something that is clandestine is hidden or kept secret, often because it is illegal or politically sensitive.
+    - *例句*: Declassified documents revealed a series of clandestine meetings held between rival envoys in neutral Geneva.（解密文件披露了敌对双方特使在中立国日内瓦举行的一系列秘密会晤。）
+    - *搭配*: clandestine meeting 秘密会晤；clandestine network 地下秘密网络；clandestine trade 非法秘密交易
+- **covert** `adj. / n.` /ˈkəʊvɜːt/ — (adj.) 隐蔽的，秘密的；(n.) 灌木丛，兽穴
+  - **义项 1** (`adj.`): 隐蔽的，不公开的（尤指情报、军事行动或暗中情感）
+    - *Collins*: Covert activities or systems are kept secret and hidden rather than being openly acknowledged.
+    - *例句*: Intelligence analysts warned that covert cyber operations could disrupt critical infrastructure without triggering conventional warfare.（情报分析人士警告称，隐蔽的网络行动可能在不引发常规战争的情况下瘫痪关键基础设施。）
+    - *搭配*: covert operation 隐蔽行动；covert surveillance 秘密监视；covert hostility 暗藏的敌意
+  - **义项 2** (`n.`): 密灌木丛，兽类藏身处
+    - *Collins*: A covert is an area of thick bushes and trees where wild animals or birds hide.
+    - *例句*: Startled by the approaching footsteps, a pair of pheasants burst out of the thorny covert along the ridge.（受逼近的脚步声惊吓，一对野鸡从山脊旁茂密的荆棘灌木丛中猛地飞出。）
+    - *搭配*: break covert 冲出灌木丛；woodland covert 林间密丛
+- **furtive** `adj.` /ˈfɜːtɪv/ — 鬼鬼祟祟的，偷偷摸摸的（因怕被发现而神情躲闪）
+  - **义项 1** (`adj.`): 鬼鬼祟祟的，偷偷摸摸的（因怕被发现而神情躲闪）
+    - *Collins*: If you describe someone's behavior or look as furtive, you mean they are acting as if they want to keep something secret and avoid being noticed.
+    - *例句*: The invigilator noticed the candidate casting furtive glances toward his neighbor's answer sheet throughout the examination.（监考老师注意到那名考生在整场考试中不停地向邻座答题卡投去鬼鬼祟祟的目光。）
+    - *搭配*: a furtive glance 偷偷一瞥；furtive behavior 鬼祟的举止；furtive whisper 压低声音偷偷耳语
+- **surreptitious** `adj.` /ˌsʌrəpˈtɪʃəs/ — 暗中进行的，偷偷摸摸的（刻意避人耳目）
+  - **义项 1** (`adj.`): 暗中进行的，偷偷摸摸的（刻意避人耳目）
+    - *Collins*: A surreptitious action is done secretly and quietly because you do not want other people to see or know about it.
+    - *例句*: A whistleblower leaked surreptitious recordings of the closed-door executive meeting to the national press.（一名举报人将闭门高管会议的秘密录音泄露给了全国性媒体。）
+    - *搭配*: surreptitious recording 偷录；a surreptitious look 偷偷看一眼；surreptitious entry 潜入
+
+**随堂辨析例题（G36）**
+
+- **1.** Security officers became suspicious when the man lingered near the vault, casting ________ glances at the surveillance cameras. (A. clandestine / B. covert / C. furtive / D. surreptitious)
+  - **答案**：C｜**解析**：furtive glances 为专四高频固定搭配，专指因心虚或怕被察觉而露出的“鬼鬼祟祟的眼神”。
+- **2.** Unlike overt diplomatic sanctions, ________ intelligence operations are rarely acknowledged by the governments that authorize them. (A. furtive / B. covert / C. surreptitious / D. clandestine)
+  - **答案**：B｜**解析**：句首出现反义线索 overt（公开的），covert（隐蔽的）与 overt 构成严格反义对应，且 covert intelligence operations 为标准搭配。
+- **3.** The investigative report uncovered a ________ network of unlicensed workshops operating in abandoned warehouses on the outskirts of the city. (A. furtive / B. surreptitious / C. clandestine / D. covert)
+  - **答案**：C｜**解析**：clandestine 侧重非法的、地下的秘密组织或网络（clandestine network），与 unlicensed workshops 高度吻合。
+
+#### G37 · coalesce / consolidate / amalgamate / synthesize
+> **辨析总纲**：本组均表“合并、整合”，辨析重点在合并方式：coalesce 指分散元素自然汇聚成一体，consolidate 强调巩固权力或整合资源使之更强，amalgamate 多指机构、公司正式合并重组，synthesize 指将不同观点综合或人工化学合成。
+
+- **coalesce** `v.` /ˌkəʊəˈles/ — 联合，合并，融合（分散的部分聚合成整体）
+  - **义项 1** (`v.`): 联合，合并，融合（分散的部分聚合成整体）
+    - *Collins*: If two or more things coalesce, they come together and form a larger group or system.
+    - *例句*: Over several months of grassroots campaigning, disparate neighborhood protests gradually coalesced into a unified civic movement.（经过几个月的草根动员，原本分散的社区抗议逐渐凝聚成了一场统一的公民运动。）
+    - *搭配*: coalesce into a movement 凝聚成一场运动；coalesce around a leader 团结在一位领袖周围；droplets coalesce 液滴融合
+- **consolidate** `v.` /kənˈsɒlɪdeɪt/ — 巩固，加强；合并，统一（资源、债务等）
+  - **义项 1** (`v.`): 巩固，加强（权力、地位或成果）
+    - *Collins*: If you consolidate something that you have, for example power or success, you strengthen it so that it becomes more effective or secure.
+    - *例句*: Following the landmark acquisition, the firm sought to consolidate its dominant position in the European renewable energy market.（在完成这一里程碑式的收购后，该公司力图巩固其在欧洲可再生能源市场的主导地位。）
+    - *搭配*: consolidate power 巩固权力；consolidate one's position 巩固地位；consolidate gains 巩固成果
+  - **义项 2** (`v.`): 合并，整合（将多项债务、业务或部门归并为一）
+    - *Collins*: To consolidate several separate things means to combine them into a single unit so they are easier to manage.
+    - *例句*: Borrowers often choose to consolidate multiple high-interest loans into a single monthly payment with a lower rate.（借款人常选择将多笔高息贷款整合为一笔利率较低的月度还款。）
+    - *搭配*: consolidate debts 整合债务；consolidate operations 整合业务；consolidated financial statements 合并财务报表
+- **amalgamate** `v.` /əˈmælɡəmeɪt/ — 合并，重组（尤指机构、公司或社团的合并）
+  - **义项 1** (`v.`): 合并，重组（尤指机构、公司或社团的合并）
+    - *Collins*: When two or more organizations, groups, or things amalgamate, or when someone amalgamates them, they combine to form one larger unit.
+    - *例句*: To cut administrative overhead, the university decided to amalgamate the departments of linguistics and modern languages.（为了削减行政开支，该大学决定将语言学系与现代语言系合并。）
+    - *搭配*: amalgamate with 与……合并；amalgamate two companies 合并两家公司；amalgamation of unions 工会合并
+- **synthesize** `v.` /ˈsɪnθəsaɪz/ — 综合，整合（观点、信息）；合成（化学物质）
+  - **义项 1** (`v.`): 综合，整合（将多方信息或理论融会贯通）
+    - *Collins*: If you synthesize different ideas, facts, or styles, you combine them to produce a coherent whole.
+    - *例句*: A strong literature review does more than summarize prior studies; it synthesizes competing perspectives into a clear analytical framework.（一篇优秀的文献综述不仅仅总结前人研究，还将相互竞争的观点综合成一个清晰的分析框架。）
+    - *搭配*: synthesize information 综合信息；synthesize theories 整合理论；synthesize data 综合数据
+  - **义项 2** (`v.`): 合成（通过化学或生物过程制造物质）
+    - *Collins*: To synthesize a substance means to produce it artificially by means of chemical or biological reactions.
+    - *例句*: Chemists have finally succeeded in synthesizing the rare marine compound in the laboratory without harvesting endangered coral.（化学家们终于成功地在实验室中合成了这种稀有的海洋化合物，而无需采伐濒危珊瑚。）
+    - *搭配*: synthesize a compound 合成化合物；synthesize proteins 合成蛋白质；synthetic materials 合成材料
+
+**随堂辨析例题（G37）**
+
+- **1.** In the concluding chapter of her dissertation, the author skillfully ________ findings from sociology, economics, and urban history. (A. coalesces / B. consolidates / C. amalgamates / D. synthesizes)
+  - **答案**：D｜**解析**：synthesize 专指将不同学科的观点或研究发现“综合、融会贯通”为有机整体，最契合学术论文语境。
+- **2.** After winning a decisive electoral victory, the prime minister moved swiftly to ________ his authority within the ruling coalition. (A. coalesce / B. consolidate / C. amalgamate / D. synthesize)
+  - **答案**：B｜**解析**：consolidate authority/power 为固定搭配，意为“巩固权力/权威”，其余三词均无“巩固地位”之意。
+- **3.** What began as isolated online complaints soon ________ into a nationwide consumer boycott that forced the retailer to revise its return policy. (A. coalesced / B. amalgamated / C. consolidated / D. synthesized)
+  - **答案**：A｜**解析**：coalesce into 常表示原本分散孤立的现象或力量“自然汇聚、凝聚成”更大规模的整体，符合语境。
+
+#### G38 · coerce / compel / constrain / impel
+> **辨析总纲**：本组均表“迫使、推动”，辨析核心在于施压方式：coerce 指用武力或威胁非法胁迫，compel 指情势、权威或规则使人不得不为，constrain 侧重限制自由或因良心/环境受限，impel 强调内在道德冲动或紧迫感驱使。
+
+- **coerce** `v.` /kəʊˈɜːs/ — 胁迫，强迫（使用武力、威胁或高压手段）
+  - **义项 1** (`v.`): 胁迫，强迫（使用武力、威胁或高压手段）
+    - *Collins*: If you coerce someone into doing something, you make them do it although they do not want to, by using force or threats.
+    - *例句*: The court ruled the confession inadmissible after evidence showed investigators had coerced the suspect into signing it.（在证据显示调查人员曾胁迫嫌疑人签字后，法院裁定该供词不可采信。）
+    - *搭配*: coerce sb into doing sth 胁迫某人做某事；economic coercion 经济胁迫；coercive tactics 强制手段
+- **compel** `v.` /kəmˈpel/ — 迫使，强迫；引起，博得（敬佩、关注等）
+  - **义项 1** (`v.`): 迫使，强迫（因形势、法律或权威不得不做）
+    - *Collins*: If a situation, a rule, or a person compels you to do something, they force you to do it.
+    - *例句*: Declining enrollment and rising maintenance costs compelled the trustees to close two rural campuses.（招生人数下降加上维护成本上升，迫使理事会关闭了两处乡村校区。）
+    - *搭配*: compel sb to do sth 迫使某人做某事；feel compelled to 感到不得不；compelling reason 令人信服的理由
+  - **义项 2** (`v.`): 博得，引起（强烈的情感或注意）
+    - *Collins*: If someone or something compels respect, admiration, or attention, they are so impressive that you cannot help feeling or giving it.
+    - *例句*: Her unwavering integrity throughout the political crisis compelled the respect even of her fiercest adversaries.（她在整个政治危机中坚定不移的正直品格甚至赢得了她最激烈对手的尊重。）
+    - *搭配*: compel respect 赢得尊重；compel admiration 博得钦佩；compel attention 引人注目
+- **constrain** `v.` /kənˈstreɪn/ — 限制，约束；迫使（常用于被动）
+  - **义项 1** (`v.`): 限制，约束（行动、发展或选择空间）
+    - *Collins*: To constrain someone or something means to limit their development or force them to behave in a particular way.
+    - *例句*: Strict budgetary caps severely constrained the laboratory's ability to recruit senior postdoctoral fellows.（严格的预算上限严重限制了该实验室招募资深博士后研究员的能力。）
+    - *搭配*: constrain growth 抑制增长；constrained by budget 受预算限制；financial constraints 资金约束
+  - **义项 2** (`v.`): 迫使，强使（尤用于被动语态 feel constrained to）
+    - *Collins*: If you feel constrained to do something, you feel that you must do it because of your conscience or circumstances, even if you would rather not.
+    - *例句*: Though reluctant to intervene publicly, the former ambassador felt constrained to correct the factual inaccuracies in the broadcast.（尽管不愿公开介入，这位前大使还是觉得不得不纠正广播中的事实错误。）
+    - *搭配*: feel constrained to do sth 觉得不得不做某事；constrain sb to silence 迫使某人保持沉默
+- **impel** `v.` /ɪmˈpel/ — 驱使，促使，推动（内在冲动或强烈责任感）
+  - **义项 1** (`v.`): 驱使，促使，推动（内在冲动或强烈责任感）
+    - *Collins*: If a feeling or idea impels you to do something, it makes you feel strongly that you must do it.
+    - *例句*: A profound sense of civic duty impelled the retired physician to volunteer in the disaster-stricken coastal towns.（强烈的公民责任感驱使这位退休医生前往受灾的沿海城镇担任志愿者。）
+    - *搭配*: impel sb to act 驱使某人采取行动；impelled by curiosity 受好奇心驱使；impelled by conscience 出于良心驱使
+
+**随堂辨析例题（G38）**
+
+- **1.** Human rights observers documented cases in which local militias ________ villagers into surrendering their land deeds under threat of violence. (A. coerced / B. compelled / C. constrained / D. impelled)
+  - **答案**：A｜**解析**：题干明确提到 under threat of violence（在暴力威胁下），coerce 专指使用暴力或威胁进行胁迫，且常接 into doing 结构。
+- **2.** Even with innovative engineering, the project was heavily ________ by outdated municipal zoning laws and limited funding. (A. coerced / B. impelled / C. constrained / D. compelled)
+  - **答案**：C｜**解析**：constrain 意为“限制、约束”，常用于被动语态 be constrained by（受……制约），与法规和资金限制搭配恰当。
+- **3.** An overwhelming sense of moral urgency ________ the young lawyer to take on the pro bono appeal despite the personal risk. (A. coerced / B. constrained / C. impelled / D. compelled)
+  - **答案**：C｜**解析**：impel 强调由内在道德紧迫感、良知或冲动（a sense of moral urgency）驱动某人采取行动，比泛指外力迫使的 compel 更精准。
+
+#### G39 · concise / succinct / terse / laconic
+> **辨析总纲**：本组均表“简短、简洁”，语气与语境差异显著：concise 指删繁就简、信息完整（褒义），succinct 强调清晰有力、直击要害（褒义），terse 简短而常带生硬、冷淡或不耐烦，laconic 指极度惜字如金，常显冷峻、沉着或机智。
+
+- **concise** `adj.` /kənˈsaɪs/ — 简明的，简洁的（用词精炼而内容全面）
+  - **义项 1** (`adj.`): 简明的，简洁的（用词精炼而内容全面）
+    - *Collins*: Something that is concise says everything that is necessary within a very short space or time.
+    - *例句*: Applicants are required to submit a concise executive summary of no more than three hundred words.（申请者必须提交一份不超过三百字的简明执行摘要。）
+    - *搭配*: a concise summary 简明摘要；clear and concise 清晰简明；concise dictionary 简明词典
+- **succinct** `adj.` /səkˈsɪŋkt/ — 简明扼要的，言简意赅的（清晰且直击要点）
+  - **义项 1** (`adj.`): 简明扼要的，言简意赅的（清晰且直击要点）
+    - *Collins*: Something that is succinct expresses facts or ideas clearly and in few words.
+    - *例句*: Her succinct analysis cut straight through hours of bureaucratic jargon and highlighted the core fiscal flaw.（她言简意赅的分析直穿数小时的官僚术语，一针见血地指出了核心财政缺陷。）
+    - *搭配*: a succinct explanation 言简意赅的解释；succinct phrasing 精炼措辞；put it succinctly 简言之
+- **terse** `adj.` /tɜːs/ — 简短生硬的，言辞冷淡的（有时略带不耐烦）
+  - **义项 1** (`adj.`): 简短生硬的，言辞冷淡的（有时略带不耐烦）
+    - *Collins*: A terse statement or comment is brief and often sounds unfriendly or annoyed.
+    - *例句*: When pressed by reporters about the scandal, the minister issued a terse two-sentence denial and walked away.（面对记者关于丑闻的追问，部长发表了一份简短生硬的两句话否认声明后便转身离去。）
+    - *搭配*: a terse reply 生硬简短的答复；a terse statement 简短冷淡的声明；terse refusal 断然简短的拒绝
+- **laconic** `adj.` /ləˈkɒnɪk/ — 简洁的，寡言的，言简意深的（惜字如金，常显冷峻机智）
+  - **义项 1** (`adj.`): 简洁的，寡言的，言简意深的（惜字如金，常显冷峻机智）
+    - *Collins*: If you describe someone or their remarks as laconic, you mean that they use very few words to say something, so that they seem cool, detached, or witty.
+    - *例句*: Known for his laconic wit, the veteran critic summed up the three-hour epic in a single word: 'Interminable.'（这位以言简意深、机智犀利著称的资深评论家仅用一个词就总结了这部三小时的史诗巨片：“冗长无度。”）
+    - *搭配*: laconic wit 简练犀利的机智；a laconic remark 惜字如金的评论；laconic style 简洁冷峻的风格
+
+**随堂辨析例题（G39）**
+
+- **1.** Annoyed by the repeated interruptions, the committee chair gave a ________ 'No comment' and abruptly adjourned the hearing. (A. concise / B. succinct / C. terse / D. laconic)
+  - **答案**：C｜**解析**：题干中 Annoyed（恼怒）和 abruptly（突然）提示语气简短生硬且带有不耐烦，terse 最符合此情感色彩。
+- **2.** To help students review efficiently before the exam, the professor prepared a ________ guide covering every major theorem in twenty pages. (A. terse / B. laconic / C. concise / D. succinct)
+  - **答案**：C｜**解析**：concise guide（简明指南）强调内容凝练而又覆盖全面（covering every major theorem），是最自然的褒义搭配。
+- **3.** True to his ________ temperament, the seasoned mountaineer responded to our anxious questions about the blizzard with a calm 'We wait.' (A. laconic / B. terse / C. concise / D. succinct)
+  - **答案**：A｜**解析**：laconic 形容人物性格或言辞极度惜字如金、冷静沉着（calm 'We wait'），不带 terse 的恼怒意味，最契合语境。
+
+#### G40 · conjecture / surmise / speculate / extrapolate
+> **辨析总纲**：本组均表“推测、推断”，辨析在于依据与语境：conjecture 指缺乏充分证据的臆测，surmise 指凭零星线索或直觉猜度，speculate 既指对未知原因的揣测也指金融投机，extrapolate 专指依据已有数据或规律向外推算未知情况。
+
+- **conjecture** `n. / v.` /kənˈdʒektʃə(r)/ — (n./v.) 推测，臆测（缺乏确凿证据的猜想）
+  - **义项 1** (`n.`): 推测，猜想，臆测（常与 fact 相对）
+    - *Collins*: A conjecture is a conclusion that is based on information that is not certain or complete.
+    - *例句*: Without excavated inscriptions from the period, any account of the ancient city's collapse remains a matter of pure conjecture.（在缺乏该时期出土铭文的情况下，任何关于这座古城覆灭的论述都只能停留在纯粹的臆测层面。）
+    - *搭配*: pure conjecture 纯属臆测；a matter of conjecture 尚属推测的问题；wild conjecture 毫无根据的猜想
+  - **义项 2** (`v.`): 推测，揣测
+    - *Collins*: If you conjecture that something is true, you form an opinion about it even though you do not have complete proof.
+    - *例句*: Mathematicians conjectured for centuries that the pattern held for all prime numbers before a formal proof was finally published.（在正式证明最终发表之前，数学家们数百年来一直猜想这一规律适用于所有素数。）
+    - *搭配*: conjecture that 推测……；conjecture about 对……进行揣测
+- **surmise** `v. / n.` /səˈmaɪz/ — (v./n.) 推测，猜度（凭有限线索或直觉推断）
+  - **义项 1** (`v.`): 推测，猜度（书面语，常接 that 从句）
+    - *Collins*: If you surmise that something is true, you guess it from the available evidence, although you do not know for certain.
+    - *例句*: From the sudden hush that fell over the corridor, she surmised that the board had reached an unfavorable verdict.（从走廊里突然陷入的寂静中，她猜想董事会已经作出了不利的裁决。）
+    - *搭配*: surmise from 从……猜度；surmise that 猜想……；correctly surmise 准确猜出
+  - **义项 2** (`n.`): 推测，猜想
+    - *Collins*: A surmise is a guess or idea that you form from slight evidence without having definite proof.
+    - *例句*: His surmise that the manuscript had been forged in the nineteenth century was later confirmed by ink analysis.（他关于这份手稿系十九世纪伪造的猜想后来得到了墨水分析的证实。）
+    - *搭配*: a shrewd surmise 敏锐的猜度；mere surmise 仅仅是猜测
+- **speculate** `v.` /ˈspekjuleɪt/ — 推测，揣测；投机买卖
+  - **义项 1** (`v.`): 推测，揣测（对未知原因或前景展开猜测）
+    - *Collins*: If you speculate about something, you make guesses about its nature or what might happen, without knowing all the facts.
+    - *例句*: Political commentators declined to speculate on whether the coalition would survive the impending vote of no confidence.（政治评论员拒绝揣测执政联盟能否挺过即将到来的不信任投票。）
+    - *搭配*: speculate on/about 揣测……；idle speculation 无端猜测；fuel speculation 引发猜测
+  - **义项 2** (`v.`): 投机，做投机买卖（尤指股市、期货或房地产）
+    - *Collins*: If you speculate financially, you buy property, stocks, or shares in the hope of making a large profit, while accepting a high risk of loss.
+    - *例句*: Stricter margin rules were introduced to deter retail investors from speculating recklessly in volatile cryptocurrency markets.（监管机构出台了更严格的保证金规则，以阻止散户投资者在剧烈波动的加密货币市场盲目投机。）
+    - *搭配*: speculate in stocks 炒股投机；speculate on the property market 炒房；speculative bubble 投机泡沫
+- **extrapolate** `v.` /ɪkˈstræpəleɪt/ — 外推，推断（根据已知数据或趋势推算未知情况）
+  - **义项 1** (`v.`): 外推，推断（根据已知数据或趋势推算未知情况）
+    - *Collins*: If you extrapolate from known facts or figures, you use them as a basis for estimating or predicting something that is not yet known.
+    - *例句*: Statisticians cautioned against extrapolating nationwide voting trends from a single urban survey with a tiny sample size.（统计学家告诫不要仅凭一份样本量极小的单一城市调查就外推全国投票趋势。）
+    - *搭配*: extrapolate from 从……外推；extrapolate trends 推算趋势；extrapolate results 推广研究结果
+
+**随堂辨析例题（G40）**
+
+- **1.** Epidemiologists warned that it is scientifically unsound to ________ long-term human side effects solely from short-term trials on mice. (A. conjecture / B. surmise / C. speculate / D. extrapolate)
+  - **答案**：D｜**解析**：extrapolate... from... 意为“根据已有实验数据或样本向外推算未知情况”，在科研与统计语境中不可替代。
+- **2.** After the sudden resignation of the finance chief, market analysts began to ________ about a possible merger with a rival bank. (A. extrapolate / B. speculate / C. surmise / D. conjecture)
+  - **答案**：B｜**解析**：speculate about/on 为高频搭配，常用于媒体或分析人士对未来动向或原因的揣测。
+- **3.** Judging by the dust-covered furniture and overgrown courtyard, the travelers ________ that the estate had been abandoned for years. (A. surmised / B. extrapolated / C. speculated / D. conjectured)
+  - **答案**：A｜**解析**：surmise 侧重根据眼前有限的直观线索（积灰的家具与杂草丛生的庭院）暗自猜度并接 that 从句，最为贴切。
+
+#### G41 · curtail / truncate / abridge / pare
+> **辨析总纲**：四词均含“缩减、削减”之意：curtail 侧重限制或提前缩减权利、开支或活动；truncate 强调生硬地截断文本、演讲或进程；abridge 指删节书籍、报告并保留大意，也可指削减权利；pare 侧重逐步削减成本、开支或削去外皮。
+
+- **curtail** `v.` /kɜːˈteɪl/ — 削减，限制（权利、开支等）；缩短（活动、行程）
+  - **义项 1** (`v.`): 削减，限制（开支、权利、自由或活动）
+    - *Collins*: If you curtail something, you reduce or limit it, especially spending, rights, or activities.
+    - *例句*: Strict austerity measures were introduced to curtail public expenditure without undermining essential social services.（当局推行了严格的紧缩措施，以在不损害基本社会服务的前提下削减公共开支。）
+    - *搭配*: curtail public spending 削减公共开支；curtail civil liberties 限制公民自由；curtail carbon emissions 减少碳排放
+  - **义项 2** (`v.`): 提前结束，缩短（行程、任期或演说）
+    - *Collins*: If an event, visit, or period of time is curtailed, it is made shorter than originally planned.
+    - *例句*: The foreign minister had to curtail her diplomatic tour following the sudden eruption of a domestic crisis.（国内突发危机后，外交部长不得不提前结束她的外交访问。）
+    - *搭配*: curtail a visit 提前结束访问；curtail a career 使职业生涯提前终止；curtail a debate 缩短辩论
+- **truncate** `v.` /trʌŋˈkeɪt/ — 截短，掐断（文本、过程等）；[数/计] 截断
+  - **义项 1** (`v.`): 截短，生硬地缩短（演讲、文本或行程）
+    - *Collins*: To truncate something means to shorten it, especially by cutting off the end of a speech, text, or process.
+    - *例句*: Due to broadcast time constraints, the editor was forced to truncate the keynote address, omitting its concluding remarks.（受限于播出时长，编辑被迫截短了主旨演讲，删去了结尾部分。）
+    - *搭配*: truncate a speech 截短演讲；truncate a text 截短文本；a truncated version 截短版
+  - **义项 2** (`v.`): [数/计] 截断，舍去尾数（而不四舍五入）
+    - *Collins*: In mathematics and computing, if you truncate a number or string of data, you remove digits or characters from the end of it.
+    - *例句*: The database automatically truncates any file name exceeding sixty-four characters.（该数据库会自动截断任何超过六十四个字符的文件名。）
+    - *搭配*: truncate a number 截断数字尾数；truncate a string 截断字符串
+- **abridge** `v.` /əˈbrɪdʒ/ — 删节，节略（书籍、戏剧等）；[法] 剥夺，削减（权利）
+  - **义项 1** (`v.`): 删节，节略（书籍、报告、戏剧等，保留主旨）
+    - *Collins*: If you abridge a book, play, or speech, you make it shorter by leaving out parts of it while keeping the main meaning.
+    - *例句*: The publisher released an abridged edition of the Victorian novel tailored for undergraduate seminars.（出版社推出了这部维多利亚时代小说的节略本，专供本科研讨课使用。）
+    - *搭配*: an abridged edition 节略本；abridge a dictionary 节编词典；abridge a manuscript 删节手稿
+  - **义项 2** (`v.`): [正式/法律] 削减，剥夺（权利、特权）
+    - *Collins*: In formal or legal contexts, to abridge a right or privilege means to reduce or restrict it.
+    - *例句*: Constitutional scholars argued that the proposed statute would unlawfully abridge the freedom of the press.（宪法学者指出，这项拟议法案将非法削减新闻自由。）
+    - *搭配*: abridge constitutional rights 削减宪法权利；abridge the freedom of speech 限制言论自由
+- **pare** `v.` /peə(r)/ — 逐步削减（开支、规模等）；削去（果皮），修剪
+  - **义项 1** (`v.`): 逐步削减，缩减（成本、预算、员工等，常与 down/back 连用）
+    - *Collins*: If you pare something down or back, you gradually reduce its size, amount, or cost by removing unnecessary parts.
+    - *例句*: Facing declining revenue, the airline had to pare down its operating costs and eliminate unprofitable routes.（面对营收下滑，该航空公司不得不逐步削减运营成本并取消亏损航线。）
+    - *搭配*: pare down expenses 逐步削减开支；pare back the budget 缩减预算；pare costs to the bone 将成本压到最低
+  - **义项 2** (`v.`): 削去（果蔬的皮）；修剪（指甲、边缘）
+    - *Collins*: If you pare a fruit, vegetable, or your nails, you cut off the thin outer layer or edge using a sharp knife or scissors.
+    - *例句*: She used a small sharp knife to pare the apples before slicing them for the tart.（她用一把锋利的小刀削去苹果皮，然后切片做果馅饼。）
+    - *搭配*: pare an apple 削苹果皮；pare one's nails 修剪指甲
+
+**随堂辨析例题（G41）**
+
+- **1.** To make the three-volume historical treatise more accessible to general readers, the scholar decided to ________ it into a single concise volume. (A. curtail / B. truncate / C. abridge / D. pare)
+  - **答案**：C｜**解析**：abridge 专指在保留主旨的前提下对书籍、著作等进行删节、节略；truncate 强调生硬截断末尾，curtail 侧重限制开支或权利，pare 侧重逐步削减成本。
+- **2.** Emergency legislation was swiftly enacted to ________ the powers of local authorities during the state of siege. (A. pare / B. curtail / C. truncate / D. abridge)
+  - **答案**：B｜**解析**：curtail 与 powers/rights/spending 搭配最为常见，意为“限制、削减（权力）”；abridge 虽可接法律权利，但此处 curtail powers 为专四高频固定搭配。
+- **3.** In an effort to survive the recession, the manufacturer had to ________ down its product line to only its most profitable models. (A. truncate / B. abridge / C. curtail / D. pare)
+  - **答案**：D｜**解析**：pare down 为固定短语，意为“逐步缩减、精简（成本、产品线等）”；其余三词均不与 down 构成此搭配。
+
+#### G42 · dearth / paucity / scarcity / deficit
+> **辨析总纲**：四词均表“缺乏、不足”：dearth 强调某物严重匮乏且供应不足；paucity 偏书面，强调数量或种类稀少得远远不够；scarcity 侧重资源稀缺、供不应求；deficit 专指财政赤字或数值/抽象资源的亏空。
+
+- **dearth** `n.` /dɜːθ/ — 缺乏，匮乏，供应不足
+  - **义项 1** (`n.`): 缺乏，匮乏，供应不足
+    - *Collins*: If there is a dearth of something, there is not enough of it, especially something useful or necessary.
+    - *例句*: The inquiry revealed a startling dearth of qualified mentors in rural secondary schools.（调查显示，农村中学严重缺乏合格的指导教师。）
+    - *搭配*: a dearth of talent 人才匮乏；a dearth of reliable evidence 缺乏可靠证据；suffer from a dearth of 饱受……匮乏之苦
+- **paucity** `n.` /ˈpɔːsəti/ — 极少，贫乏，不足
+  - **义项 1** (`n.`): 极少，贫乏，不足
+    - *Collins*: If you refer to a paucity of something, you mean that there is very little of it, or not enough to be useful.
+    - *例句*: Historians have struggled to reconstruct the dynasty's early economy owing to the paucity of surviving archival records.（由于存世档案记录极少，历史学家一直难以还原该王朝早期的经济状况。）
+    - *搭配*: a paucity of information 信息贫乏；a paucity of empirical data 实证数据极少；the paucity of resources 资源稀少
+- **scarcity** `n.` /ˈskeəsəti/ — 稀缺，短缺，罕见
+  - **义项 1** (`n.`): 稀缺，短缺，罕见
+    - *Collins*: If there is a scarcity of something, there is not enough of it and it is difficult to obtain.
+    - *例句*: Prolonged droughts have exacerbated water scarcity across the arid Mediterranean basin.（持续干旱加剧了干旱的地中海盆地的水资源短缺。）
+    - *搭配*: water scarcity 水资源短缺；scarcity value 稀缺价值；in times of scarcity 在物资短缺时期
+- **deficit** `n.` /ˈdefɪsɪt/ — 赤字，逆差；不足，亏空
+  - **义项 1** (`n.`): （财政、贸易）赤字，逆差，亏空
+    - *Collins*: A deficit is the amount by which the money spent or owed is greater than the money earned or available.
+    - *例句*: The central bank warned that unchecked borrowing would widen the fiscal deficit to unsustainable levels.（央行警告称，无节制的借贷将把财政赤字扩大到难以维系的水平。）
+    - *搭配*: budget deficit 预算赤字；trade deficit 贸易逆差；run a deficit 出现赤字
+  - **义项 2** (`n.`): （睡眠、信任、注意力等）不足，赤字，欠缺
+    - *Collins*: A deficit is a lack or shortage of something that is needed for a system, person, or organization to function well.
+    - *例句*: Chronic sleep deficit has been closely linked to impaired cognitive performance and weakened immunity.（长期睡眠不足与认知能力下降及免疫力减弱密切相关。）
+    - *搭配*: trust deficit 信任赤字；sleep deficit 睡眠不足；attention deficit 注意力缺陷
+
+**随堂辨析例题（G42）**
+
+- **1.** Despite soaring tax revenues, the municipality still ended the fiscal year with a substantial budget ________. (A. dearth / B. paucity / C. scarcity / D. deficit)
+  - **答案**：D｜**解析**：budget deficit 意为“预算赤字”，指支出超过收入的亏空金额；其余三词均不用于表示财政赤字。
+- **2.** In classical economics, the concept of ________ explains why finite natural resources command higher prices as demand rises. (A. scarcity / B. deficit / C. dearth / D. paucity)
+  - **答案**：A｜**解析**：scarcity 为经济学核心术语，指资源的“稀缺性、供不应求”；dearth 与 paucity 多用于描述具体事物（如证据、人才）的缺乏。
+- **3.** Because of the ________ of firsthand accounts from that remote period, archaeologists must rely heavily on material artefacts. (A. deficit / B. paucity / C. scarcity / D. dearth)
+  - **答案**：B｜**解析**：paucity 偏正式学术语体，常与 of accounts/data/evidence 连用，强调存量极少、远不足以支撑研究；此处 the paucity of firsthand accounts 为典型学术表达。
+
+#### G43 · disparage / belittle / denigrate / demean
+> **辨析总纲**：四词均含“贬低、轻视”之意：disparage 强调言语上轻视其价值；belittle 侧重故意将他人的成就或困难说得微不足道；denigrate 侧重不公正地诋毁、抹黑声誉；demean 强调降低身份、有损尊严。
+
+- **disparage** `v.` /dɪˈspærɪdʒ/ — 轻视，贬低，诋毁（认为无价值）
+  - **义项 1** (`v.`): 轻视，贬低，诋毁（认为无价值）
+    - *Collins*: If you disparage someone or something, you speak about them in a way which shows that you do not have a good opinion of them.
+    - *例句*: Critics were quick to disparage the novelist's latest work as overly sentimental and structurally flawed.（评论家们很快便贬低了这位小说家的新作，称其过于矫情且结构有缺陷。）
+    - *搭配*: disparage sb's achievements 贬低某人的成就；disparaging remarks 轻蔑的言论；disparage a rival 诋毁竞争对手
+- **belittle** `v.` /bɪˈlɪtl/ — 贬低，轻看，使显得微不足道
+  - **义项 1** (`v.`): 贬低，轻看，使显得微不足道
+    - *Collins*: If you belittle someone or their achievements, you say or imply that they are unimportant or not very good.
+    - *例句*: A constructive supervisor never belittles junior staff in front of colleagues when pointing out an error.（富有建设性的主管在指出错误时，绝不会在同事面前贬低年轻员工。）
+    - *搭配*: belittle sb's efforts 贬低某人的努力；belittle the significance of 轻视……的重要性；belittle an opponent 轻视对手
+- **denigrate** `v.` /ˈdenɪɡreɪt/ — 诋毁，抹黑，诽谤（声誉、品格）
+  - **义项 1** (`v.`): 诋毁，抹黑，诽谤（声誉、品格）
+    - *Collins*: If you denigrate someone or something, you criticize them unfairly and try to make people think they are bad or worthless.
+    - *例句*: The smear campaign was orchestrated to denigrate the whistleblower's character rather than refute her findings.（这场抹黑运动旨在诋毁举报人的品格，而非反驳她的调查发现。）
+    - *搭配*: denigrate sb's reputation 诋毁某人的声誉；denigrate traditional values 贬损传统价值观；a campaign to denigrate 抹黑行动
+- **demean** `v.` /dɪˈmiːn/ — 贬低，有损……的尊严；[正式] 举止表现
+  - **义项 1** (`v.`): 贬低，使丢脸，有损……的尊严（常用于 demean oneself）
+    - *Collins*: If you do something that demeans you, or if someone demeans you, you lose respect and dignity.
+    - *例句*: She refused to demean herself by engaging in petty personal attacks during the televised debate.（她拒绝在电视辩论中参与卑劣的人身攻击，以免自降身份。）
+    - *搭配*: demean oneself 自降身份，有失体面；demeaning work 有失尊严的工作；feel demeaned 感到受辱
+  - **义项 2** (`v.`): [正式/旧]（以某种方式）举止，表现（后接反身代词）
+    - *Collins*: In formal or old-fashioned English, if you demean yourself in a particular way, you behave in that way.
+    - *例句*: Throughout the gruelling cross-examination, the witness demeaned himself with remarkable composure.（在严厉的交叉盘问过程中，证人表现得异常沉着冷静。）
+    - *搭配*: demean oneself with dignity 举止端庄；demean oneself well 表现得体
+
+**随堂辨析例题（G43）**
+
+- **1.** He insisted he would never ________ himself by accepting a bribe, no matter how dire his financial circumstances became. (A. disparage / B. belittle / C. denigrate / D. demean)
+  - **答案**：D｜**解析**：demean oneself 意为“自降身份、有损自身尊严”；其余三词均不能接反身代词表示“自贬身价”。
+- **2.** Rather than addressing the policy's flaws, the opposing party launched a series of ads designed to ________ the senator's integrity. (A. denigrate / B. belittle / C. demean / D. disparage)
+  - **答案**：A｜**解析**：denigrate 侧重通过不公正的攻击来“诋毁、抹黑”他人的品格或声誉（integrity/reputation），与语境中的攻击性广告高度契合。
+- **3.** It is unfair to ________ the contributions of laboratory technicians simply because their names rarely appear as first authors. (A. demean / B. denigrate / C. belittle / D. disparage)
+  - **答案**：C｜**解析**：belittle 强调故意将他人的努力、贡献或成就说得微不足道（belittle sb's contributions/efforts）；demean 侧重人格尊严，denigrate 侧重恶意抹黑。
+
+#### G44 · ephemeral / evanescent / transitory / volatile
+> **辨析总纲**：四词均与“短暂或易变”有关：ephemeral 指寿命或存在极短、朝生暮死；evanescent 富诗意地指如烟雾般迅速消散；transitory 侧重暂时的、过渡性的；volatile 强调动荡易变、喜怒无常或易挥发。
+
+- **ephemeral** `adj.` /ɪˈfemərəl/ — 短暂的，转瞬即逝的，朝生暮死的
+  - **义项 1** (`adj.`): 短暂的，转瞬即逝的，朝生暮死的
+    - *Collins*: If you describe something as ephemeral, you mean that it lasts only for a very short time.
+    - *例句*: Internet celebrity is notoriously ephemeral, with viral figures often fading from public memory within weeks.（网红名气素以转瞬即逝著称，爆红人物往往在几周内便淡出公众记忆。）
+    - *搭配*: ephemeral fame 昙花一现的名声；ephemeral beauty 短暂的美丽；ephemeral fashion trends 转瞬即逝的时尚潮流
+- **evanescent** `adj.` /ˌevəˈnesnt/ — 逐渐消散的，很快消失的
+  - **义项 1** (`adj.`): 逐渐消散的，很快消失的
+    - *Collins*: Something that is evanescent soon disappears or fades away from sight or memory.
+    - *例句*: The painter sought to capture the evanescent shimmer of dawn mist rising over the valley.（画家力图捕捉山谷上升起的晨雾那转瞬消散的微光。）
+    - *搭配*: evanescent mist 迅速消散的薄雾；evanescent memories 渐逝的记忆；evanescent joy 短暂的欢愉
+- **transitory** `adj.` /ˈtrænzətri/ — 暂时的，过渡性的，非永久的
+  - **义项 1** (`adj.`): 暂时的，过渡性的，非永久的
+    - *Collins*: If you describe a situation, feeling, or state as transitory, you mean that it lasts only for a limited period of time and is not permanent.
+    - *例句*: Economists debated whether the post-pandemic surge in inflation was merely transitory or a sign of structural change.（经济学家们争论疫情后的通胀飙升究竟只是暂时的过渡现象，还是结构性变化的信号。）
+    - *搭配*: a transitory phase 过渡阶段；transitory inflation 暂时性通胀；the transitory nature of power 权力的无常
+- **volatile** `adj.` /ˈvɒlətaɪl/ — 动荡不定的；喜怒无常的；[化] 易挥发的
+  - **义项 1** (`adj.`): 动荡不定的，剧烈波动的（局势、市场、价格）
+    - *Collins*: A situation or market that is volatile is likely to change suddenly and unexpectedly, often becoming worse.
+    - *例句*: Geopolitical tensions have rendered global energy markets exceptionally volatile over the past quarter.（过去一个季度，地缘政治紧张局势导致全球能源市场异常动荡。）
+    - *搭配*: volatile markets 动荡的市场；a volatile political climate 不稳定的政治局势；volatile commodity prices 剧烈波动的大宗商品价格
+  - **义项 2** (`adj.`): 喜怒无常的，易怒的（性格、情绪）
+    - *Collins*: Someone who is volatile changes their mood very suddenly and easily becomes angry or upset.
+    - *例句*: Working under such a volatile director required constant tact and emotional resilience.（在这样一位喜怒无常的导演手下工作，需要时刻保持圆融与情绪韧性。）
+    - *搭配*: a volatile temper 暴躁易变的脾气；a volatile personality 反复无常的性格
+  - **义项 3** (`adj.`): [化] 易挥发的（液体、化合物）
+    - *Collins*: In chemistry, a volatile substance is a liquid or solid that changes easily into a gas at ordinary temperatures.
+    - *例句*: Volatile organic compounds emitted by certain paints can degrade indoor air quality.（某些油漆释放的挥发性有机化合物会降低室内空气质量。）
+    - *搭配*: volatile organic compounds 挥发性有机化合物；volatile liquids 易挥发液体
+
+**随堂辨析例题（G44）**
+
+- **1.** Investors grew increasingly cautious as currency exchange rates remained ________ ahead of the central bank's rate decision. (A. ephemeral / B. evanescent / C. transitory / D. volatile)
+  - **答案**：D｜**解析**：volatile 形容金融市场、汇率、局势等“剧烈波动的、动荡不定的”；其余三词均侧重存在时间短暂，不含剧烈波动之意。
+- **2.** Policy advisers reassured the public that the supply-chain bottleneck was a ________ disruption that would ease by autumn. (A. transitory / B. volatile / C. evanescent / D. ephemeral)
+  - **答案**：A｜**解析**：transitory 强调“暂时的、过渡性的”，常用于经济、政策语境中表示非永久性的阶段或现象；evanescent 偏文学描写，ephemeral 强调极短暂。
+- **3.** Unlike classical architecture built to endure for centuries, most digital memes are ________ cultural artefacts forgotten within days. (A. volatile / B. ephemeral / C. transitory / D. evanescent)
+  - **答案**：B｜**解析**：ephemeral 意为“转瞬即逝的、生命周期极短的”，与 endure for centuries 构成鲜明反义对照，常用于修饰潮流、文化现象或名声。
+
+#### G45 · equivocal / cryptic / enigmatic / esoteric
+> **辨析总纲**：四词均表“难懂或含义不明”：equivocal 指模棱两可、刻意含糊其辞；cryptic 指言语或信息简短隐晦、需破译；enigmatic 强调神秘莫测、如谜一般令人费解；esoteric 指内容过于深奥专业，仅少数内行能懂。
+
+- **equivocal** `adj.` /ɪˈkwɪvəkl/ — 模棱两可的，含糊其辞的；结果不明的
+  - **义项 1** (`adj.`): 模棱两可的，含糊其辞的（常指有意回避明确表态）
+    - *Collins*: If you describe someone's answer or attitude as equivocal, you mean that it is deliberately vague or open to more than one interpretation.
+    - *例句*: The spokesperson offered an equivocal response when pressed on whether layoffs were imminent.（当被追问是否即将裁员时，发言人给出了模棱两可的答复。）
+    - *搭配*: an equivocal answer 模棱两可的回答；an equivocal stance 含糊的立场；equivocal wording 歧义措辞
+  - **义项 2** (`adj.`): 结果不明的，令人怀疑的（证据、疗效等）
+    - *Collins*: If evidence or results are equivocal, they are uncertain and do not clearly prove one thing or another.
+    - *例句*: Clinical trials produced equivocal results, prompting researchers to call for a larger follow-up study.（临床试验结果尚不明确，促使研究人员呼吁开展更大规模的后续研究。）
+    - *搭配*: equivocal evidence 不确定的证据；equivocal findings 尚无定论的发现
+- **cryptic** `adj.` /ˈkrɪptɪk/ — 隐晦的，含义模糊的，神秘莫测的
+  - **义项 1** (`adj.`): 隐晦的，含义模糊的，神秘莫测的
+    - *Collins*: A cryptic remark, message, or clue contains a hidden meaning that is difficult to understand without special insight.
+    - *例句*: He left behind a cryptic note on his desk that baffled both his family and the investigators.（他在桌上留下了一张隐晦的字条，让家人和调查人员都困惑不解。）
+    - *搭配*: a cryptic message 隐晦的信息；a cryptic remark 含义隐晦的话；a cryptic crossword 隐喻纵横字谜
+- **enigmatic** `adj.` /ˌenɪɡˈmætɪk/ — 神秘的，费解的，谜一般的
+  - **义项 1** (`adj.`): 神秘的，费解的，谜一般的
+    - *Collins*: Someone or something that is enigmatic is mysterious and difficult to understand or explain.
+    - *例句*: Art historians have spent centuries interpreting the enigmatic smile of Leonardo da Vinci's Mona Lisa.（艺术史学家数百年来一直在解读达·芬奇《蒙娜丽莎》那谜一般的微笑。）
+    - *搭配*: an enigmatic smile 神秘的微笑；an enigmatic figure 难以捉摸的人物；an enigmatic silence 令人费解的沉默
+- **esoteric** `adj.` /ˌesəˈterɪk/ — 深奥难懂的，仅少数内行能懂的，小众的
+  - **义项 1** (`adj.`): 深奥难懂的，仅少数内行能懂的，小众的
+    - *Collins*: If you describe a subject, theory, or language as esoteric, you mean it is known or understood by only a small number of people with specialized knowledge.
+    - *例句*: The lecture was filled with esoteric philosophical jargon that left most undergraduates bewildered.（这场讲座充斥着深奥的哲学行话，令大多数本科生一头雾水。）
+    - *搭配*: esoteric knowledge 深奥冷门的知识；esoteric jargon 晦涩的行话；esoteric academic debates 小众学术争论
+
+**随堂辨析例题（G45）**
+
+- **1.** The monograph's ________ terminology made it virtually impenetrable to anyone outside the narrow subfield of quantum topology. (A. equivocal / B. cryptic / C. enigmatic / D. esoteric)
+  - **答案**：D｜**解析**：esoteric 强调内容深奥专业、仅极少数内行能懂，与题干中 outside the narrow subfield 完美对应。
+- **2.** Eager not to alienate either faction of voters, the candidate gave a carefully ________ reply to the question on tax reform. (A. esoteric / B. equivocal / C. enigmatic / D. cryptic)
+  - **答案**：B｜**解析**：equivocal 指“模棱两可的、含糊其辞的”，常带有刻意两头讨好、回避明确表态的语用色彩。
+- **3.** Before vanishing without a trace, the informant sent a ________ three-word text that took intelligence analysts days to decipher. (A. cryptic / B. esoteric / C. equivocal / D. enigmatic)
+  - **答案**：A｜**解析**：cryptic 专指简短、隐晦、藏有暗语而需要破译（decipher）的信息或话语；enigmatic 更常形容人物、微笑或现象的神秘感。
+
+#### G46 · exacerbate / intensify / escalate / compound
+> **辨析总纲**：四词均含“加剧、加重”之意：exacerbate 专指使负面问题或矛盾恶化；intensify 中性地指程度、情感或行动增强；escalate 强调冲突逐步升级或价格迅速攀升；compound 侧重在原有困难上雪上加霜，还可指合成或化合物。
+
+- **exacerbate** `v.` /ɪɡˈzæsəbeɪt/ — 使恶化，使加剧，使加重（负面问题、病痛等）
+  - **义项 1** (`v.`): 使恶化，使加剧，使加重（负面问题、病痛等）
+    - *Collins*: If something exacerbates a problem or bad situation, it makes it even worse.
+    - *例句*: Unregulated urban sprawl has exacerbated traffic congestion and air pollution across the metropolitan area.（无序的城市扩张加剧了整个大都市区的交通拥堵和空气污染。）
+    - *搭配*: exacerbate tensions 加剧紧张局势；exacerbate inequalities 扩大不平等；exacerbate symptoms 加重症状
+- **intensify** `v.` /ɪnˈtensɪfaɪ/ — （使）增强，（使）加剧，加强
+  - **义项 1** (`v.`): （使）增强，（使）加剧，加强
+    - *Collins*: If you intensify something, or if it intensifies, it becomes greater in strength, amount, or degree.
+    - *例句*: Search teams decided to intensify their efforts before the approaching blizzard cut off visibility.（在暴风雪逼近导致能见度骤降之前，搜救队决定加大搜寻力度。）
+    - *搭配*: intensify efforts 加大力度；intensify competition 加剧竞争；intensify scrutiny 加强审查
+- **escalate** `v.` /ˈeskəleɪt/ — （使）逐步升级；（使）迅速上涨
+  - **义项 1** (`v.`): （冲突、争端、暴力等）逐步升级，恶化
+    - *Collins*: If a conflict or bad situation escalates, or if someone escalates it, it becomes much more serious or intense.
+    - *例句*: Diplomatic mediators intervened swiftly to prevent the border skirmish from escalating into a full-scale war.（外交调停人员迅速介入，防止边境小规模冲突升级为全面战争。）
+    - *搭配*: escalate into a crisis 升级为危机；escalate a conflict 使冲突升级；escalating violence 不断升级的暴力
+  - **义项 2** (`v.`): （价格、成本、数字等）迅速上涨，攀升
+    - *Collins*: If costs, prices, or numbers escalate, they increase rapidly and to a very high level.
+    - *例句*: Construction costs escalated sharply after tariffs drove up the price of imported steel.（关税推高进口钢材价格后，建筑成本急剧攀升。）
+    - *搭配*: escalating costs 不断攀升的成本；escalate rapidly 迅速上涨
+- **compound** `v. / n.` /kəmˈpaʊnd/ (v.); /ˈkɒmpaʊnd/ (n.) — v. 使加重，雪上加霜；混合，合成；n. 化合物；大院
+  - **义项 1** (`v.`): 使加重，使恶化（在已有问题上叠加新困难）
+    - *Collins*: To compound a problem, difficulty, or mistake means to make it worse by adding another bad thing to it.
+    - *例句*: The company's initial accounting error was compounded by its subsequent attempt to conceal the discrepancy.（该公司最初的会计失误因随后试图隐瞒差额而雪上加霜。）
+    - *搭配*: compound a problem 使问题雪上加霜；compound an error 错上加错；compound the difficulty 加重困难
+  - **义项 2** (`v.`): 混合，合成（成分、药物等）；[金] 按复利计算
+    - *Collins*: If you compound substances or elements, you combine them to form a mixture or a new whole.
+    - *例句*: Pharmacists once had to compound most ointments and tinctures by hand according to each prescription.（药剂师过去必须根据每张处方手工调配大多数药膏和酊剂。）
+    - *搭配*: compound a medicine 调配药物；compound interest 复利
+  - **义项 3** (`n.`): 化合物；复合物；有围墙的建筑群/大院
+    - *Collins*: A compound is a substance made of two or more elements chemically combined, or an enclosed area containing a group of buildings.
+    - *例句*: Water is a simple chemical compound composed of hydrogen and oxygen atoms.（水是由氢原子和氧原子组成的简单化合物。）
+    - *搭配*: chemical compound 化合物；diplomatic compound 外交使馆大院
+
+**随堂辨析例题（G46）**
+
+- **1.** What began as a minor dispute over overtime pay quickly ________ into a nationwide strike that paralysed rail transport. (A. exacerbated / B. escalated / C. compounded / D. intensified)
+  - **答案**：B｜**解析**：escalate into 为高频固定搭配，意为“（冲突、争端等）逐步升级为……”，且此处作不及物动词使用。
+- **2.** The relief agency's logistical challenges were further ________ by the collapse of the sole bridge linking the valley to the port. (A. escalated / B. intensified / C. compounded / D. exacerbated)
+  - **答案**：C｜**解析**：compound 强调在已有困难之上再叠加另一重打击（雪上加霜），被动结构 be compounded by 为专四阅读与完形高频搭配。
+- **3.** Prolonged exposure to fine particulate matter can seriously ________ pre-existing respiratory conditions such as asthma. (A. exacerbate / B. escalate / C. intensify / D. compound)
+  - **答案**：A｜**解析**：exacerbate 专用于使疾病、症状、社会矛盾等负面状况“恶化、加重”，exacerbate respiratory conditions 为地道医学及新闻搭配。
+
+#### G47 · exonerate / absolve / acquit / vindicate
+> **辨析总纲**：四词均含“免罪、证明清白”之意：exonerate 指正式宣告某人无罪责或洗脱嫌疑；absolve 侧重从道德、宗教或责任上赦免；acquit 专指法庭宣判无罪（反身用法表“表现”）；vindicate 侧重经事后证据证明某人清白或主张正确。
+
+- **exonerate** `v.` /ɪɡˈzɒnəreɪt/ — 宣布……无罪，洗脱……的罪责；免除（义务）
+  - **义项 1** (`v.`): 正式宣布……无罪，洗脱……的嫌疑或指责（常与 from/of 连用）
+    - *Collins*: If a court, report, or new evidence exonerates someone, it officially states or proves that they are not responsible for something wrong.
+    - *例句*: Newly analysed DNA evidence finally exonerated the prisoner after fifteen years of wrongful incarceration.（最新分析的DNA证据最终洗清了这名囚犯的冤屈，此前他已被错误监禁了十五年。）
+    - *搭配*: exonerate sb from blame 洗脱某人的罪责；exonerate the accused 证明被告清白；DNA exoneration DNA平反
+  - **义项 2** (`v.`): [正式] 免除（责任、义务）
+    - *Collins*: In formal usage, to exonerate someone from a duty or obligation means to release them from having to carry it out.
+    - *例句*: The force majeure clause exonerates the supplier from liability in the event of a natural disaster.（不可抗力条款免除了供应商在发生自然灾害时的法律责任。）
+    - *搭配*: exonerate sb from liability 免除某人的责任；exonerate from an obligation 免除义务
+- **absolve** `v.` /əbˈzɒlv/ — 宣告……无责，免除（责任、罪责）；[宗教] 赦免
+  - **义项 1** (`v.`): 免除（责任、义务、罪责），宣告无过失（常与 from/of 连用）
+    - *Collins*: If a report, authority, or circumstance absolves someone from blame or responsibility, it states formally that they are not guilty or not required to act.
+    - *例句*: Following orders does not absolve an officer from moral responsibility for unlawful conduct.（服从命令并不能免除一名官员对违法行为应负的道德责任。）
+    - *搭配*: absolve sb from responsibility 免除某人的责任；absolve sb of blame 宣告某人无过失；absolve from a promise 解除诺言
+  - **义项 2** (`v.`): [宗教] 赦免（罪过）
+    - *Collins*: In the Christian church, when a priest absolves someone, they formally declare that God has forgiven that person's sins.
+    - *例句*: After hearing the penitent's confession, the priest absolved him of his sins.（听完忏悔者的告解后，神父赦免了他的罪过。）
+    - *搭配*: absolve sb of their sins 赦免某人的罪过；grant absolution 予以赦免
+- **acquit** `v.` /əˈkwɪt/ — [法] 宣判……无罪；[反身] 表现
+  - **义项 1** (`v.`): [法律] 宣判……无罪（常与 of 连用）
+    - *Collins*: If a jury or judge acquits someone, they make an official decision in court that the person is not guilty of a crime.
+    - *例句*: After three days of deliberation, the jury acquitted the defendant of all fraud charges.（经过三天合议，陪审团宣判被告的所有欺诈指控均不成立。）
+    - *搭配*: acquit sb of a charge 宣判某人某项指控无罪；acquit the defendant 宣判被告无罪；be acquitted on appeal 上诉获判无罪
+  - **义项 2** (`v.`): [反身] 表现（acquit oneself well/admirably 表现出色）
+    - *Collins*: If you acquit yourself well or badly in a difficult situation, you perform well or badly.
+    - *例句*: Despite her lack of international experience, the young diplomat acquitted herself admirably at the summit.（尽管缺乏国际经验，这位年轻的外交官在峰会上表现得十分出色。）
+    - *搭配*: acquit oneself well 表现良好；acquit oneself with honour 表现得体而光荣
+- **vindicate** `v.` /ˈvɪndɪkeɪt/ — 证明……正确/有理；为……洗刷冤屈
+  - **义项 1** (`v.`): 证实……正确、明智或有理（常经事后结果证明）
+    - *Collins*: If later events or evidence vindicate a decision, claim, or person, they prove that it was right or reasonable after earlier doubts.
+    - *例句*: The subsequent market crash completely vindicated the analyst's earlier warnings about speculative bubbles.（随后的市场崩盘彻底证实了这位分析师此前关于投机泡沫的警告是正确的。）
+    - *搭配*: vindicate a decision 证明决定正确；vindicate sb's claim 证实某人的主张；feel vindicated 感到自己终于得到证实
+  - **义项 2** (`v.`): 为……洗刷冤屈，证明……清白
+    - *Collins*: If a person or their reputation is vindicated, it is proved that they are innocent of blame or criticism.
+    - *例句*: The independent audit vindicated the charity's treasurer, who had been falsely accused of embezzlement.（独立审计为该慈善机构的财务主管洗刷了冤屈，他此前曾被诬告挪用公款。）
+    - *搭配*: vindicate sb's reputation 为某人恢复名誉；vindicate one's honour 维护清白
+
+**随堂辨析例题（G47）**
+
+- **1.** The jury found the prosecution's circumstantial evidence unconvincing and unanimously ________ the suspect of conspiracy. (A. absolved / B. vindicated / C. acquitted / D. exonerated)
+  - **答案**：C｜**解析**：acquit sb of sth 专指法庭或陪审团在司法程序中“宣判某人某项罪名无罪”，与题干中的 jury、prosecution 构成典型司法语境。
+- **2.** Years after being ridiculed by her peers, the astronomer felt wholly ________ when telescope images confirmed her controversial hypothesis. (A. acquitted / B. vindicated / C. absolved / D. exonerated)
+  - **答案**：B｜**解析**：vindicate 强调事后出现的新证据或结果“证明某人的观点、决定或做法原本就是正确的”，feel vindicated 为地道高频搭配。
+- **3.** Delegating the technical audit to an external firm does not ________ the board of directors from its fiduciary duty. (A. absolve / B. acquit / C. vindicate / D. exonerate)
+  - **答案**：A｜**解析**：absolve sb from duty/responsibility 意为“免除某人的职责或责任”，常用于道德、管理或法律责任语境；acquit 仅指法庭宣判无罪，vindicate 指证明正确。
+
+#### G48 · gregarious / convivial / affable / amiable
+> **辨析总纲**：四词均形容人“友善或好交际”：gregarious 强调天性爱交际、喜群居（也可指动物群居）；convivial 侧重聚会氛围欢快融洽或人热情好客；affable 指和蔼可亲、平易近人、易于交谈；amiable 侧重性情温和、讨人喜欢。
+
+- **gregarious** `adj.` /ɡrɪˈɡeəriəs/ — 爱交际的，合群的；[生物] 群居的
+  - **义项 1** (`adj.`): 爱交际的，合群的，喜欢与人相处的
+    - *Collins*: Someone who is gregarious enjoys being with other people and likes socializing in groups.
+    - *例句*: Though naturally gregarious, she cherished a quiet hour of solitary reading every morning.（尽管她天性爱交际，但每天清晨她都很珍惜独自安静阅读的一小时。）
+    - *搭配*: a gregarious personality 合群的性格；gregarious by nature 天性爱交际；a gregarious host 热情合群的主人
+  - **义项 2** (`adj.`): [生物] 群居的，成群活动的
+    - *Collins*: In biology, gregarious animals live in groups or flocks rather than alone.
+    - *例句*: Elephants are highly gregarious mammals that maintain complex matriarchal family structures.（大象是高度群居的哺乳动物，维系着复杂的母系家族结构。）
+    - *搭配*: gregarious species 群居物种；gregarious birds 群居鸟类
+- **convivial** `adj.` /kənˈvɪviəl/ — 欢快的，融洽的，热情好客的（常指聚会氛围）
+  - **义项 1** (`adj.`): 欢快的，融洽的，热情好客的（常指聚会氛围）
+    - *Collins*: Convivial people or occasions are cheerful, friendly, and enjoyable, especially when eating and drinking together.
+    - *例句*: The conference concluded with a convivial banquet where scholars from rival institutions exchanged stories over wine.（会议在一场欢快融洽的晚宴中落幕，来自竞争院校的学者们把酒言欢。）
+    - *搭配*: a convivial atmosphere 欢快融洽的氛围；convivial company 愉快的同伴；a convivial evening 尽兴的夜晚
+- **affable** `adj.` /ˈæfəbl/ — 和蔼可亲的，平易近人的，易于交谈的
+  - **义项 1** (`adj.`): 和蔼可亲的，平易近人的，易于交谈的
+    - *Collins*: Someone who is affable is pleasant, friendly, and easy to talk to, especially someone in a position of authority.
+    - *例句*: Despite his formidable reputation as a scholar, the dean proved remarkably affable during our informal chat.（尽管这位院长作为学者声名显赫，但在我们的非正式交谈中，他显得格外平易近人。）
+    - *搭配*: an affable manner 和蔼可亲的态度；an affable smile 亲切的微笑；affable and approachable 平易近人
+- **amiable** `adj.` /ˈeɪmiəbl/ — 和蔼的，亲切的，友善的
+  - **义项 1** (`adj.`): 和蔼的，亲切的，友善的
+    - *Collins*: Someone who is amiable is friendly, pleasant, and easy to like.
+    - *例句*: Her amiable disposition quickly defused the tension among the newly assembled committee members.（她温和友善的性情很快化解了新组建的委员会成员之间的紧张气氛。）
+    - *搭配*: an amiable disposition 温和的性情；amiable conversation 融洽的交谈；an amiable colleague 友善的同事
+
+**随堂辨析例题（G48）**
+
+- **1.** Unlike solitary predators such as tigers, wolves are ________ animals that hunt and raise their young in coordinated packs. (A. affable / B. convivial / C. gregarious / D. amiable)
+  - **答案**：C｜**解析**：gregarious 既可形容人“爱交际的”，又可在生物学语境中表示动物“群居的”，与 solitary（独居的）构成直接反义。
+- **2.** The historic tavern is prized not for its gourmet menu, but for the warm, ________ atmosphere that keeps regulars lingering past midnight. (A. convivial / B. gregarious / C. affable / D. amiable)
+  - **答案**：A｜**解析**：convivial 专指聚会、宴饮或社交场合中“欢快融洽的、热闹友善的”氛围（convivial atmosphere），最为贴合酒馆语境。
+- **3.** Students who dreaded meeting the stern-looking provost were relieved to find him genuinely ________ and eager to hear their concerns. (A. gregarious / B. convivial / C. affable / D. amiable)
+  - **答案**：C｜**解析**：affable 特别常用于形容位高权重或原本令人敬畏的人“平易近人、和蔼可亲、易于交谈”，与 stern-looking 形成鲜明反差。
+
+#### G49 · immutable / irrevocable / indelible / intractable
+> **辨析总纲**：四词均带否定前缀并表“难以改变或消除”：immutable 指客观规律或本质永恒不变；irrevocable 指决定、合同或损失不可撤销、无法挽回；indelible 指印记、记忆或墨迹难以磨灭；intractable 指问题棘手难解或人倔强难管。
+
+- **immutable** `adj.` /ɪˈmjuːtəbl/ — 不可改变的，永恒不变的
+  - **义项 1** (`adj.`): 不可改变的，永恒不变的
+    - *Collins*: Something that is immutable will never change or cannot be changed.
+    - *例句*: Cultural norms are rarely immutable; they evolve continuously in response to economic and technological shifts.（文化规范很少是一成不变的，它们会随着经济和技术的变迁而不断演变。）
+    - *搭配*: immutable laws of nature 永恒不变的自然法则；an immutable truth 颠扑不破的真理；immutable facts 不可更改的事实
+- **irrevocable** `adj.` /ɪˈrevəkəbl/ — 不可撤销的，不可挽回的，无法更改的
+  - **义项 1** (`adj.`): 不可撤销的，不可挽回的，无法更改的
+    - *Collins*: If a decision, action, or change is irrevocable, it cannot be changed, cancelled, or reversed.
+    - *例句*: Once the resignation letter was formally submitted to the board, the decision became irrevocable.（辞职信一旦正式提交给董事会，这一决定便不可撤销。）
+    - *搭配*: an irrevocable decision 不可撤销的决定；irrevocable damage 不可挽回的损害；an irrevocable letter of credit 不可撤销信用证
+- **indelible** `adj.` /ɪnˈdeləbl/ — 难以磨灭的（印象、记忆）；擦不掉的（墨迹）
+  - **义项 1** (`adj.`): （印象、记忆、影响等）难以磨灭的，铭刻在心的
+    - *Collins*: An indelible memory, impression, or mark is impossible to forget or remove.
+    - *例句*: Witnessing the aftermath of the earthquake left an indelible impression on the young photojournalist.（目睹地震后的景象给这位年轻的新闻摄影记者留下了难以磨灭的印象。）
+    - *搭配*: leave an indelible impression 留下难以磨灭的印象；an indelible mark 不可磨灭的印记；indelible memories 永生难忘的记忆
+  - **义项 2** (`adj.`): 擦不掉的，洗不掉的（墨水、污渍）
+    - *Collins*: Indelible ink or a stain cannot be washed away or removed.
+    - *例句*: Electoral officials marked each voter's thumb with indelible ink to prevent multiple voting.（选举官员在每位选民的大拇指上涂上擦不掉的墨水，以防重复投票。）
+    - *搭配*: indelible ink 不褪色墨水；an indelible stain 洗不掉的污渍
+- **intractable** `adj.` /ɪnˈtræktəbl/ — 棘手的，难以解决的；倔强的，难以管教的
+  - **义项 1** (`adj.`): （问题、疾病、冲突等）棘手的，顽固难解的
+    - *Collins*: An intractable problem or situation is extremely difficult to deal with or solve.
+    - *例句*: Decades of diplomatic summits have failed to resolve the region's most intractable territorial dispute.（数十年的外交峰会未能解决该地区最棘手的领土争端。）
+    - *搭配*: an intractable problem 棘手的问题；an intractable conflict 久拖难决的冲突；intractable pain 顽固性疼痛
+  - **义项 2** (`adj.`): （人、性格）倔强的，固执的，难以管教的
+    - *Collins*: An intractable person is stubborn and very difficult to control or persuade.
+    - *例句*: Even the most seasoned mediator struggled to reason with such an intractable negotiator.（即便是经验最丰富的调解人，也难以与如此固执的谈判代表讲道理。）
+    - *搭配*: an intractable opponent 顽固的对手；intractable temper 倔强的脾气
+
+**随堂辨析例题（G49）**
+
+- **1.** The mentor's quiet generosity during my first year abroad left an ________ mark on how I approach teaching today. (A. immutable / B. irrevocable / C. indelible / D. intractable)
+  - **答案**：C｜**解析**：leave an indelible mark/impression 为固定高频搭配，意为“留下难以磨灭的印记/印象”。
+- **2.** Urban poverty has proved an extraordinarily ________ problem, defying decades of piecemeal policy interventions. (A. intractable / B. indelible / C. irrevocable / D. immutable)
+  - **答案**：A｜**解析**：intractable 意为“棘手的、难以解决的”，常修饰 problem、conflict、disease 等，与 defying policy interventions 契合。
+- **3.** Before signing the waiver, clients are reminded that relinquishing their claim to future royalties is a legally ________ step. (A. indelible / B. intractable / C. immutable / D. irrevocable)
+  - **答案**：D｜**解析**：irrevocable 指决定、弃权或法律行为“不可撤销的、不可逆转的”；immutable 侧重自然法则或本质永恒不变，不用于人为签署的放弃声明。
+
+#### G50 · ubiquitous / pervasive / prevalent / rampant
+> **辨析总纲**：四词均表“普遍存在、到处都是”：ubiquitous 强调无处不在、随处可见；pervasive 侧重影响、氛围或气味渗透弥漫到各个角落；prevalent 中性客观地指在某时期或地区流行、占主导；rampant 带强烈贬义，指恶习、犯罪、通胀等猖獗失控。
+
+- **ubiquitous** `adj.` /juːˈbɪkwɪtəs/ — 无处不在的，随处可见的
+  - **义项 1** (`adj.`): 无处不在的，随处可见的
+    - *Collins*: If you describe something or someone as ubiquitous, you mean that they seem to be everywhere at the same time.
+    - *例句*: Contactless payment terminals have become virtually ubiquitous in cafés, markets, and transit stations.（非接触式支付终端在咖啡馆、集市和交通枢纽几乎已无处不在。）
+    - *搭配*: become ubiquitous 变得无处不在；ubiquitous surveillance 无处不在的监控；ubiquitous smartphones 随处可见的智能手机
+- **pervasive** `adj.` /pəˈveɪsɪv/ — 遍布的，弥漫的，无孔不入的
+  - **义项 1** (`adj.`): 遍布的，弥漫的，无孔不入的
+    - *Collins*: Something that is pervasive is present or felt throughout a place, system, or society.
+    - *例句*: A pervasive sense of cynicism toward traditional media was evident across every demographic surveyed.（在受访的各个群体中，对传统媒体弥漫着一种普遍的怀疑情绪。）
+    - *搭配*: a pervasive influence 无处不在的影响；a pervasive sense of unease 弥漫的不安感；pervasive bias 根深蒂固且普遍存在的偏见
+- **prevalent** `adj.` /ˈprevələnt/ — 流行的，普遍的，盛行的
+  - **义项 1** (`adj.`): 流行的，普遍的，盛行的
+    - *Collins*: A condition, practice, or belief that is prevalent is very common in a particular place or at a particular time.
+    - *例句*: Seasonal allergies are particularly prevalent in spring when pollen counts peak.（春季花粉浓度达到峰值时，季节性过敏尤为普遍。）
+    - *搭配*: be prevalent among 在……中很普遍；the prevalent view 主流观点；prevalent diseases 常见病
+- **rampant** `adj.` /ˈræmpənt/ — 猖獗的，泛滥成灾的，失控的；（植物）疯长的
+  - **义项 1** (`adj.`): （犯罪、腐败、通胀、疾病等）猖獗的，泛滥成灾的，不受控制的
+    - *Collins*: If you describe something bad, such as crime, corruption, or inflation, as rampant, you mean that it is very common and increasing in an uncontrolled way.
+    - *例句*: Without effective regulatory oversight, speculative fraud ran rampant throughout the fledgling sector.（由于缺乏有效监管，投机欺诈在这个新兴行业中猖獗泛滥。）
+    - *搭配*: run rampant 猖獗，泛滥成灾；rampant inflation 恶性通胀；rampant corruption 腐败横行
+  - **义项 2** (`adj.`): （植物）疯长的，茂盛蔓延的
+    - *Collins*: Plants or weeds that are rampant grow quickly and thickly in a way that is difficult to control.
+    - *例句*: Abandoned for years, the courtyard was soon overrun by rampant ivy and wild brambles.（荒废多年后，这座庭院很快便长满了疯长的常春藤和野生荆棘。）
+    - *搭配*: rampant weeds 疯长的杂草；rampant growth 肆意蔓延生长
+
+**随堂辨析例题（G50）**
+
+- **1.** Unchecked monetary expansion fuelled ________ inflation, eroding the purchasing power of ordinary households within months. (A. ubiquitous / B. prevalent / C. rampant / D. pervasive)
+  - **答案**：C｜**解析**：rampant 带强烈贬义，专用于形容通胀、腐败、犯罪等“猖獗的、失控泛滥的”，rampant inflation 为高频固定搭配。
+- **2.** Coffee chains have become so ________ along urban high streets that independent cafés struggle to secure affordable storefronts. (A. rampant / B. ubiquitous / C. pervasive / D. prevalent)
+  - **答案**：B｜**解析**：ubiquitous 意为“无处不在的、随处可见的”，最常用于描述具体事物（如连锁店、摄像头、手机）在空间上到处都是。
+- **3.** Sociologists noted a ________ anxiety about job automation that permeated not only factories but also white-collar professions. (A. pervasive / B. ubiquitous / C. prevalent / D. rampant)
+  - **答案**：A｜**解析**：pervasive 强调情绪、氛围或影响“弥漫、渗透到各个角落”，与题干中的 permeated（渗透）形成精准语义呼应。
 
 ## 随堂自测（60题）
 
