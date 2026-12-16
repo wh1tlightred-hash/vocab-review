@@ -24,10 +24,10 @@ def build(rows):
         assert all(k in r for k in REQUIRED), r
         assert re.fullmatch(r"[a-z0-9-]+", r["id"])
         assert r["title"] == reference["title"] and r["pdf"] == reference["lesson"] and r["drill"] == reference["drill"], r
-        assert 3 <= len(r["points"]) <= 8 and all(isinstance(x,str) and x.strip() for x in r["tags"] + [r["focus"]])
+        assert 8 <= len(r["points"]) <= 30 and all(isinstance(x,str) and x.strip() for x in r["tags"] + [r["focus"]])
         assert r["practice"] and set(r["practice"]) <= legit_topics and len(set(r["practice"])) == len(r["practice"])
         for point in r["points"]:
-            assert all(isinstance(point.get(k),str) and point[k].strip() for k in KEYS), point
+            assert all(isinstance(point.get(k),str) and point[k].strip() for k in KEYS if k != "trap") and isinstance(point.get("trap"),str), point
             k = re.sub(r"\W+", " ", point["example"].casefold()).strip()
             assert k not in examples, point
             examples.add(k)

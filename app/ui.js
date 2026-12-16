@@ -235,27 +235,46 @@ function finish() {
 }
 
 
-const normalizeNote = value => String(value ?? '').normalize('NFKC').toLowerCase().trim();
+const normalizeNote = value => String(value ?? '').normalize('NFKC').toLowerCase()
+  .replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();
+const noteText = p => normalizeNote(Object.values(p).join(' '));
 function updateKnowledge() {
-  const words = normalizeNote(knowledgeQuery).split(/\s+/).filter(Boolean);
-  const pageNo = Number(/^(?:pdf\s*)?(\d+)(?:\s*页)?$/.exec(normalizeNote(knowledgeQuery))?.[1]);
+  const query = normalizeNote(knowledgeQuery);
+  const words = query.split(' ').filter(Boolean);
+  const pageNo = Number(/^(?:pdf\s*)?(\d+)(?:\s*页)?$/.exec(query)?.[1]);
   const exact = pageNo ? knowledge.filter(ch=>+ch.pdf===pageNo||+ch.drill===pageNo) : [];
+  const hits = p => words.length && words.every(word=>noteText(p).includes(word));
+  const cueHit = p => query.length>1 && normalizeNote(p.cue).includes(query);
+  const exactForms = !pageNo && words.length && knowledge.some(ch=>ch.points.some(cueHit));
   const found = exact.length ? exact : knowledge.filter((ch,i) => {
     if (pageNo) return +ch.pdf<=pageNo && pageNo < +(knowledge[i+1]?.pdf ?? book.vocab[0]?.first ?? 104);
-    const searchable = normalizeNote([ch.title,ch.focus,...ch.tags,...ch.points.flatMap(Object.values)].join(' '));
-    return words.every(word=>searchable.includes(word));
+    if (exactForms) return ch.points.some(cueHit);
+    const chapterLabel = normalizeNote([ch.title,ch.focus,...ch.tags].join(' '));
+    return words.every(word=>chapterLabel.includes(word)) || ch.points.some(hits);
   });
-  $('#knowledge-count').textContent = knowledgeQuery.trim() ? `找到 ${found.length} 个专题` : `全部 ${knowledge.length} 个专题`;
-  $('#knowledge-results').innerHTML = found.length ? found.map(ch=>knowledgeCard(ch, ch.id===knowledgeFocus || !!words.length && found.length===1)).join('')
-    : `<p class="card empty">${knowledge.length?'没有找到这个专题。试试「非谓语」、英文结构或页码。':'知识库暂时不可用。'} ${link('train/index','查资料页码')}</p>`;
+  $('#knowledge-count').textContent = knowledgeQuery.trim()
+    ? `找到 ${found.length} 个专题`
+    : `全部 ${knowledge.length} 个专题 · ${knowledge.reduce((n,ch)=>n+ch.points.length,0)} 条考点与用法`;
+  $('#knowledge-results').innerHTML = found.length ? found.map(ch=>{
+    const matching = words.length && !pageNo ? ch.points.filter(exactForms ? cueHit : hits) : [];
+    const points = matching.length ? [...matching, ...ch.points.filter(p=>!matching.includes(p))] : ch.points;
+    return knowledgeCard(ch,ch.id===knowledgeFocus || !!words.length && found.length===1,points,matching.length);
+  }).join('')
+    : `<p class="card empty">${knowledge.length?'没有找到这个考点。试试「非谓语」、英文结构或页码。':'知识库暂时不可用。'} ${link('train/index','查资料页码')}</p>`;
 }
-function knowledgeCard(ch, open) {
+function knowledgeCard(ch, open, points, matches) {
   const drills = ch.practice.flatMap(id => ['grammar','supplement'].map(pool => {
     const n = [...deck.values()].filter(q=>q.pool===pool && q.topicId===id).length;
     if(!n || !topics.has(id)) return '';
     return link(`train/${pool}/${encodeURIComponent(id)}`,
       `${esc(topics.get(id).title)} · ${pool==='grammar'?'练习':'补练'} ${n} 题`);
   })).filter(Boolean);
+  const renderPoint = p => `<div class="point">
+          <h3>${esc(p.cue)}</h3>
+          <p><b>怎么判</b><span>${esc(p.rule)}</span></p>
+          ${p.trap?`<p><b>易混项</b><span>${esc(p.trap)}</span></p>`:''}
+          <p class="point-example"><b>例句</b><span lang="en">${esc(p.example)}</span></p>
+        </div>`;
   return `<details class="card knowledge-card" id="knowledge-${esc(ch.id)}" ${open?'open':''}>
     <summary>
       <div><h2>${esc(ch.title)}</h2><p>${esc(ch.focus)}</p></div>
@@ -263,14 +282,12 @@ function knowledgeCard(ch, open) {
     </summary>
     <div class="knowledge-body">
       <p class="chapter-tags">${ch.tags.map(tag=>`<span>${esc(tag)}</span>`).join('')}</p>
-      <div class="point-list">
-        ${ch.points.map(p=>`<div class="point">
-          <h3>${esc(p.cue)}</h3>
-          <p><b>限时做法</b><span>${esc(p.rule)}</span></p>
-          <p><b>常见坑</b><span>${esc(p.trap)}</span></p>
-          <p class="point-example"><b>例句</b><span lang="en">${esc(p.example)}</span></p>
-        </div>`).join('')}
-      </div>
+      ${matches && matches<points.length ? `<p class="matched-count">先看匹配的 ${matches} 条</p>` : ''}
+      <div class="point-list">${points.slice(0,matches||points.length).map(renderPoint).join('')}</div>
+      ${matches && matches<points.length ? `<details class="more-points">
+        <summary>看本章其余 ${points.length-matches} 条</summary>
+        <div class="point-list">${points.slice(matches).map(renderPoint).join('')}</div>
+      </details>` : ''}
       <div class="chapter-actions">
         <small>原资料：讲解从第 ${esc(ch.pdf)} 页，训练从第 ${esc(ch.drill)} 页开始（PDF 页码）。</small>
         ${drills.length?`<div class="chapter-drills"><b>做本章专项：</b>${drills.join('')}</div>`:'<small>本章没有单列线上题组，可以先按上面的页码做原资料训练。</small>'}
@@ -282,18 +299,17 @@ function knowledgeLibrary() {
   return heading('专四语法知识库','GRAMMAR NOTES')+`
     <div class="knowledge-nav">${link('home','回到首页')} <div>${link('train/grammar','进入语法训练')} ${link('train/index','资料页码索引')}</div></div>
     <section class="card knowledge-intro">
-      <h2>题干先看哪？</h2>
-      <p>先圈题干信号，再用规则排除选项，最后带回原句核对。点开专题就能看做法、易错点和例句，不用先答题。</p>
+      <h2>看考法，不只背规则</h2>
+      <p>按原资料的 16 章整理。每章先看题干里会出现的形式，再对照选项的易混用法和例句；也可以直接搜英文结构。</p>
       <label for="knowledge-query">搜索专题、考点、英文结构或 PDF 页码</label>
-      <input id="knowledge-query" type="search" placeholder="例如 非谓语、hardly、PDF 93" value="${esc(knowledgeQuery)}">
+      <input id="knowledge-query" type="search" placeholder="例如 as much as、非谓语、PDF 93" value="${esc(knowledgeQuery)}">
       <div class="knowledge-pills" role="group" aria-label="快速搜索">
-        ${['非谓语','倒装','反意疑问句','限定词'].map(k=>action('find-knowledge',k,'',k)).join('')}
+        ${['as much as','非谓语','倒装','反意疑问句','限定词'].map(k=>action('find-knowledge',k,'',k)).join('')}
       </div>
     </section>
     <p class="index-summary muted" id="knowledge-count" role="status"></p>
     <div id="knowledge-results"></div>`;
 }
-
 
 function bookIndex() {
   return heading('专四资料页码索引','REFERENCE INDEX')+`
