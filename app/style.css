@@ -168,3 +168,46 @@ details,.mistake .row,.add form{margin-top:16px}
   .reference th,.reference td{padding:8px 4px}
   .index-intro .link{flex-shrink:0}
 }
+/* Grammar notes are separate from scored exercises. */
+.index-toolbar,.knowledge-nav,.knowledge-nav>div,.chapter-drills,.knowledge-pills{
+  display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap
+}
+.knowledge-nav{justify-content:space-between;margin:-15px 0 12px}
+.knowledge-intro p{margin:6px 0 14px;color:var(--muted)}
+.knowledge-intro label{display:block;font-size:13px;font-weight:600;margin-bottom:5px}
+#knowledge-query{width:100%;max-width:640px}
+.knowledge-pills{margin-top:9px;gap:5px 8px}
+.knowledge-pills button{padding:5px 10px;font-size:13px;background:var(--alt);min-height:36px}
+.knowledge-card{padding:0;overflow:hidden;margin-top:10px;scroll-margin-block-start:12px}
+.knowledge-card summary{display:flex;align-items:center;gap:12px;padding:15px 18px;list-style:none;min-height:64px}
+.knowledge-card summary::-webkit-details-marker{display:none}
+.knowledge-card summary:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.knowledge-card summary>div{flex:1}
+.knowledge-card summary h2{color:var(--ink)}
+.knowledge-card summary p{margin:2px 0 0;font-size:13px;font-weight:400;color:var(--muted);white-space:normal}
+.knowledge-card summary svg{width:16px}
+.knowledge-card[open] summary svg{transform:rotate(90deg)}
+.knowledge-card[open] summary{background:var(--soft)}
+.chapter-page{font-size:12px;font-weight:600;color:var(--muted);white-space:nowrap}
+.knowledge-body{padding:14px 18px 16px}
+.chapter-tags{display:flex;gap:5px 8px;flex-wrap:wrap;margin:0 0 12px!important}
+.chapter-tags span{font-size:12px;padding:2px 7px;border-radius:6px;background:var(--alt);color:var(--muted)}
+.point-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.point{padding:12px;background:var(--bg);border:1px solid var(--border);border-radius:12px}
+.point h3{color:var(--accent);margin-bottom:4px}
+.point p{display:grid;grid-template-columns:4em 1fr;gap:4px;margin:6px 0 0;font-size:14px}
+.point p b{font-size:13px;color:var(--muted);padding-top:1px}
+.point .point-example span{font-style:italic}
+.chapter-actions{padding-top:12px}
+.chapter-drills{font-size:13px;margin-top:5px}
+.chapter-drills .link{min-height:34px}
+@media(max-width:680px){
+  .knowledge-nav{margin:-3px 0 12px;gap:4px 10px}
+  .knowledge-nav>div{gap:3px 8px}
+  .knowledge-nav .link{font-size:13px;min-height:34px}
+  .knowledge-card summary{gap:8px;padding:12px}
+  .knowledge-card summary h2{font-size:16px}
+  .knowledge-card summary p{font-size:12px}
+  .point-list{grid-template-columns:1fr}
+  .knowledge-body{padding:10px 12px 13px}
+}

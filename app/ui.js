@@ -10,6 +10,7 @@ const pack = window.TEM4_GRAMMAR || {topics:[], questions:[]};
 const revised = window.TEM4_SUPPLEMENT || {pack:{topics:[],questions:[]},index:{sections:[],sets:[],vocab:[]}};
 const book = revised.index;
 const supplemental = revised.pack;
+const knowledge = window.TEM4_KNOWLEDGE || [];
 const standardIds = new Set(pack.topics.map(t=>t.id));
 const supplementalIds = new Set(supplemental.questions.map(q=>q.id));
 const panels = {home:'首页',words:'词库',train:'训练',wrong:'错题',me:'我的'};
@@ -35,6 +36,7 @@ const guest = blank();
 let state = guest, status = {owner:false}, page = '', active, deck, topics, library, anchor;
 let filter = 'pending', noticeTimer, inTransition = false, saveQueue = Promise.resolve();
 let topicChoice = '', sourceChoice = 'all', modeChoice = 'random', feedback = 'instant', count = 10;
+let knowledgeQuery = '', knowledgeFocus = '';
 let theme = 'light', bookFilter = 'all', bookQuery = '';
 try { theme = localStorage.getItem('compendium_theme') === 'dark' ? 'dark' : 'light'; } catch {}
 document.documentElement.dataset.theme = theme;
@@ -115,7 +117,7 @@ function home() {
   const done = today.length, review = errors().filter(due).length;
   const cards = [
     ['words','熟词僻义','524 张词卡','words'],
-    ['grammar','语法专项',`${standardIds.size} 个知识点`,'train/grammar'],
+    ['grammar','语法专项',`${knowledge.length || standardIds.size} 个专题 · 查知识点`,'knowledge'],
     ['wrong','错题复习',`${review} 题待复习`,'wrong']
   ];
   const rows = [
@@ -187,7 +189,7 @@ function launcher() {
   if (!choices.some(([k])=>k===topicChoice)) topicChoice = choices[0]?.[0] || '';
   const chosen = selection();
   const size = isSet ? chosen.length : Math.min(count,chosen.length);
-  return heading('习题训练','PRACTICE')+`<p class="index-toolbar">${link('train/index','查阅资料页码索引')}</p><section class="card form">
+  return heading('习题训练','PRACTICE')+`<div class="index-toolbar">${link('knowledge','语法知识库')}${link('train/index','查阅资料页码索引')}</div><section class="card form">
     <h2>设置练习</h2>
     <label>题库<select id="pool">${Object.entries(sourceNames).map(([s,label])=>{
       const n=[...deck.values()].filter(q=>s==='all'||q.pool===s).length;
@@ -231,6 +233,67 @@ function finish() {
   a.i=Math.max(0,a.list.findIndex((q,i)=>q.answer!==a.choices[i]));
   render(true);
 }
+
+
+const normalizeNote = value => String(value ?? '').normalize('NFKC').toLowerCase().trim();
+function updateKnowledge() {
+  const words = normalizeNote(knowledgeQuery).split(/\s+/).filter(Boolean);
+  const pageNo = Number(/^(?:pdf\s*)?(\d+)(?:\s*页)?$/.exec(normalizeNote(knowledgeQuery))?.[1]);
+  const exact = pageNo ? knowledge.filter(ch=>+ch.pdf===pageNo||+ch.drill===pageNo) : [];
+  const found = exact.length ? exact : knowledge.filter((ch,i) => {
+    if (pageNo) return +ch.pdf<=pageNo && pageNo < +(knowledge[i+1]?.pdf ?? book.vocab[0]?.first ?? 104);
+    const searchable = normalizeNote([ch.title,ch.focus,...ch.tags,...ch.points.flatMap(Object.values)].join(' '));
+    return words.every(word=>searchable.includes(word));
+  });
+  $('#knowledge-count').textContent = knowledgeQuery.trim() ? `找到 ${found.length} 个专题` : `全部 ${knowledge.length} 个专题`;
+  $('#knowledge-results').innerHTML = found.length ? found.map(ch=>knowledgeCard(ch, ch.id===knowledgeFocus || !!words.length && found.length===1)).join('')
+    : `<p class="card empty">${knowledge.length?'没有找到这个专题。试试「非谓语」、英文结构或页码。':'知识库暂时不可用。'} ${link('train/index','查资料页码')}</p>`;
+}
+function knowledgeCard(ch, open) {
+  const drills = ch.practice.flatMap(id => ['grammar','supplement'].map(pool => {
+    const n = [...deck.values()].filter(q=>q.pool===pool && q.topicId===id).length;
+    if(!n || !topics.has(id)) return '';
+    return link(`train/${pool}/${encodeURIComponent(id)}`,
+      `${esc(topics.get(id).title)} · ${pool==='grammar'?'练习':'补练'} ${n} 题`);
+  })).filter(Boolean);
+  return `<details class="card knowledge-card" id="knowledge-${esc(ch.id)}" ${open?'open':''}>
+    <summary>
+      <div><h2>${esc(ch.title)}</h2><p>${esc(ch.focus)}</p></div>
+      <span class="chapter-page">PDF ${esc(ch.pdf)}</span>${icon('right')}
+    </summary>
+    <div class="knowledge-body">
+      <p class="chapter-tags">${ch.tags.map(tag=>`<span>${esc(tag)}</span>`).join('')}</p>
+      <div class="point-list">
+        ${ch.points.map(p=>`<div class="point">
+          <h3>${esc(p.cue)}</h3>
+          <p><b>限时做法</b><span>${esc(p.rule)}</span></p>
+          <p><b>常见坑</b><span>${esc(p.trap)}</span></p>
+          <p class="point-example"><b>例句</b><span lang="en">${esc(p.example)}</span></p>
+        </div>`).join('')}
+      </div>
+      <div class="chapter-actions">
+        <small>原资料：讲解从第 ${esc(ch.pdf)} 页，训练从第 ${esc(ch.drill)} 页开始（PDF 页码）。</small>
+        ${drills.length?`<div class="chapter-drills"><b>做本章专项：</b>${drills.join('')}</div>`:'<small>本章没有单列线上题组，可以先按上面的页码做原资料训练。</small>'}
+      </div>
+    </div>
+  </details>`;
+}
+function knowledgeLibrary() {
+  return heading('专四语法知识库','GRAMMAR NOTES')+`
+    <div class="knowledge-nav">${link('home','回到首页')} <div>${link('train/grammar','进入语法训练')} ${link('train/index','资料页码索引')}</div></div>
+    <section class="card knowledge-intro">
+      <h2>题干先看哪？</h2>
+      <p>先圈题干信号，再用规则排除选项，最后带回原句核对。点开专题就能看做法、易错点和例句，不用先答题。</p>
+      <label for="knowledge-query">搜索专题、考点、英文结构或 PDF 页码</label>
+      <input id="knowledge-query" type="search" placeholder="例如 非谓语、hardly、PDF 93" value="${esc(knowledgeQuery)}">
+      <div class="knowledge-pills" role="group" aria-label="快速搜索">
+        ${['非谓语','倒装','反意疑问句','限定词'].map(k=>action('find-knowledge',k,'',k)).join('')}
+      </div>
+    </section>
+    <p class="index-summary muted" id="knowledge-count" role="status"></p>
+    <div id="knowledge-results"></div>`;
+}
+
 
 function bookIndex() {
   return heading('专四资料页码索引','REFERENCE INDEX')+`
@@ -455,19 +518,24 @@ frame.addEventListener('load',()=>{
 });
 function render(top=false) {
   identity();
-  $('#nav').innerHTML=Object.entries(panels).map(([key,name])=>`<a href="#${key}" ${key===page||(key==='train'&&page==='book-index')?'aria-current="page"':''}>${icon(key)}${name}</a>`).join('');
+  $('#nav').innerHTML=Object.entries(panels).map(([key,name])=>`<a href="#${key}" ${key===page||(key==='train'&&['book-index','knowledge'].includes(page))?'aria-current="page"':''}>${icon(key)}${name}</a>`).join('');
   view.hidden=page==='words';
   $('#library').hidden=!view.hidden;
   if(view.hidden) {
     view.replaceChildren();
     if(!frame.getAttribute('src'))frame.src=file;
     else locate();
-  } else view.innerHTML=({home,train:training,wrong:notebook,me:account,'book-index':bookIndex})[page]();
+  } else view.innerHTML=({home,train:training,wrong:notebook,me:account,'book-index':bookIndex,knowledge:knowledgeLibrary})[page]();
+  if (page==='knowledge') updateKnowledge();
   if(top) window.scrollTo(0,0);
 }
 function route(){
   const [hash,source,topicId]=location.hash.slice(1).split('/');
-  page=hash==='train' && source==='index' ? 'book-index' : Object.hasOwn(panels,hash)?hash:'home';
+  page=hash==='knowledge' ? 'knowledge' : hash==='train' && source==='index' ? 'book-index' : Object.hasOwn(panels,hash)?hash:'home';
+  if(page==='knowledge'){
+    knowledgeFocus=knowledge.some(ch=>ch.id===source)?source:'';
+    if(knowledgeFocus) knowledgeQuery='';
+  }
   if (/^(part\d+|p\d+-[\w-]+|overview|quizzes|errata)$/.test(hash)) {
     anchor={type:'section',id:hash}; page='words';
   }
@@ -475,12 +543,16 @@ function route(){
     if(!active || active.done || confirm('切换题库会结束当前练习。要继续吗？')) {
       active=null;
       sourceChoice=source;
-      modeChoice=source==='grammar'||(source==='supplement'&&topics.has(topicId))?'topic':'random';
-      topicChoice=source==='supplement'&&topics.has(topicId) ? topics.get(topicId).title : '';
+      const hasTopic=[...deck.values()].some(q=>q.pool===source&&q.topicId===topicId&&topics.has(topicId));
+      modeChoice=source==='grammar'||hasTopic?'topic':'random';
+      topicChoice=hasTopic ? topics.get(topicId).title : '';
     }
     history.replaceState(null,'','#train');
   }
   render(true);
+  if(page==='knowledge'&&knowledgeFocus) {
+    document.getElementById('knowledge-'+knowledgeFocus)?.scrollIntoView({block:'start'});
+  }
 }
 function go(hash){
   if(location.hash==='#'+hash) route();
@@ -530,6 +602,13 @@ view.addEventListener('click',event=>{
   if(!el||el.disabled)return;
   const {act,id}=el.dataset, a=active, m=state.mistakes[id];
   switch(act){
+    case 'find-knowledge':
+      knowledgeFocus='';
+      knowledgeQuery=id;
+      $('#knowledge-query').value=id;
+      updateKnowledge();
+      $('#knowledge-query').focus();
+      return;
     case 'theme':return setTheme(theme==='dark'?'light':'dark');
     case 'quick':return a&&!a.done?go('train'):begin(pick([...deck.values()],10));
     case 'begin':return begin(modeChoice==='set'?selection():pick(selection(),count),feedback);
@@ -562,9 +641,14 @@ view.addEventListener('click',event=>{
   save();render();
 });
 view.addEventListener('input',event=>{
-  if(event.target.id!=='book-query') return;
-  bookQuery=event.target.value;
-  $('#book-results').innerHTML=bookResults();
+  if (event.target.id==='knowledge-query') {
+    knowledgeFocus='';
+    knowledgeQuery=event.target.value;
+    updateKnowledge();
+  } else if(event.target.id==='book-query') {
+    bookQuery=event.target.value;
+    $('#book-results').innerHTML=bookResults();
+  }
 });
 view.addEventListener('change',async event=>{
   const el=event.target;
