@@ -1,0 +1,226 @@
+{
+  "notes": [
+    {
+      "title": "tolerate 与 sustain",
+      "rule": "tolerate sth 强调承受不利条件或容忍；sustain an injury/loss 表遭受，sustain growth 表维持。",
+      "example": "These plants tolerate frost, but several sustained damage in the storm.",
+      "trap": "中文都可能译成“承受”，先看宾语是外部条件还是已遭受的损害。"
+    },
+    {
+      "title": "normal 与 average",
+      "rule": "normal 描述是否合乎常态；average 可描述均值或典型水平。",
+      "example": "The average reading was 37, which is outside the normal range for this test.",
+      "trap": "算出的均值不一定落在正常范围内。"
+    },
+    {
+      "title": "none but 的排除范围",
+      "rule": "none but X 是较正式的 only X，排除其他成员；none of X 表 X 中一个都没有。",
+      "example": "None but registered members may vote.",
+      "trap": "不是“注册会员都不能投票”；but 在这里表示 except。"
+    },
+    {
+      "title": "need/want doing",
+      "rule": "物作主语时，need doing 表需要被处理；want doing 也可表达这一含义，尤其见于英式英语。",
+      "example": "The hinge needs oiling before the door will close quietly.",
+      "trap": "The door needs to be oiled 一样正确；不能简单写 The door needs to oil。"
+    },
+    {
+      "title": "the other 与 another",
+      "rule": "已知两者之一用 one，唯一剩下的用 the other；未限定的再一个用 another。",
+      "example": "One of the gloves is dry; the other is still wet.",
+      "trap": "the others 是明确范围里其余多个，不是另一个。"
+    },
+    {
+      "title": "consider doing",
+      "rule": "考虑采取行动用 consider doing；评价可用 consider X (to be) Y。",
+      "example": "We’re considering renting a van; we consider it the safest option.",
+      "trap": "不把 consider renting 改成 consider to rent。"
+    },
+    {
+      "title": "otherwise 与时间",
+      "rule": "otherwise 可引出“若非前面情况”的反事实；过去后果用 would have done，现在或将来假设看语境用 would do。",
+      "example": "I set two alarms last night; otherwise I would have overslept.",
+      "trap": "otherwise 本身不决定时态；先找后果的时间。"
+    },
+    {
+      "title": "accuse 与 charge",
+      "rule": "accuse sb of sth/doing 可泛指指责；charge sb with an offence 可表正式提出指控。",
+      "example": "A neighbour accused him of taking the bicycle; the police later charged him with theft.",
+      "trap": "记住 of/with 不互换；作被动也保留各自的介词。"
+    },
+    {
+      "title": "with 结构中的主动与被动",
+      "rule": "with + 名词 + 分词；名词做动作常用 -ing，承受动作常用过去分词。",
+      "example": "With the hallway cleared, we could carry the table inside.",
+      "trap": "先找括在结构里的名词，别拿主句主语替它判断主动被动。"
+    },
+    {
+      "title": "faint / soft / gentle：听不清，还是语气轻柔",
+      "rule": "faint 强调声音、光或气味弱到几乎难以辨认。soft voice 可以声音轻、听感柔和；gentle voice 侧重态度温和，不等于声音小。",
+      "example": "I could barely hear a faint beep. / She spoke in a gentle voice to calm the child.",
+      "trap": "dim 常修饰光线，不用来代替 faint 描述几乎听不见的声音。"
+    }
+  ],
+  "questions": [
+    {
+      "stem": "Nina could not ____ the constant beeping next door, so she moved to another room.",
+      "options": [
+        "tolerate",
+        "sustain",
+        "maintain",
+        "preserve"
+      ],
+      "answer": 0,
+      "translation": "妮娜受不了隔壁持续不断的哔哔声，所以去了另一间房。",
+      "explanation": "主语是听见噪声的人，语境强调忍受不了持续的干扰；tolerate the beeping 是「忍受哔哔声」。",
+      "rationale": [
+        "tolerate 表容忍不愉快的声音或情况；换房间说明她受不了。",
+        "sustain 如 sustain a note（把音拉长）或 sustain an injury（受伤）；妮娜没有让声音持续，也不是在描述受伤。",
+        "maintain 表维持原有水平或让设备运行；她不是在维持隔壁的响声。",
+        "preserve 表保存、保护以防消失，如 preserve a recording；离开房间并不是为了把声音保留下来。"
+      ],
+      "focus": "tolerate / sustain",
+      "category": "Test 3 迁移练习"
+    },
+    {
+      "stem": "The ____ delivery time was 42 minutes: the total for ten deliveries was 420 minutes.",
+      "options": [
+        "normal",
+        "regular",
+        "ordinary",
+        "average"
+      ],
+      "answer": 3,
+      "translation": "平均配送时间为42分钟：十次配送共用了420分钟。",
+      "explanation": "总时长除以次数求算术平均，用 average。",
+      "rationale": [
+        "normal 表通常或符合正常范围；计算平均值不证明它是否正常。",
+        "regular 可表规律性的或常规的；题目没有说明配送间隔。",
+        "ordinary 表普通、不特殊，不指算术结果。",
+        "总时长除以次数求算术平均，用 average。"
+      ],
+      "focus": "normal / average",
+      "category": "Test 3 迁移练习"
+    },
+    {
+      "stem": "The back door sticks every time I open it. It needs ____.",
+      "options": [
+        "to adjust",
+        "adjusted",
+        "adjusting",
+        "having adjusted"
+      ],
+      "answer": 2,
+      "translation": "后门每次打开都会卡住，需要调整一下。",
+      "explanation": "need doing 有被动含义，等于 needs to be adjusted。",
+      "rationale": [
+        "need to adjust 的主语通常是调整的施事；门不是自己调整。",
+        "传统书面英语这里用 needs adjusting 或 needs to be adjusted；needs adjusted 属地区性用法。",
+        "need doing 有被动含义，等于 needs to be adjusted。",
+        "having adjusted 表先前已调整，不符合尚需处理的语境。"
+      ],
+      "focus": "need doing",
+      "category": "Test 3 迁移练习"
+    },
+    {
+      "stem": "I tested both speakers. One works, but ____ produces no sound at all.",
+      "options": [
+        "another",
+        "the other",
+        "others",
+        "the others"
+      ],
+      "answer": 1,
+      "translation": "我试了两台扬声器，一台正常，另一台完全没声音。",
+      "explanation": "both 限定只有两台，剩下那台用 the other。",
+      "rationale": [
+        "another 指不特定的另一个；这里剩项唯一且明确。",
+        "both 限定只有两台，剩下那台用 the other。",
+        "others 指另外一些，既是复数，也和 produces 不一致。",
+        "the others 指其余多个；题中只剩一台。"
+      ],
+      "focus": "the other",
+      "category": "Test 3 迁移练习"
+    },
+    {
+      "stem": "Before buying more lockers, the school is considering ____ the ones it already has.",
+      "options": [
+        "repairing",
+        "to repair",
+        "repair",
+        "to have repaired"
+      ],
+      "answer": 0,
+      "translation": "在购买更多储物柜前，学校正在考虑维修现有的柜子。",
+      "explanation": "consider doing 表考虑采取某行动；维修尚在考虑中。",
+      "rationale": [
+        "consider doing 表考虑采取某行动；维修尚在考虑中。",
+        "consider 不直接接 to repair 表考虑维修；可说 consider whether to repair。",
+        "repair 是原形，不能单独作该结构的补语。",
+        "to have repaired 表较早已完成的行动，且此处不能直接接在 consider 后。"
+      ],
+      "focus": "consider doing",
+      "category": "Test 3 迁移练习"
+    },
+    {
+      "stem": "We left five minutes early; otherwise we ____ the last bus yesterday.",
+      "options": [
+        "will miss",
+        "would miss",
+        "had missed",
+        "would have missed"
+      ],
+      "answer": 3,
+      "translation": "我们提前五分钟离开，不然昨天就会错过末班公交。",
+      "explanation": "否则引出未发生的过去反事实，yesterday 对应 would have missed。",
+      "rationale": [
+        "will miss 是将来预测，不符 yesterday。",
+        "would miss 可表现在或将来假设后果；过去未发生的后果要用完成式。",
+        "had missed 过去完成时不表达这里假设的后果。",
+        "否则引出未发生的过去反事实，yesterday 对应 would have missed。"
+      ],
+      "focus": "otherwise",
+      "category": "Test 3 迁移练习"
+    },
+    {
+      "stem": "The manager accused the driver ____ ignoring the warning; the police later charged him ____ a separate offence.",
+      "options": [
+        "with / of",
+        "for / about",
+        "of / with",
+        "about / for"
+      ],
+      "answer": 2,
+      "translation": "经理指责司机无视警告，警方后来又以另一项违法行为对他提出指控。",
+      "explanation": "accuse sb of doing；charge sb with an offence。",
+      "rationale": [
+        "把两个动词的介词对调了；题干两个结构均须核对。",
+        "可说 blame sb for doing，不过 accuse 后用 of；正式指控也不用 about。",
+        "accuse sb of doing；charge sb with an offence。",
+        "可说 complain about sth，但 accuse sb of 与 charge sb with 是此处的结构。"
+      ],
+      "focus": "accuse / charge",
+      "category": "Test 3 迁移练习"
+    },
+    {
+      "stem": "With the old chairs ____ by the crew before the guests arrived, the room was finally ready.",
+      "options": [
+        "removing",
+        "removed",
+        "to remove",
+        "remove"
+      ],
+      "answer": 1,
+      "translation": "旧椅子在客人到达前已被工作人员搬走，房间终于准备好了。",
+      "explanation": "椅子是动作承受者，by the crew 标明施事，用过去分词。",
+      "rationale": [
+        "removing 表 chairs 主动移除别的东西，不合语境。",
+        "椅子是动作承受者，by the crew 标明施事，用过去分词。",
+        "to remove 可表尚待完成，不过 finally ready 和 by the crew 描述已完成的被动处理。",
+        "with + 名词后不直接接裸动词作这种补语。"
+      ],
+      "focus": "with + 过去分词",
+      "category": "Test 3 迁移练习"
+    }
+  ]
+}

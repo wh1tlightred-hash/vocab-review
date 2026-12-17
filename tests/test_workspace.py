@@ -50,7 +50,7 @@ def smoke():
             # Pick an actual wrong option based on data, rather than depending on the shuffled position.
             stem = page.locator(".quiz h2").inner_text()
             n = page.evaluate("""stem => {
-              const q = [...legacyQuestions, ...TEM4_GRAMMAR.questions, ...TEM4_SUPPLEMENT.pack.questions].find(q => q.stem === stem);
+              const q = [...legacyQuestions, ...TEM4_GRAMMAR.questions, ...TEM4_SUPPLEMENT.pack.questions, ...TEM4_WORD_PRACTICE.questions, ...TEM4_TRANSFER.questions].find(q => q.stem === stem);
               return ((typeof q.answer === 'number' ? q.answer : 'ABCD'.indexOf(q.answer)) + 1) % 4;
             }""", stem)
             page.locator(f'[data-act=pick][data-id="{n}"]').click()

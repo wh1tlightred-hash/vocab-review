@@ -227,3 +227,12 @@ details,.mistake .row,.add form{margin-top:16px}
 .option-analysis ol,.lexical-explanation ol{list-style:none;margin:8px 0 0;padding:0}
 .option-analysis li{padding:8px 0;border-top:1px solid var(--border);overflow-wrap:anywhere}
 .option-analysis li p{margin:4px 0 0;color:var(--muted)}
+
+#transfer-query{width:100%;max-width:640px}
+.transfer-tabs,.transfer-actions{display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap}
+.transfer-tabs{margin-top:8px}
+.transfer-tabs a[aria-current=true]{font-weight:700;border-bottom:2px solid var(--accent)}
+.transfer-card .transfer-actions:first-child{margin-bottom:10px}
+.transfer-card .chapter-drills{margin-top:10px}
+.quick-grid.has-review{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1100px){.quick-grid.has-review{grid-template-columns:repeat(2,minmax(0,1fr))}}

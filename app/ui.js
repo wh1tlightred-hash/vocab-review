@@ -12,6 +12,7 @@ const revised = window.TEM4_SUPPLEMENT || {pack:{topics:[],questions:[]},index:{
 const book = revised.index;
 const supplemental = revised.pack;
 const knowledge = window.TEM4_KNOWLEDGE || [];
+const transfer = window.TEM4_TRANSFER || {sets:[],questions:[]};
 const standardIds = new Set(pack.topics.map(t=>t.id));
 const supplementalIds = new Set(supplemental.questions.map(q=>q.id));
 const panels = {home:'首页',words:'词库',train:'训练',wrong:'错题',me:'我的'};
@@ -38,6 +39,7 @@ let state = guest, status = {owner:false}, page = '', active, deck, topics, libr
 let filter = 'pending', noticeTimer, inTransition = false, saveQueue = Promise.resolve();
 let topicChoice = '', sourceChoice = 'all', modeChoice = 'random', feedback = 'instant', count = 10;
 let knowledgeQuery = '', knowledgeFocus = '';
+let transferSet = '', transferQuery = '';
 let theme = 'light', bookFilter = 'all', bookQuery = '';
 try { theme = localStorage.getItem('compendium_theme') === 'dark' ? 'dark' : 'light'; } catch {}
 document.documentElement.dataset.theme = theme;
@@ -62,8 +64,9 @@ function indexData() {
   for (const t of [...pack.topics,...supplemental.topics,...Object.values(state.topics)]) {
     if (!topics.has(t.id)) topics.set(t.id,t);
   }
+  for (const r of transfer.sets) topics.set('transfer-'+r.id,{id:'transfer-'+r.id,title:r.name,reviewOnly:true});
   deck = new Map();
-  for (const q of [...legacy,...pack.questions,...supplemental.questions,...lexical.questions,...Object.values(state.grammar)]) {
+  for (const q of [...legacy,...pack.questions,...supplemental.questions,...lexical.questions,...transfer.questions,...Object.values(state.grammar)]) {
     if (deck.has(q.id)) continue;
     const category = topics.get(q.topicId)?.title || q.category || '其他';
     const answer = typeof q.answer === 'number' ? q.answer : 'ABCD'.indexOf(q.answer);
@@ -119,12 +122,14 @@ function home() {
   const cards = [
     ['words','熟词僻义','524 张词卡','words'],
     ['grammar','语法专项',`${knowledge.length || standardIds.size} 个专题 · 查知识点`,'knowledge'],
-    ['wrong','错题复习',`${review} 题待复习`,'wrong']
+    ['wrong','错题复习',`${review} 题待复习`,'wrong'],
+    ...(transfer.sets.length?[['grammar','讲题复盘',`Test 1–3 · ${transfer.questions.length} 道举一反三`,'review']]:[])
   ];
   const rows = [
     ['main','熟词僻义自测','Part 1–6'],
     ['tem4-50','专四偏难辨析','Part 8'],
     ['vocab-practice','专四词汇辨析 · 新题','华研资料与历年考法 · 原创练习'],
+    ['transfer','讲题复盘 · 巩固练习','Test 1–3 · 原创练习'],
     ['grammar','语法与句法','原创练习'],
     ['supplement','原创专项补练','按资料考点编写'],
     ['private','个人题库','仅本人']
@@ -145,7 +150,7 @@ function home() {
     </section>
   </div>
   <h2 class="section">学习入口</h2>
-  <div class="quick-grid">${cards.map(([i,t,sub,url])=>`
+  <div class="quick-grid${transfer.sets.length?' has-review':''}">${cards.map(([i,t,sub,url])=>`
     <a href="#${url}" class="card shortcut"><span class="tile ${i}">${icon(i)}</span><span><b>${t}</b><small>${sub}</small></span>${icon('right')}</a>`).join('')}</div>
   <a href="#train/index" class="card shortcut index-shortcut">
     <span class="tile">${icon('words')}</span>
@@ -163,7 +168,7 @@ function home() {
   ${status.owner?'':'<p class="foot">公开预览 · 进度只保留到刷新页面为止。<a href="#me">个人账户</a></p>'}`;
 }
 
-const sourceNames = {all:'全部题库',main:'熟词僻义自测','tem4-50':'专四偏难辨析','vocab-practice':'专四词汇辨析 · 新题',grammar:'原创语法练习',supplement:'原创专项补练',private:'个人题库'};
+const sourceNames = {all:'全部题库',main:'熟词僻义自测','tem4-50':'专四偏难辨析','vocab-practice':'专四词汇辨析 · 新题',grammar:'原创语法练习',supplement:'原创专项补练',transfer:'讲题复盘 · 巩固练习',private:'个人题库'};
 const pools = () => [...deck.values()].filter(q=>sourceChoice==='all' || sourceChoice===q.pool);
 const chapter = q => q.topicId ? q.category : q.pool==='main' ? q.source.split(' · ')[0]+' · 熟词僻义' : q.category;
 const option = (value,label,current) => `<option value="${esc(value)}" ${value===current?'selected':''}>${esc(label)}</option>`;
@@ -176,7 +181,7 @@ function selection() {
   return list;
 }
 function grammarCard(t) {
-  if (!t) return '';
+  if (!t || t.reviewOnly) return '';
   return `<details class="lesson"><summary>${esc(t.title)} · 知识点</summary>
     <p>${esc(t.summary)}</p><b>${esc(t.pattern)}</b>
     <p lang="en">${esc(t.example)}</p>${esc(t.translation)}
@@ -191,7 +196,7 @@ function launcher() {
   if (!choices.some(([k])=>k===topicChoice)) topicChoice = choices[0]?.[0] || '';
   const chosen = selection();
   const size = isSet ? chosen.length : Math.min(count,chosen.length);
-  return heading('习题训练','PRACTICE')+`<div class="index-toolbar">${link('knowledge','语法知识库')}${link('train/index','查阅资料页码索引')}</div><section class="card form">
+  return heading('习题训练','PRACTICE')+`<div class="index-toolbar">${link('knowledge','语法知识库')}${transfer.sets.length?link('review','讲题复盘'):''}${link('train/index','查阅资料页码索引')}</div><section class="card form">
     <h2>设置练习</h2>
     <label>题库<select id="pool">${Object.entries(sourceNames).map(([s,label])=>{
       const n=[...deck.values()].filter(q=>s==='all'||q.pool===s).length;
@@ -204,11 +209,11 @@ function launcher() {
     <button class="primary" data-act="begin" ${size?'':'disabled'}>开始练习 · ${size} 题 ${icon('arrow')}</button>
     ${modeChoice==='topic'?grammarCard(topics.get(chosen[0]?.topicId)):''}
   </section>
-  <p class="foot">${legacy.length} 道原站自测题 + ${pack.questions.length} 道原创语法题 + ${supplemental.questions.length} 道原创专项补练 + ${lexical.questions.length} 道词汇新题。线上套卷为练习分组，并非原 PDF 模拟套卷或历年真题。</p>`;
+  <p class="foot">${legacy.length} 道原站自测题 + ${pack.questions.length} 道原创语法题 + ${supplemental.questions.length} 道原创专项补练 + ${lexical.questions.length} 道词汇新题${transfer.questions.length?' + '+transfer.questions.length+' 道复盘巩固':''}。线上套卷为练习分组，并非原 PDF 模拟套卷或历年真题。</p>`;
 }
 function explanation(q,choice) {
   const right = q.answer===choice;
-  const lexicalItem=['main','tem4-50','vocab-practice'].includes(q.pool) || ['book-near-words','book-phrasal-verbs'].includes(q.topicId);
+  const lexicalItem=['main','tem4-50','vocab-practice','transfer'].includes(q.pool) || ['book-near-words','book-phrasal-verbs'].includes(q.topicId);
   const detailed=Array.isArray(q.explanations) && q.explanations.length===4;
   return `<div class="feedback ${right?'yes':'no'}"><b>${choice==null?'未作答':right?'回答正确':'回答错误'} · 正确答案 ${'ABCD'[q.answer]} ${esc(q.options[q.answer])}</b>
     <p>${esc(q.explanation)}</p></div>
@@ -218,6 +223,7 @@ function explanation(q,choice) {
       </details>`:''}
     ${q.reference?`<small class="muted">参考考点：${esc(q.reference)}（本题为原创）</small>`:''}
     ${grammarCard(topics.get(q.topicId))}
+    ${q.pool==='transfer'&&q.topicId?link('review/'+q.topicId.replace('transfer-',''),'回到本套考点'):''}
     ${q.pool==='main'||q.pool==='tem4-50'?action('locate','在词库中查看原题','link',q.id):''}`;
 }
 function begin(list, grading='instant') {
@@ -297,6 +303,7 @@ function knowledgeCard(ch, open, points, matches) {
       <div class="chapter-actions">
         <small>原资料：讲解从第 ${esc(ch.pdf)} 页，训练从第 ${esc(ch.drill)} 页开始（PDF 页码）。</small>
         ${drills.length?`<div class="chapter-drills"><b>做本章专项：</b>${drills.join('')}</div>`:'<small>本章没有单列线上题组，可以先按上面的页码做原资料训练。</small>'}
+        ${transfer.sets.some(r=>r.chapters.includes(ch.id))?`<div class="chapter-drills"><b>讲题复盘：</b>${transfer.sets.filter(r=>r.chapters.includes(ch.id)).map(r=>link('review/'+r.id,esc(r.name))).join('')}</div>`:''}
       </div>
     </div>
   </details>`;
@@ -317,6 +324,46 @@ function knowledgeLibrary() {
     <div id="knowledge-results"></div>`;
 }
 
+function transferReview(){
+  return heading('讲题复盘','LANGUAGE USAGE')+`
+    <div class="knowledge-nav">${link('home','回到首页')}<div>${link('train/transfer','全部巩固练习')}${link('knowledge','语法知识库')}</div></div>
+    <section class="card knowledge-intro">
+      <h2>把讲过的题，变成会做的新题</h2>
+      <p>按插班生英语 Test 1–3 整理：先看用法和干扰项，再做换过语境的题。这里是原创复习材料，不是原卷或答案表。</p>
+      <label for="transfer-query">搜索考点或英文结构</label>
+      <input id="transfer-query" type="search" placeholder="例如 consider、charge、虚拟语气" value="${esc(transferQuery)}">
+      <div class="transfer-tabs" role="group" aria-label="选择复盘套题">${[['','全部'],...transfer.sets.map(r=>[r.id,r.name])].map(([id,label])=>
+        `<a class="link" href="#review${id?'/'+id:''}" aria-current="${transferSet===id?'true':'false'}">${label}</a>`).join('')}</div>
+    </section>
+    <p id="transfer-count" class="index-summary muted" role="status"></p>
+    <div id="transfer-results"></div>`;
+}
+function updateTransfer(){
+  const words=normalizeNote(transferQuery).split(' ').filter(Boolean);
+  const groups=transfer.sets.filter(r=>!transferSet || r.id===transferSet).map(r=>({
+    ...r,notes:r.notes.filter(n=>words.every(w=>normalizeNote(Object.values(n).join(' ')).includes(w)))
+  })).filter(r=>r.notes.length);
+  $('#transfer-count').textContent=(words.length?'找到 ':'共 ')+groups.reduce((n,r)=>n+r.notes.length,0)+' 条考点';
+  $('#transfer-results').innerHTML=groups.map(r=>{
+    const size=transfer.questions.filter(q=>q.topicId==='transfer-'+r.id).length;
+    return `<details class="card knowledge-card transfer-card" ${transferSet||words.length?'open':''}>
+      <summary><div><h2>${esc(r.name)} · ${esc(r.summary)}</h2><p>${r.notes.length} 条考点 · ${size} 道原创练习</p></div>${icon('right')}</summary>
+      <div class="knowledge-body">
+        <div class="transfer-actions">${link('train/transfer/transfer-'+r.id,'做本套巩固 · '+size+' 题')}</div>
+        <div class="point-list">${r.notes.map(p=>`<article class="point">
+          <h3>${esc(p.title)}</h3>
+          <p><b>正确用法</b><span>${esc(p.rule)}</span></p>
+          ${p.trap?`<p><b>易混点</b><span>${esc(p.trap)}</span></p>`:''}
+          <p class="point-example"><b>例句</b><span>${esc(p.example)}</span></p>
+        </article>`).join('')}</div>
+        <div class="chapter-drills transfer-actions"><b>回看相关语法：</b>${r.chapters.map(id=>{
+          const ch=knowledge.find(k=>k.id===id);
+          return ch?link('knowledge/'+id,esc(ch.title)):'';
+        }).join('')}</div>
+      </div>
+    </details>`;
+  }).join('') || '<p class="card empty">没找到这个考点，试试更短的关键词。</p>';
+}
 function bookIndex() {
   return heading('专四资料页码索引','REFERENCE INDEX')+`
     <section class="card index-intro">
@@ -593,20 +640,22 @@ frame.addEventListener('load',()=>{
 });
 function render(top=false) {
   identity();
-  $('#nav').innerHTML=Object.entries(panels).map(([key,name])=>`<a href="#${key}" ${key===page||(key==='train'&&['book-index','knowledge'].includes(page))?'aria-current="page"':''}>${icon(key)}${name}</a>`).join('');
+  $('#nav').innerHTML=Object.entries(panels).map(([key,name])=>`<a href="#${key}" ${key===page||(key==='train'&&['book-index','knowledge','review'].includes(page))?'aria-current="page"':''}>${icon(key)}${name}</a>`).join('');
   view.hidden=page==='words';
   $('#library').hidden=!view.hidden;
   if(view.hidden) {
     view.replaceChildren();
     if(!frame.getAttribute('src'))frame.src=file;
     else locate();
-  } else view.innerHTML=({home,train:training,wrong:notebook,me:account,'book-index':bookIndex,knowledge:knowledgeLibrary})[page]();
+  } else view.innerHTML=({home,train:training,wrong:notebook,me:account,'book-index':bookIndex,knowledge:knowledgeLibrary,review:transferReview})[page]();
   if (page==='knowledge') updateKnowledge();
+  if (page==='review') updateTransfer();
   if(top) window.scrollTo(0,0);
 }
 function route(){
   const [hash,source,topicId]=location.hash.slice(1).split('/');
-  page=hash==='knowledge' ? 'knowledge' : hash==='train' && source==='index' ? 'book-index' : Object.hasOwn(panels,hash)?hash:'home';
+  page=hash==='review' ? 'review' : hash==='knowledge' ? 'knowledge' : hash==='train' && source==='index' ? 'book-index' : Object.hasOwn(panels,hash)?hash:'home';
+  if(page==='review'){transferSet=transfer.sets.some(r=>r.id===source)?source:''; transferQuery='';}
   if(page==='knowledge'){
     knowledgeFocus=knowledge.some(ch=>ch.id===source)?source:'';
     if(knowledgeFocus) knowledgeQuery='';
@@ -716,6 +765,7 @@ view.addEventListener('click',event=>{
   save();render();
 });
 view.addEventListener('input',event=>{
+  if(event.target.id==='transfer-query'){transferQuery=event.target.value;updateTransfer();return;}
   if (event.target.id==='knowledge-query') {
     knowledgeFocus='';
     knowledgeQuery=event.target.value;

@@ -1,0 +1,226 @@
+{
+  "notes": [
+    {
+      "title": "available：资源够不够用",
+      "rule": "看到资金、席位、设备等资源，先问「能不能用」。available for + 用途；available to + 使用者。带补足语的形容词短语可以放在名词后，读作「可用于……的」。",
+      "example": "The rooms available for rehearsal must be booked online.",
+      "trap": "acceptable 是达标可接受；advisable 是做法明智；applicable 是规则适用（常接 to）。三个词不表达你有资源可用。"
+    },
+    {
+      "title": "charge：收取费用时看宾语",
+      "rule": "服务方收钱，用 charge sb an amount for sth；标价常用 price sth at an amount；收取已经应付的款项可用 collect an amount from sb。",
+      "example": "The studio charges members £12 an hour for the rehearsal room.",
+      "trap": "demand payment 是强硬要求付款；常规价目表上的收费，不需要这种语气。不要把 charge 的双宾语直接套给 collect 或 request。"
+    },
+    {
+      "title": "most 和 most of：看名词有没有被限定",
+      "rule": "泛指某类中的大多数，用 most + 复数名词或不可数名词；已限定的群体用 most of + the/these/our 等限定成分 + 名词，也可以直接接 them/us 等宾格。",
+      "example": "Most buses in this city are electric, including most of the ones on our route.",
+      "trap": "不要写 most of buses；the most 表最高级或「最多」，要看比较范围，不能直接拿来表达某类中的多数。"
+    },
+    {
+      "title": "rise / raise / arise / arouse：先数宾语",
+      "rule": "rise–rose–risen：自己上升；raise–raised–raised：使某物上升；arise–arose–arisen：问题等出现；arouse–aroused–aroused：激起反应。",
+      "example": "The water level rose overnight, arousing concern among residents.",
+      "trap": "by 10% 是变化幅度，不是宾语。若主语就是上升的数值，优先考虑 rise；不要因为有 by 就当作被动。"
+    },
+    {
+      "title": "can’t … too …：不是在劝你少做",
+      "rule": "can’t be too + 形容词，以及 can’t do sth too + 副词，在提醒或建议的语境中表示「再……也不为过」。adjective/adverb + enough 位置在后。",
+      "example": "You can’t be too thorough when you check the figures.",
+      "trap": "can’t be careful enough 也可以表达「再谨慎也不为过」，却不能写成 can’t be enough careful；也不要把所有 can't + too 都认作成语，先看是不是建议。"
+    },
+    {
+      "title": "动名词前的人：标出是谁在做",
+      "rule": "appreciate/mind/object to 等后可用 -ing 短语；需要点明动作主体时，正式英语可用名词所有格或物主限定词 + -ing。",
+      "example": "The librarian appreciated our returning the books on time.",
+      "trap": "口语常见 me/him + -ing 一类形式，不能说它们在所有场合都错。真正要检查的是主句动词能否接该结构，不是只看有没有所有格。"
+    },
+    {
+      "title": "让步 as：前面被提出来的是哪一项",
+      "rule": "形容词、副词等可放到从句开头，用「前置成分 + as/though + 主语 + 谓语」表示让步。答填空时仍要另看空格的时间与施受关系。",
+      "example": "Reliable as the old printer is, we need something faster.",
+      "trap": "题干开头的 as 不是一律表让步：As was expected 引出对整件事的评论；As it was raining 也可能表原因。"
+    },
+    {
+      "title": "be about to … when …：两件事先后插入",
+      "rule": "前半句通常是「正要做」，后半句的 when 引出突然发生、打断或改变原计划的事。was/were doing … when … 同理，表示动作进行时另一件事发生了。",
+      "example": "We were about to lock the lab when the alarm went off.",
+      "trap": "不要把 when 后面的事件看成与前面某个动词共用主语的并列成分；前后各找各的主语和谓语。"
+    },
+    {
+      "title": "Were … to …：把 if 还原再判断",
+      "rule": "Were + 主语 + to do 相当于 If + 主语 + were to do，常设想将来。Had + 主语 + 过去分词多用于过去反事实；Should + 主语 + 动词原形可表达万一。",
+      "example": "Were the bridge to close next week, buses would use the eastern route.",
+      "trap": "省 if 不是把任意谓语移到主语前。已有 were … to 时不要再补 if；也别把已有的 to 与 should 连用。"
+    },
+    {
+      "title": "As was expected：先认出它指整件事",
+      "rule": "as 可在句首引出对整个主句的评述，常见 as was expected、as is often the case；如 as 后只有 be 和过去分词，常由 as 自身充当从句主语。",
+      "example": "As was expected, the cheaper tickets sold out first.",
+      "trap": "which 也能指代整个分句，通常置于所评述的分句后，不能机械放进句首的 As was expected。"
+    }
+  ],
+  "questions": [
+    {
+      "stem": "Check the booking calendar to see which computers are ___ for public use this afternoon. All are suitable, but several are already reserved.",
+      "options": [
+        "available",
+        "advisable",
+        "applicable",
+        "acceptable"
+      ],
+      "answer": 0,
+      "translation": "查一下预约表，看看今天下午哪些电脑可供公众使用。电脑都符合使用要求，只是有几台已经被预约了。",
+      "explanation": "预约表和已经被预约给出资源能否取得的线索；available for public use＝可供公众使用。",
+      "rationale": [
+        "available 表资源在这个时间能否取得；看预约表就是找有空档的电脑。",
+        "advisable 评估行动是否明智，如 It is advisable to book ahead；此处不是评估电脑或建议。",
+        "applicable 指规则或方法适用，如 applicable to all users；并非在看哪些规则适用。",
+        "acceptable 描述符合质量或接受标准；all are suitable 已说明设备都合适，区别只在预约状态。"
+      ],
+      "focus": "available 作后置定语",
+      "category": "词汇辨析"
+    },
+    {
+      "stem": "At the repair desk, staff ____ customers a flat fee of £15 for a diagnostic check, whether or not any repairs are needed.",
+      "options": [
+        "price",
+        "charge",
+        "collect",
+        "request"
+      ],
+      "answer": 1,
+      "translation": "在维修服务台，无论是否需要维修，工作人员都会向顾客收取固定的 15 英镑检测费。",
+      "explanation": "charge + 人 + 金额 + for + 服务，表示向某人就某项服务收费。",
+      "rationale": [
+        "price 表定价，用 price the check at £15；不能在这里接 customers a flat fee 这两个宾语。",
+        "charge customers a flat fee for a check 是向顾客收取固定检测费，意思和句法都合适。",
+        "collect 表收取应付款项，可写 collect a fee from customers；这里不是 collect customers a fee。",
+        "request 表请求，可以说 request a fee from customers；题干是收取价目表规定的费用，不是向人提出请求。"
+      ],
+      "focus": "charge sb an amount for sth",
+      "category": "词汇辨析"
+    },
+    {
+      "stem": "According to the survey, ____ apartment buildings in the city have lifts: the figure is 73 per cent.",
+      "options": [
+        "Most of",
+        "Almost",
+        "The most",
+        "Most"
+      ],
+      "answer": 3,
+      "translation": "调查显示，这座城市大多数公寓楼都装有电梯，比例为 73%。",
+      "explanation": "73% 表示多数；most 直接作限定词，修饰 apartment buildings。",
+      "rationale": [
+        "most of 后不能直接接裸复数 apartment buildings，需改为 most of the apartment buildings 等。",
+        "almost 是副词，不能直接限定复数名词 buildings；almost all 虽有语法结构，也不适合这里的 73%。",
+        "the most 通常表示「最多」，需有比较对象，如 has the most lifts；不能在这句中表示「大多数楼」。",
+        "most + 复数名词表示该类中的多数，恰好覆盖 73% 指出的数量关系。"
+      ],
+      "focus": "most 与 most of",
+      "category": "语法"
+    },
+    {
+      "stem": "When sunlight reached the greenhouse, the temperature inside ____ steadily from 14°C to 22°C.",
+      "options": [
+        "aroused",
+        "raised",
+        "rose",
+        "arose"
+      ],
+      "answer": 2,
+      "translation": "阳光照到温室后，里面的气温从 14 摄氏度稳步升到了 22 摄氏度。",
+      "explanation": "temperature 自己升高，空后没有直接宾语，用不及物动词 rise 的过去式 rose。",
+      "rationale": [
+        "aroused 是「激起」的过去式，通常需带 curiosity/concern 等宾语；这里不是激起某种反应。",
+        "raised 表「使……升高」；可改为 The sunlight raised the temperature，原句却让 temperature 作主语，空后没有受动作影响的宾语。",
+        "rose 是 rise 的过去式，表示主语自身升高；from 14°C to 22°C 说明升温的范围。",
+        "arose 是 arise 的过去式，常指问题出现；气温变化用 rise，不用 arise。"
+      ],
+      "focus": "rise / raise / arise / arouse",
+      "category": "词汇辨析"
+    },
+    {
+      "stem": "With only five minutes to change trains, you can't check the departure information ____ carefully: even one wrong platform number could cost you the connection.",
+      "options": [
+        "too",
+        "much",
+        "enough",
+        "such"
+      ],
+      "answer": 0,
+      "translation": "换乘时间只有五分钟，核对发车信息再仔细也不为过：哪怕看错一个站台号，你都可能赶不上接续列车。",
+      "explanation": "这里是在提醒不要出错，can’t + 动词 + too + 副词 表示「怎么认真做都不为过」。",
+      "rationale": [
+        "too 修饰 carefully；在这条防错提醒中，can’t check … too carefully 是再仔细检查也不为过。",
+        "much 不直接修饰原级副词 carefully；可以说 much more carefully，意思是仔细得多。",
+        "enough 修饰 carefully 时须后置：carefully enough，不能写 enough carefully。",
+        "such 修饰名词短语，如 such a tight connection，不能直接放在 carefully 前。"
+      ],
+      "focus": "can’t … too …",
+      "category": "语法"
+    },
+    {
+      "stem": "The archivist appreciated ____ the fragile letters in their cases instead of passing them around.",
+      "options": [
+        "we leaving",
+        "our leaving",
+        "us to leave",
+        "our to leave"
+      ],
+      "answer": 1,
+      "translation": "档案管理员很感谢我们把那些易损的信件留在保护盒里，没有拿出来传阅。",
+      "explanation": "appreciate 后接 -ing 短语。our 点明 leaving 的主体是「我们」，而主句主语是档案管理员。",
+      "rationale": [
+        "we 是主格；we leaving 不是这里可接在 appreciated 后的 -ing 结构。正式用 our leaving，口语可能用 us leaving。",
+        "our leaving 是物主限定词 + -ing 短语，既作 appreciated 的宾语，也指出动作由谁做。",
+        "appreciate 不用 appreciate + 人 + to do 的结构表达感激某人做了事；want 等动词才可使用类似形式。",
+        "our 是物主限定词，不能直接给不定式 to leave 作主语；改为 our leaving 才构成这里需要的 -ing 短语。"
+      ],
+      "focus": "动名词复合结构",
+      "category": "语法"
+    },
+    {
+      "stem": "____ to win the conservation grant next spring, the museum would hire a second paper conservator.",
+      "options": [
+        "Were the museum",
+        "Had the museum",
+        "Should the museum",
+        "The museum were"
+      ],
+      "answer": 0,
+      "translation": "假如这家博物馆明年春天能拿到这笔文物保护拨款，就会再聘一位纸质文物修复师。",
+      "explanation": "Were the museum to win = If the museum were to win。next spring 指向将来，would 表示假设的后果。",
+      "rationale": [
+        "Were + 主语 + to do 是省略 if 的假设条件句，和后面的 would hire 呼应。",
+        "Had 倒装作条件时，典型形式是 Had the museum won；本题空后已经有 to win，而且情境指向将来。",
+        "Should 省略 if 的倒装后直接加动词原形，写 Should the museum win，而非 Should the museum to win。",
+        "主语在 were 前又没有 if，不能构成题干所需的倒装条件从句。"
+      ],
+      "focus": "Were + 主语 + to do",
+      "category": "语法"
+    },
+    {
+      "stem": "____ was agreed at Monday's meeting, the workshop will start at ten rather than nine.",
+      "options": [
+        "Which",
+        "It",
+        "What",
+        "As"
+      ],
+      "answer": 3,
+      "translation": "按照周一会议上商定的安排，工作坊将改为十点开始，而不是九点。",
+      "explanation": "As was agreed 放在句首，对随后整件事说明「正如事先商定的那样」，不与主句构成逗号拼接。",
+      "rationale": [
+        "which 可以指代一个完整事件，不过通常要放在该分句之后，如 The workshop will start at ten, which …。",
+        "It was agreed 自成完整分句，不能只靠逗号接后面另一个独立分句；若改成 It was agreed that … 则可。",
+        "What was agreed 意为「商定的内容」，是一个名词性成分，不能直接当作这种评述从句来修饰后面的整句。",
+        "As was agreed 表「正如商定的那样」，连同 was agreed 对后面的时间安排作说明。"
+      ],
+      "focus": "as 引出对整句的评述",
+      "category": "语法"
+    }
+  ]
+}

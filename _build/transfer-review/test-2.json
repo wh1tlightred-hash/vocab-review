@@ -1,0 +1,226 @@
+{
+  "notes": [
+    {
+      "title": "popular with：受哪个群体欢迎",
+      "rule": "popular with/among + 人群；popular for + 受欢迎的原因或特色。",
+      "example": "The late-night bus is popular with students for its low fare.",
+      "trap": "遇到人群不能机械选某一个介词：with 和 among 在许多句子里都成立，不应并列为单选选项。"
+    },
+    {
+      "title": "命令型虚拟：从句用原形",
+      "rule": "request、require、recommend 等表达要求或建议时，that 从句可用动词原形，也可用 should + 原形；被动是 (should) be done。",
+      "example": "The committee requested that the draft be circulated before Friday.",
+      "trap": "先辨词义：suggest 表示迹象表明时，不自动触发虚拟语气。"
+    },
+    {
+      "title": "equivalent to：等同于",
+      "rule": "be equivalent to + 名词短语；名词形式 the equivalent of + 名词短语。",
+      "example": "A fortnight is equivalent to two weeks.",
+      "trap": "不要把形容词 equivalent 后的 to 与名词 equivalent 后的 of 混用。"
+    },
+    {
+      "title": "beyond one’s wildest dreams",
+      "rule": "表示超出某人最放胆的想象，通常形容结果好得出乎意料；所有格随指代变化。",
+      "example": "The turnout was beyond the volunteers’ wildest dreams.",
+      "trap": "in one’s wildest dreams 放在 never/not 等否定语境中，表示无论如何也想不到。"
+    },
+    {
+      "title": "require sth of sb / require sb to do",
+      "rule": "前者从某人身上要求某种品质、能力或表现；后者要求某人实施某个动作。",
+      "example": "The role requires patience of anyone who takes it on.",
+      "trap": "选介词前先看结构；require the applicant to wait 不用换成 require waiting of the applicant。"
+    },
+    {
+      "title": "take effect / put sth into effect",
+      "rule": "规则作主语时可说 take effect，表示生效；put sth into effect 有施行者，也要交代被实施的事物。",
+      "example": "The new refund policy takes effect next month.",
+      "trap": "take effect 不等于 take action；后者说人或机构采取行动。"
+    },
+    {
+      "title": "内容从句 vs 定语从句",
+      "rule": "内容从句给出 claim、idea、news 等名词的具体内容，that 本身不占从句成分；定语从句的关系词占一个位置。",
+      "example": "The claim that the roof leaked was false. / The claim that we checked was false.",
+      "trap": "不能单凭先行名词判断，要检查从句里有没有空成分。"
+    },
+    {
+      "title": "独立主格：分词自带逻辑主语",
+      "rule": "名词或代词 + 分词可作背景状语；主动常用 -ing，先完成的被动可用 having been done。",
+      "example": "The final receipt having been filed, the accountant closed the case.",
+      "trap": "看分词前的名词能否独立充当逻辑主语；不是把动作硬归给主句主语。"
+    },
+    {
+      "title": "even so / even though：先看有没有完整从句",
+      "rule": "even so 回指上句，表示「即便如此」，可用逗号和后面主句分开。even though 则是从属连词，后面先跟一个有主谓的让步从句。",
+      "example": "The room was small. Even so, it felt comfortable. / Even though the room was small, it felt comfortable.",
+      "trap": "still 可表「仍然」；therefore 是结果关系，不是让步；though 作「不过」时也可放句末。"
+    },
+    {
+      "title": "confess to doing / having done",
+      "rule": "confess to 中的 to 是介词，后接名词、doing 或 having done。完成动名词突出承认的行为发生在先；一般动名词也可借上下文表达先后。",
+      "example": "She confessed to deleting the old file. / She confessed to having deleted it before the review.",
+      "trap": "confessed to being misled 表承认「自己受骗」，不是承认自己骗别人。"
+    }
+  ],
+  "questions": [
+    {
+      "stem": "The library’s new evening hours are especially ___ with students who work during the day.",
+      "options": [
+        "partial",
+        "popular",
+        "familiar",
+        "keen"
+      ],
+      "answer": 1,
+      "translation": "图书馆新的晚间开放时段尤其受白天上班的学生欢迎。",
+      "explanation": "with 后面是觉得它好用的人群；be popular with 表示受某类人欢迎。",
+      "rationale": [
+        "partial to 表偏爱，主语是偏爱的人。",
+        "popular with 表受某群体欢迎，此处是晚间时段受欢迎。",
+        "人可以 be familiar with 某物；事物为某人所熟悉通常用 familiar to。",
+        "keen on 表热衷，主语通常是产生兴趣的人。"
+      ],
+      "focus": "popular with",
+      "category": "词汇"
+    },
+    {
+      "stem": "The curator formally requested that each crate ___ before it was carried upstairs.",
+      "options": [
+        "is labelled",
+        "will be labelled",
+        "has been labelled",
+        "be labelled"
+      ],
+      "answer": 3,
+      "translation": "馆长正式要求，每只装运箱搬上楼前都要贴上标签。",
+      "explanation": "requested 表要求，that 从句用原形；箱子承受贴标签动作，用 be labelled。",
+      "rationale": [
+        "is 不符合本题正式要求结构的原形。",
+        "will 表将来，不用于这一命令型虚拟构式。",
+        "has been 表已经完成，也不是该结构要求的原形。",
+        "be labelled 是原形被动，表示应当给每只箱子贴标签。"
+      ],
+      "focus": "mandative subjunctive",
+      "category": "语法"
+    },
+    {
+      "stem": "Under the exchange scheme, one credit is equivalent ___ twelve hours of supervised training.",
+      "options": [
+        "to",
+        "of",
+        "at",
+        "for"
+      ],
+      "answer": 0,
+      "translation": "按这项兑换制度，一个学分相当于十二小时的指导训练。",
+      "explanation": "equivalent 作表语形容词，后用 to 引出等值项目。",
+      "rationale": [
+        "be equivalent to 是此处正确搭配。",
+        "of 可用于 the equivalent of；这里没有名词 equivalent。",
+        "at 可见于 at a rate of，不能接在 equivalent 后引出等值项。",
+        "for 可用于 exchange A for B，不用于 be equivalent 后。"
+      ],
+      "focus": "equivalent to",
+      "category": "词汇"
+    },
+    {
+      "stem": "We never imagined raising enough for three school pianos; that result was ___ our wildest dreams.",
+      "options": [
+        "under",
+        "along",
+        "beyond",
+        "within"
+      ],
+      "answer": 2,
+      "translation": "我们原本希望筹够买一架学校钢琴的钱，结果筹到的钱够买三架，远超我们的想象。",
+      "explanation": "one 对 three 是超预期；beyond one’s wildest dreams 是固定搭配。",
+      "rationale": [
+        "under 表在下方或受某条件约束，不能构成此习语。",
+        "along 表沿着，不表达超出想象。",
+        "beyond 表超越，合用表示结果好得超过最乐观的想象。",
+        "within 表在范围以内，方向与这里的超预期相反。"
+      ],
+      "focus": "beyond one’s wildest dreams",
+      "category": "词汇"
+    },
+    {
+      "stem": "The position requires a high degree of patience ___ anyone who accepts it.",
+      "options": [
+        "by",
+        "of",
+        "from among",
+        "upon"
+      ],
+      "answer": 1,
+      "translation": "这个岗位要求任何接受这份工作的人都非常有耐心。",
+      "explanation": "patience 是要求的品质，anyone 是被提出要求的人；require sth of sb。",
+      "rationale": [
+        "by 常用来引出被动句施动者，这里是主动句。",
+        "of 引出被要求具备耐心的人。",
+        "from among 表从某群体中挑选，句中并没有筛选对象。",
+        "upon 可见于 impose a burden upon sb，不与 require 这样搭配。"
+      ],
+      "focus": "require sth of sb",
+      "category": "词汇"
+    },
+    {
+      "stem": "The updated ferry timetable will ___ automatically when the clocks change.",
+      "options": [
+        "take action",
+        "bring into force",
+        "carry out",
+        "take effect"
+      ],
+      "answer": 3,
+      "translation": "调整后的渡轮时刻表将在时钟切换时自动生效。",
+      "explanation": "时刻表是生效的事物；take effect 可不加宾语。",
+      "rationale": [
+        "take action 是采取行动，主语通常是人或机构。",
+        "bring into force 是使某政策生效，需要实施者和宾语。",
+        "carry out 是执行，要有人执行某项计划。",
+        "take effect 表生效，时刻表作主语正合适。"
+      ],
+      "focus": "take effect",
+      "category": "词汇"
+    },
+    {
+      "stem": "The rumour ___ the sports hall would close for a month turned out to be false.",
+      "options": [
+        "that",
+        "which",
+        "where",
+        "what"
+      ],
+      "answer": 0,
+      "translation": "体育馆将关闭一个月的传言最终被证实不实。",
+      "explanation": "the sports hall would close for a month 成分完整，给出 rumour 的内容，用 that。",
+      "rationale": [
+        "that 只引出内容，不占从句成分。",
+        "which 若作关系代词要在从句里承担成分；这里没有供它承担的空位。",
+        "where 表地点，在这里既不表示地点，也不引出传言内容。",
+        "what 通常引出自身承担成分的名词性结构，原从句不缺成分。"
+      ],
+      "focus": "content clause",
+      "category": "语法"
+    },
+    {
+      "stem": "All the windows ___ shut before the storm arrived, the caretaker went home without worrying about the rain.",
+      "options": [
+        "having locked",
+        "locked them",
+        "having been locked",
+        "were locking"
+      ],
+      "answer": 2,
+      "translation": "风暴到来前，所有窗户都已锁好，管理员放心地回家了，不再担心雨水。",
+      "explanation": "分词自带主语 all the windows；窗户被锁，且锁窗早于回家，用 having been locked。",
+      "rationale": [
+        "having locked 是主动完成式，会变成窗户主动锁了什么。",
+        "locked them 会把前半段变成没有连词连接的有限分句，而且 windows 不会去锁别的东西。",
+        "having been locked 是完成被动，符合窗户承受动作和前后时间。",
+        "were locking 是有限谓语，也误将窗户写成主动进行锁闭动作。"
+      ],
+      "focus": "absolute participle",
+      "category": "语法"
+    }
+  ]
+}
