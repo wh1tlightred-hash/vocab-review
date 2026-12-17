@@ -1,0 +1,722 @@
+[
+  {
+    "stem": "Please ___ the tripod by five centimetres so that the entire mural fits in the frame.",
+    "options": [
+      "raise",
+      "rise",
+      "arise",
+      "arouse"
+    ],
+    "answer": 0,
+    "translation": "请把三脚架抬高五厘米，好让整幅壁画入镜。",
+    "explanation": "raise + 宾语，表示把某物抬高。",
+    "rationale": [
+      "抬高；可直接接 tripod，并用 by 给出高度差。",
+      "升高；通常不及物，应用于物体自行上升。",
+      "出现；常说 problems arise，不接要抬高的物体。",
+      "唤起；arouse interest 是引起兴趣，不指抬高实物。"
+    ],
+    "focus": "raise",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "It was ___ of Bea to reserve a quiet seat for a colleague who gets headaches in noisy rooms.",
+    "options": [
+      "considerable",
+      "considering",
+      "considerate",
+      "considered"
+    ],
+    "answer": 2,
+    "translation": "贝娅给一位在吵闹房间会头疼的同事留了一个安静的座位，真体贴。",
+    "explanation": "for a colleague 给出替他人着想的语境；It was considerate of sb to do。",
+    "rationale": [
+      "相当大的；修饰数量或程度，如 considerable effort。",
+      "考虑到；可作介词，如 considering the circumstances。",
+      "体贴的；说明贝娅照顾同事的不适。",
+      "经过深思熟虑的；常搭配 opinion，不用这个结构评价体贴。"
+    ],
+    "focus": "considerate",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "The gallery paid an annual premium to ___ its collection against fire damage.",
+    "options": [
+      "assure",
+      "reassure",
+      "ensure",
+      "insure"
+    ],
+    "answer": 3,
+    "translation": "画廊每年付一笔保费，为藏品投保火灾险。",
+    "explanation": "premium 指保费；insure sth against sth 为某物投保某项风险。",
+    "rationale": [
+      "向某人保证；assure visitors that…，不以藏品为受话人。",
+      "使某人安心；reassure the owners，不等于投保。",
+      "确保；ensure that the alarm works，不表示买保险。",
+      "投保；宾语是财产，against 后面是承保风险。"
+    ],
+    "focus": "insure",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "The technician desoldered one faulty electronic ___ and fitted a replacement in its place.",
+    "options": [
+      "component",
+      "ingredient",
+      "fragment",
+      "instalment"
+    ],
+    "answer": 0,
+    "translation": "技术员拆焊了一只故障电子元件，并在原位装上替换件。",
+    "explanation": "electronic component 指电子元件，能拆焊并更换。",
+    "rationale": [
+      "部件；electronic component 对应可独立更换的元件。",
+      "配料；ingredient in a recipe 指食谱中的原料。",
+      "碎片；a fragment of glass 指残片，不是具备功能的元件。",
+      "一期；an instalment of a loan 指分期付款的一期。"
+    ],
+    "focus": "component",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The microphone stayed on without a single pause, producing one ___ recording rather than separate clips.",
+    "options": [
+      "periodic",
+      "sporadic",
+      "continuous",
+      "intermittent"
+    ],
+    "answer": 2,
+    "translation": "麦克风始终开着，没有一次停顿，录下了连续的一段音频，而不是几个独立片段。",
+    "explanation": "without a single pause 是无中断的直接线索，continuous recording 指连续录制。",
+    "rationale": [
+      "周期性的；periodic checks 定期检查，每次之间有间隔。",
+      "零星的；sporadic activity 不规则且不连续。",
+      "连续不间断的；符合一段音频、没有停顿。",
+      "间歇的；intermittent noise 指断断续续的噪声。"
+    ],
+    "focus": "continuous",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "With the footbridge closed for repairs, the organisers had to ___ the walking tour until Sunday.",
+    "options": [
+      "put out",
+      "put off",
+      "put away",
+      "put up with"
+    ],
+    "answer": 1,
+    "translation": "由于人行桥关闭维修，组织者只好把徒步游推迟到周日。",
+    "explanation": "until Sunday 指新的举办时间；put off a tour 意为推迟。",
+    "rationale": [
+      "熄灭或发布；put out a fire 指灭火，不能表达改期。",
+      "推迟；put off sth until…，与新的日期相配。",
+      "收好；put away tools 指收拾工具，不表示给活动改期。",
+      "忍受；put up with noise 指忍受噪音，不表示延期。"
+    ],
+    "focus": "put off",
+    "category": "短语动词"
+  },
+  {
+    "stem": "The instructor drew a simple diagram to ___ the myth that heavier objects always fall faster.",
+    "options": [
+      "expel",
+      "repel",
+      "compel",
+      "dispel"
+    ],
+    "answer": 3,
+    "translation": "老师画了张简单的图，破除物体越重下落就越快的错误观念。",
+    "explanation": "dispel a myth 表示消除错误观念。",
+    "rationale": [
+      "驱逐；expel a pupil 指开除学生，myth 不是被赶走的人。",
+      "驱赶或排斥；repel insects 指驱虫，不用来消除观念。",
+      "迫使；compel sb to act，要有人执行动作。",
+      "驱散或消除；dispel a myth 对应纠正误解。"
+    ],
+    "focus": "dispel",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "In civics class, the teacher cited voting as an example of a ___ duty.",
+    "options": [
+      "civic",
+      "civil",
+      "civilian",
+      "civilised"
+    ],
+    "answer": 0,
+    "translation": "在公民教育课上，老师举投票为例来说明什么是公民义务。",
+    "explanation": "vote 和 citizens 指公共事务中的公民责任；civic duty 是对应的常用搭配。",
+    "rationale": [
+      "civic 表与公民及公共事务有关；civic duty 常指投票、参与社区等公民责任。",
+      "公民的、民事的；如 civil rights 或 civil law，此处搭配是 civic duty。",
+      "非军人的；civilian workers 区分军民，句子未谈军事。",
+      "文明的；civilised behaviour 评价举止，不指公民义务。"
+    ],
+    "focus": "civic",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "The review praises the novel’s subtle ___ of its narrator, who is revealed through small habits rather than direct description.",
+    "options": [
+      "characteristic",
+      "character",
+      "characterisation",
+      "charisma"
+    ],
+    "answer": 2,
+    "translation": "书评称赞小说对叙述者的细腻刻画，人物形象是通过细小的习惯而非直接描写呈现的。",
+    "explanation": "线索是作者如何塑造人物；characterisation of a narrator 指人物刻画。",
+    "rationale": [
+      "特征；a characteristic of the narrator 指叙述者本身的某个特征，不是塑造手法。",
+      "性格或人物；character 不是刻画过程。",
+      "人物刻画；吻合 through small habits 说明的创作手法。",
+      "个人魅力；charisma 指吸引力，不指创作处理。"
+    ],
+    "focus": "characterisation",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "The final scene leaves the audience in ___ about whether the missing diver is still alive.",
+    "options": [
+      "suspension",
+      "suspense",
+      "suspicion",
+      "suppression"
+    ],
+    "answer": 1,
+    "translation": "最后一幕留下悬念，观众还不知道失踪的潜水员是否活着。",
+    "explanation": "leave sb in suspense 指让人处在紧张等待或悬念中。",
+    "rationale": [
+      "暂停、停职或悬架；suspension of service 是暂停服务。",
+      "悬念；leave the audience in suspense 符合结局悬而未决。",
+      "怀疑；under suspicion 表示受到怀疑，不指不知道结局的状态。",
+      "压制；suppression of evidence 指压下证据，不是观众等待。"
+    ],
+    "focus": "suspense",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "The jury will ___ this year’s translation prize to the writer of the winning entry.",
+    "options": [
+      "reward",
+      "reimburse",
+      "refund",
+      "award"
+    ],
+    "answer": 3,
+    "translation": "评委会将把今年的翻译奖颁给获奖作品的作者。",
+    "explanation": "award a prize to sb 表示正式把奖项授予某人。",
+    "rationale": [
+      "奖励；常说 reward sb for sth，直接宾语通常是受奖的人。",
+      "报销；reimburse sb for expenses，译者不是在报销费用。",
+      "退款；refund the fee 表示退回款项，奖项不是付款。",
+      "授予；award a prize to sb，奖项是直接宾语。"
+    ],
+    "focus": "award",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The lecture became a ___ debate when nearly every student began offering examples and challenging the speaker’s claims.",
+    "options": [
+      "lively",
+      "live",
+      "alive",
+      "living"
+    ],
+    "answer": 0,
+    "translation": "几乎每位学生都开始举例并质疑演讲者的观点，讲座变成了一场热烈的辩论。",
+    "explanation": "参与踊跃、交锋频繁说明讨论热烈，搭配 lively debate。",
+    "rationale": [
+      "热烈的；lively debate 描写互动气氛。",
+      "现场的或直播的；live broadcast 强调同步播出，本题线索是热烈程度。",
+      "活着的；通常作表语，如 stay alive。",
+      "活着的或现存的；living species 不表示辩论热烈。"
+    ],
+    "focus": "lively",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "The seminar covers ___ Greek, the ancient form of the language used by Plato, rather than the Greek spoken today.",
+    "options": [
+      "classic",
+      "classified",
+      "classical",
+      "classless"
+    ],
+    "answer": 2,
+    "translation": "这门研讨课讲古典希腊语，也就是柏拉图使用的古代语言，而不是今天说的希腊语。",
+    "explanation": "古今对照明确；Classical Greek 是学科名称。",
+    "rationale": [
+      "典型的或经典的；classic example 不用于这一语言阶段名称。",
+      "机密的或已归类的；classified files 不是古代语言。",
+      "古典的；Classical Greek 专指一段历史时期的希腊语。",
+      "无阶级的；classless society 与语言时代无关。"
+    ],
+    "focus": "classical",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "The council has yet to announce the ___ of the vote: no one knows whether the proposal passed.",
+    "options": [
+      "outbreak",
+      "outcome",
+      "outlet",
+      "outset"
+    ],
+    "answer": 1,
+    "translation": "议会还没公布投票结果，没人知道提案是否通过。",
+    "explanation": "是否通过是投票的结果；the outcome of the vote。",
+    "rationale": [
+      "爆发；an outbreak of flu 指流感暴发。",
+      "结果；outcome of the vote 说明通过与否。",
+      "出口、门店或渠道；a retail outlet 不是投票结果。",
+      "开端；at the outset 指一开始，题目问最终结果。"
+    ],
+    "focus": "outcome",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "From the ___, the planners agreed that the museum would remain open throughout the renovation.",
+    "options": [
+      "onset",
+      "outset",
+      "offset",
+      "aftermath"
+    ],
+    "answer": 1,
+    "translation": "从一开始，规划人员就一致同意博物馆在翻修期间照常开放。",
+    "explanation": "from the outset 指从一项计划或过程的起点起；这里谈的是最初就达成的决定。",
+    "rationale": [
+      "onset 多说某种状态开始，如 at the onset of symptoms；这里是规划工作起初定下的原则。",
+      "outset 指工作或事件的起点；from the outset 对应从计划开始就达成一致。",
+      "offset 常指抵消的量或位置偏移，如 offset the cost；这里无补偿或位置关系。",
+      "aftermath 常指事故等发生后的余波；此处谈翻修计划的开端，不是事后影响。"
+    ],
+    "focus": "outset",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "Cost is only one ___ for selecting a contractor; safety and reliability count too.",
+    "options": [
+      "criteria",
+      "criterion",
+      "credential",
+      "creed"
+    ],
+    "answer": 1,
+    "translation": "费用只是选择承包商的一项标准；安全性和可靠性也很重要。",
+    "explanation": "one 需要单数；判断依据是 criterion。",
+    "rationale": [
+      "标准的复数；不可说 one criteria。",
+      "单数的标准；费用是多项评价依据之一。",
+      "资质证明；如 a professional credential，费用不是承包商出示的资质。",
+      "信条；a political creed 与筛选依据无关。"
+    ],
+    "focus": "criterion",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "The seedlings were kept alive during the polar winter with ___ light from LED lamps.",
+    "options": [
+      "fake",
+      "false",
+      "artificial",
+      "fictitious"
+    ],
+    "answer": 2,
+    "translation": "在极地冬季，幼苗靠 LED 灯发出的人工光照存活了下来。",
+    "explanation": "from LED lamps 标明是人造光；artificial light。",
+    "rationale": [
+      "伪造的；fake ID 指为了冒充真的而伪造的证件，灯发出的光是真实的。",
+      "错误的或假的；false statement 指虚假陈述，光不是陈述。",
+      "人造的；artificial light 与自然光相对。",
+      "虚构的；fictitious character 存在于故事里，光确实照到了幼苗。"
+    ],
+    "focus": "artificial",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "To close the pop-up tent, follow the opening steps in ___ order, starting with the very last step.",
+    "options": [
+      "reverse",
+      "contrary",
+      "adverse",
+      "diverse"
+    ],
+    "answer": 0,
+    "translation": "要收起弹开式帐篷，请从最后一步开始，按与打开时相反的顺序操作。",
+    "explanation": "从末步开始倒着做；in reverse order 是逆序的固定搭配。",
+    "rationale": [
+      "反向的；reverse order 正是从末尾往前。",
+      "相悖的；contrary to expectations 指与预期相反，不构成此处搭配。",
+      "不利的；adverse conditions 指恶劣条件，不表逆序。",
+      "多样的；diverse backgrounds 指不同背景，不指顺序。"
+    ],
+    "focus": "reverse",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "After losing money on an untested supplier, the owner became ___ about paying in advance and demanded proof of delivery first.",
+    "options": [
+      "careless",
+      "curious",
+      "casual",
+      "cautious"
+    ],
+    "answer": 3,
+    "translation": "在一个未经考察的供应商那里亏了钱以后，店主对预付款变得谨慎，坚持先看交货证明。",
+    "explanation": "先要交货证明是防风险；be cautious about doing 对某事谨慎。",
+    "rationale": [
+      "粗心的；careless with money 表示管钱不谨慎，与先核实相反。",
+      "好奇的；curious about the process 指想了解流程，不表示防损失。",
+      "随意的；casual about deadlines 指不认真看待期限，和严谨核查不符。",
+      "谨慎的；cautious about paying 对付款有所顾虑并核实。"
+    ],
+    "focus": "cautious",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The archivist compared ink samples and handwriting to determine whether the letter was an ___ document from 1910 or a modern forgery.",
+    "options": [
+      "automatic",
+      "alternative",
+      "authentic",
+      "arbitrary"
+    ],
+    "answer": 2,
+    "translation": "档案管理员比对墨水样本和笔迹，判断这封信是 1910 年的真迹还是现代伪造品。",
+    "explanation": "modern forgery 提供反义线索；authentic document 指真实原件。",
+    "rationale": [
+      "自动的；automatic update 与真伪判断无关。",
+      "可供替代的；an alternative approach 指另一种办法。",
+      "真实可信的；authentic document 与伪造品相对。",
+      "随意的、武断的；arbitrary decision 不形容文书真假。"
+    ],
+    "focus": "authentic",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "Decades of honest bookkeeping earned the cooperative a ___ for integrity among local growers.",
+    "options": [
+      "reputation",
+      "reception",
+      "repetition",
+      "representation"
+    ],
+    "answer": 0,
+    "translation": "几十年来诚信记账，为这家合作社在当地种植户中赢得了诚实守信的名声。",
+    "explanation": "earn a reputation for + 品质；among 说明谁有这种评价。",
+    "rationale": [
+      "名声；a reputation for integrity 正对应当地人对其诚信的看法。",
+      "接待或反响；a warm reception 不是经多年累积的品格声誉。",
+      "重复；repetition of a task 不是旁人评价。",
+      "代表或呈现；representation in parliament 指议会代表权。"
+    ],
+    "focus": "reputation",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "The part-time usher was paid an hourly ___ of twelve pounds for each shift he worked.",
+    "options": [
+      "salary",
+      "wage",
+      "fare",
+      "tip"
+    ],
+    "answer": 1,
+    "translation": "这位兼职引座员按实际工作班次计薪，时薪为十二英镑。",
+    "explanation": "hourly wage 指按小时核算的工资。",
+    "rationale": [
+      "薪金；annual salary 通常按固定周期，不取代此处 hourly wage 的常用搭配。",
+      "工资；hourly wage 表按时计薪。",
+      "车费；bus fare 是乘客支付的钱，不是雇主付的工资。",
+      "小费；tip 常由顾客额外给，不是固定时薪。"
+    ],
+    "focus": "wage",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The teacher asked us to leave a wide ___ down the left-hand side of the page for written comments.",
+    "options": [
+      "border",
+      "rim",
+      "surface",
+      "margin"
+    ],
+    "answer": 3,
+    "translation": "老师让我们在纸张左侧留出宽页边，方便写评语。",
+    "explanation": "供批注的纸上空白是 margin。",
+    "rationale": [
+      "边界或装饰边；a decorative border 指装饰线，不是留给批注的页边空白。",
+      "边缘或轮缘；the rim of a cup 指杯口。",
+      "表面；the surface of a page 泛指整个纸面。",
+      "页边空白；leave a wide margin 与用途、位置均相配。"
+    ],
+    "focus": "margin",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The insurer classified the collision as a traffic ___, not a deliberate attack.",
+    "options": [
+      "intention",
+      "event",
+      "circumstance",
+      "accident"
+    ],
+    "answer": 3,
+    "translation": "保险公司把这次碰撞归类为交通事故，而不是蓄意袭击。",
+    "explanation": "题干强调非蓄意碰撞及保险分类；traffic accident 是特定名称。",
+    "rationale": [
+      "意图；have no intention of doing 表无意做某事，不指已经发生的碰撞。",
+      "事件或活动；sporting event 常指组织好的活动。",
+      "情况；under these circumstances 在这些情况下，不能构成事故类别。",
+      "事故；traffic accident 明确指非蓄意的交通碰撞。"
+    ],
+    "focus": "accident",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The gradual ___ by which ice turns to liquid water at room temperature is called melting.",
+    "options": [
+      "procedure",
+      "process",
+      "proceeding",
+      "protocol"
+    ],
+    "answer": 1,
+    "translation": "冰在室温下逐渐变成液态水的过程称为融化。",
+    "explanation": "自然变化不是人规定的步骤；melting is a process。",
+    "rationale": [
+      "程序；follow a procedure 强调人为规定的操作。",
+      "过程；gradual process 描写物质状态逐渐变化。",
+      "诉讼或会议进程；legal proceedings 指法律程序。",
+      "规程；lab protocol 是实验操作规定，不是自然变化。"
+    ],
+    "focus": "process",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "A major health ___ of regular walking is that it can help lower blood pressure.",
+    "options": [
+      "profit",
+      "revenue",
+      "interest",
+      "benefit"
+    ],
+    "answer": 3,
+    "translation": "经常步行的一项主要健康益处是，它能帮助降低血压。",
+    "explanation": "血压降低是健康益处；health benefit。",
+    "rationale": [
+      "利润；net profit 属于财务指标。",
+      "收入；tax revenue 指税收，没有相关收款。",
+      "兴趣、利益或利息；earn interest 指获得利息，不表示一项健康改善。",
+      "益处；health benefit 描写步行带来的正面健康影响。"
+    ],
+    "focus": "benefit",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The revised access rules will ___ automatically at midnight, without anyone touching the control panel.",
+    "options": [
+      "put into practice",
+      "carry into effect",
+      "take effect",
+      "bring into force"
+    ],
+    "answer": 2,
+    "translation": "修订后的门禁规则将在午夜自动生效，无需任何人操作控制面板。",
+    "explanation": "规则是主语，自行生效须用不及物表达 take effect。",
+    "rationale": [
+      "付诸实践；put a plan into practice 需要人执行。",
+      "实施；carry a policy into effect 需要实施者和宾语。",
+      "生效；take effect 不要求施行者作主语。",
+      "使生效；bring sth into force 要以规则为宾语。"
+    ],
+    "focus": "take effect",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "The old microscope ___ nearly half the bench, leaving barely enough room for the notebook.",
+    "options": [
+      "took on",
+      "took over",
+      "took after",
+      "took up"
+    ],
+    "answer": 3,
+    "translation": "这台旧显微镜占了差不多半张工作台，剩下的空间勉强能放下笔记本。",
+    "explanation": "后半句点出空间不足，take up + 空间表占据。",
+    "rationale": [
+      "承担或呈现；take on a role 指承担角色，不表占地。",
+      "接管；take over a laboratory 是接管管理活动，此处是物理空间。",
+      "长得像；take after a parent 指相貌或性格像父母。",
+      "占据；take up half the bench 对应剩余空间有限。"
+    ],
+    "focus": "take up",
+    "category": "短语动词"
+  },
+  {
+    "stem": "The maintenance team could not ___ the missing readings until it discovered a loose connection.",
+    "options": [
+      "account for",
+      "count on",
+      "look after",
+      "make for"
+    ],
+    "answer": 0,
+    "translation": "维护团队发现一个接头松动之后，才弄清读数缺失的原因。",
+    "explanation": "找到接头松动这一原因；account for + 异常表示解释。",
+    "rationale": [
+      "解释；account for the missing readings 即说明数据为何缺失。",
+      "依靠；count on sb 不是解释故障。",
+      "照料；look after equipment 可指照管设备，与弄清原因不同。",
+      "朝……走或促成；make for the exit 不指解释现象。"
+    ],
+    "focus": "account for",
+    "category": "短语动词"
+  },
+  {
+    "stem": "The confusion did not result from anyone ignoring the instructions; it ___ a printing error in the timetable.",
+    "options": [
+      "led to",
+      "brought about",
+      "stemmed from",
+      "turned into"
+    ],
+    "answer": 2,
+    "translation": "混乱不是因为有人忽略说明，而是因为时间表印错了。",
+    "explanation": "printing error 是原因；stem from 表示源于。",
+    "rationale": [
+      "导致；lead to 后接结果，会颠倒因果。",
+      "引起；bring about 也把宾语当结果。",
+      "起因于；stem from 让后面的印刷错误充当原因。",
+      "变成；turn into 指事物改变形态，不表示溯源。"
+    ],
+    "focus": "stem from",
+    "category": "短语动词"
+  },
+  {
+    "stem": "The lead scientist gave full ___ to the technicians for repairing the equipment overnight.",
+    "options": [
+      "charge",
+      "credit",
+      "notice",
+      "focus"
+    ],
+    "answer": 1,
+    "translation": "首席科学家充分肯定了技术员连夜修好设备的功劳。",
+    "explanation": "give credit to sb for doing 表示承认某人对成就的贡献。",
+    "rationale": [
+      "负责或收费；put sb in charge 表示让某人负责，题目是事后肯定贡献。",
+      "功劳、认可；give full credit to… for… 完整符合结构。",
+      "通知、注意；give notice 指通知或提出离职，不等于表扬。",
+      "重点；focus on equipment 指聚焦设备，不表达归功。"
+    ],
+    "focus": "credit",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "The coating is highly ___ to scratches, so transport the panels in soft sleeves.",
+    "options": [
+      "subjective",
+      "substantial",
+      "successive",
+      "susceptible"
+    ],
+    "answer": 3,
+    "translation": "这层涂层很容易被划伤，所以运输面板时要套上软保护套。",
+    "explanation": "软套能防刮；susceptible to scratches 表容易受刮伤。",
+    "rationale": [
+      "主观的；subjective judgment 是主观判断。",
+      "大量的或重大的；substantial damage 表损坏严重，不表示容易发生。",
+      "连续的；successive attempts 指接连几次尝试。",
+      "易受影响的；susceptible to 搭配损害种类。"
+    ],
+    "focus": "susceptible",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "The specialist refused to ___ antibiotics for a cold after confirming that it was caused by a virus.",
+    "options": [
+      "subscribe",
+      "proscribe",
+      "prescribe",
+      "transcribe"
+    ],
+    "answer": 2,
+    "translation": "专科医生确认这场感冒由病毒引起后，拒绝开抗生素。",
+    "explanation": "医生诊断、抗生素是药物，prescribe sth for a condition 表为某病开药。",
+    "rationale": [
+      "订阅、赞同；subscribe to a journal 或 subscribe to a theory。",
+      "禁止；proscribe a practice 是正式禁绝做法，不是医生开药。",
+      "开药；prescribe antibiotics for a condition。",
+      "转录；transcribe an interview 是把采访转换成文字，并非开药。"
+    ],
+    "focus": "prescribe",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "Our guest passes include ___ breakfast, so there is no charge for the morning buffet.",
+    "options": [
+      "complimentary",
+      "complementary",
+      "compulsory",
+      "compound"
+    ],
+    "answer": 0,
+    "translation": "我们的访客通行证包含免费早餐，所以早晨的自助餐不收费。",
+    "explanation": "no charge 是直接线索；complimentary breakfast 指赠送的早餐。",
+    "rationale": [
+      "免费的或表示赞美的；complimentary breakfast 取前者。",
+      "互补的；complementary skills 表技能相互补充，不是免费。",
+      "强制的；compulsory attendance 关乎义务，不关乎费用。",
+      "复合的；a compound word 指复合词。"
+    ],
+    "focus": "complimentary",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "The office manager ordered envelopes, letterhead and other ___ for the correspondence desk.",
+    "options": [
+      "station",
+      "stationary",
+      "statute",
+      "stationery"
+    ],
+    "answer": 3,
+    "translation": "办公室经理为收发信件的办公桌订购了信封、信笺和其他文具。",
+    "explanation": "信封和信笺是文具实例；stationery 是集合性的不可数名词。",
+    "rationale": [
+      "车站、站点或岗位；a train station 无法概括办公用品。",
+      "静止的；stationary vehicle 用作形容词，缺名词中心词。",
+      "成文法规；a statute 不是写信物料。",
+      "文具或信纸信封；能概括列举的两样东西。"
+    ],
+    "focus": "stationery",
+    "category": "形近词与词形"
+  },
+  {
+    "stem": "Please be ___ when you ask why Leo left the team; he does not want the matter discussed publicly.",
+    "options": [
+      "discrete",
+      "discreet",
+      "disposable",
+      "distinctive"
+    ],
+    "answer": 1,
+    "translation": "询问利奥为什么离队时，请谨慎低调些；他不希望这件事被公开讨论。",
+    "explanation": "not discussed publicly 指保密和分寸；be discreet when asking。",
+    "rationale": [
+      "分离的、独立的；discrete units 表互不相连。",
+      "谨慎低调的；符合不把谈话公开的要求。",
+      "可丢弃的；disposable cups 表一次性。",
+      "有辨识度的；distinctive voice 表特征明显，不表示守口如瓶。"
+    ],
+    "focus": "discreet",
+    "category": "形近词与词形"
+  }
+]

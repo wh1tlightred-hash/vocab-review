@@ -1,0 +1,677 @@
+{
+  "q50-G26-1": {
+    "translation": "因可能存在利益冲突，两名董事正式宣布将在合并案表决中弃权。",
+    "explanations": [
+      "abstain：abstain from voting 是表决语境的标准说法。",
+      "refrain：refrain from voting 也合语法，偏向克制不参与，未像 abstain 那样明确表示正式弃权。",
+      "detain：detain 是拘留，要有受事宾语。",
+      "retain：retain 表保留，不接 from doing 表弃权。"
+    ]
+  },
+  "q50-G26-2": {
+    "translation": "尽管记者含沙射影地挑衅，发言人还是忍住了，没有说出任何辩解的话。",
+    "explanations": [
+      "abstain：abstain from 也可表不做，常用于正式弃权或戒除；这里强调忍住。",
+      "refrain：manage to refrain from 表示克制住没有说。",
+      "detain：detain 表拘留，不能表达忍住。",
+      "retain：retain 表保留，不表达克制。"
+    ]
+  },
+  "q50-G26-3": {
+    "translation": "机场海关扣留了这名信使数小时，直到核实其外交证件的真伪。",
+    "explanations": [
+      "abstained：abstain 表自愿不做，不直接带被扣留的人。",
+      "refrained：refrain from 表克制不做，不及物。",
+      "detained：detain sb for several hours 表扣留某人数小时。",
+      "retained：retain 是留用或保留，不是依法拦下扣查。"
+    ]
+  },
+  "q50-G27-1": {
+    "translation": "经过数月充斥人身攻击和备忘录泄露事件的激烈谈判，两家媒体集团放弃了合并谈判。",
+    "explanations": [
+      "acrimonious：acrimonious 专指言辞尖刻、气氛充满怨愤的争执，呼应人身攻击。",
+      "hostile：hostile negotiations 也可能成立，偏敌对氛围，未特别突显言语尖刻。",
+      "antagonistic：antagonistic 强调对立，语义可近，不如参考答案具体。",
+      "vindictive：vindictive 含有报复心，题干未说明报复动机。"
+    ]
+  },
+  "q50-G27-2": {
+    "translation": "批评者谴责高层突然将举报人降职，认为这是出于报复心的打击报复。",
+    "explanations": [
+      "acrimonious：acrimonious 多描述尖刻的言辞或冲突。",
+      "hostile：hostile 表敌意，未点明报复动机。",
+      "antagonistic：antagonistic 表对立，未点明挟怨报复。",
+      "vindictive：vindictive 表挟怨报复，与针对举报人的打击相符。"
+    ]
+  },
+  "q50-G27-3": {
+    "translation": "沙漠多肉植物进化出厚厚的蜡质角质层，得以在原本严酷的环境中保存水分。",
+    "explanations": [
+      "acrimonious：acrimonious 指言辞尖刻，不形容自然环境严酷。",
+      "hostile：hostile environment 可指不利于生存的严酷环境。",
+      "antagonistic：antagonistic 指相互对立或拮抗，不是通常的环境搭配。",
+      "vindictive：vindictive 指有报复心，不用于无意志的自然环境。"
+    ]
+  },
+  "q50-G28-1": {
+    "translation": "导师用严厉却不失分寸的语气告诫研究生，提交稿件前要核实每一份一手资料。",
+    "explanations": [
+      "admonished：admonish sb to do 是告诫某人去做某事。",
+      "reprimanded：reprimand 常为已犯的错误而申斥，常接 for。",
+      "castigated：castigate 是严厉谴责，不是事前告诫去做。",
+      "chided：chide 多为责备而非训诫要求，常接 for。"
+    ]
+  },
+  "q50-G28-2": {
+    "translation": "这名医院管理人员泄露患者隐私后，受到医疗执照委员会的正式训诫，并被置于察看期。",
+    "explanations": [
+      "admonished：admonish 可用于警告，语境甚至可能成立；正式纪律处分更惯用 reprimand。",
+      "reprimanded：formally reprimand 表正式申斥，呼应执照委员会与察看处分。",
+      "castigated：castigate 强调严厉抨击，不是常用纪律处分类别。",
+      "chided：chide 责备程度通常偏轻，不贴合制度处分。"
+    ]
+  },
+  "q50-G28-3": {
+    "translation": "反对派议员在激烈的议会辩论中严厉抨击内阁，指责部长们在洪灾期间严重失职。",
+    "explanations": [
+      "admonished：admonish 偏告诫或申斥，语气不及这里的公开痛斥。",
+      "reprimanded：reprimand 偏正式训诫，反对派并非对内阁施行纪律处分。",
+      "castigated：castigate 表严厉谴责，呼应 scathing 及 gross negligence。",
+      "chided：chide 往往较轻，不能充分表达措辞的猛烈。"
+    ]
+  },
+  "q50-G29-1": {
+    "translation": "不负其恪守体育精神的名声，这位冠军获胜后表现得格外大度，还感谢对手激发了自己的最佳水平。",
+    "explanations": [
+      "altruistic：altruistic 强调为他人利益着想、不求自利，不专指胜者风度。",
+      "benevolent：benevolent 表善意或仁慈，不特指优势方宽宏。",
+      "philanthropic：philanthropic 指慈善公益，题中未涉及。",
+      "magnanimous：magnanimous in victory 指获胜时对对手宽宏大度。"
+    ]
+  },
+  "q50-G29-2": {
+    "translation": "质疑者想知道，这家科技巨头开办免费编程集训营，究竟纯粹出于利他动机，还是为了长期招募廉价劳动力。",
+    "explanations": [
+      "altruistic：altruistic motives 表利他动机，与为了自身利益的招聘策略对照。",
+      "benevolent：benevolent 也可表善意的动机，不过未突出不求自利。",
+      "philanthropic：philanthropic 可指公益动机，语境也说得通，范围偏慈善事业。",
+      "magnanimous：magnanimous 强调宽宏大度，题中无放下恩怨或优待对手。"
+    ]
+  },
+  "q50-G29-3": {
+    "translation": "这个新成立的慈善信托已承诺出资五千万美元，在农村建设诊所并资助传染病研究。",
+    "explanations": [
+      "altruistic：altruistic 可形容利他行为，不是常用公益信托名称。",
+      "benevolent：benevolent 也可指慈善性质，原题用 philanthropic 更直接描述大额公益资助。",
+      "philanthropic：philanthropic trust 指以慈善公益为目的的信托。",
+      "magnanimous：magnanimous 指个人处事宽宏，不表组织的公益性质。"
+    ]
+  },
+  "q50-G30-1": {
+    "translation": "物理学家把实验重复了三次，以确定这项异常读数究竟是真发现，还是由校准误差造成的。",
+    "explanations": [
+      "anomalous：anomalous reading 指偏离预期的读数，适合判断是发现还是误差。",
+      "erratic：erratic 偏来回不规律；仅一项异常不能说明波动。",
+      "eccentric：eccentric 多指举止古怪或物体偏心，非本句读数含义。",
+      "aberrant：aberrant 也可用于异常读数，不宜判绝对错误；anomalous 更惯用。"
+    ]
+  },
+  "q50-G30-2": {
+    "translation": "警方一看到这辆轿车毫无规律地在高速公路三条车道间来回变道，就立刻将它拦停。",
+    "explanations": [
+      "anomalous：anomalous 只表不合常态，不突出行驶轨迹忽左忽右。",
+      "erratic：erratic swerving 强调连续、不稳定且难以预料的急转。",
+      "eccentric：eccentric 常指人古怪，或机械部件偏心。",
+      "aberrant：aberrant 表偏离常态，不突出来回变动。"
+    ]
+  },
+  "q50-G30-3": {
+    "translation": "伦理委员会强调，这名研究者伪造数据并不是偶发的反常失误，而是蓄意违反学术诚信。",
+    "explanations": [
+      "anomalous：anomalous 也能指反常，语义可能接近；用于学术规范的行为偏离，参考答案更贴。",
+      "erratic：erratic 偏不稳定、难预料，此处是一件被否定为偶发的失误。",
+      "eccentric：eccentric 指古怪，不强调违反行为规范。",
+      "aberrant：aberrant 指偏离常态或规范，符合“反常失误”的对照。"
+    ]
+  },
+  "q50-G31-1": {
+    "translation": "历史学家普遍认为，1938年的《慕尼黑协定》是一场错误的尝试，企图牺牲小国利益来对一个扩张主义政权实行绥靖。",
+    "explanations": [
+      "appease：appease 可特指以让步满足对方；此历史背景中的常用词。",
+      "pacify：pacify 偏使局势平息或使人安静，不直接揭示让步。",
+      "mollify：mollify 偏消除愤怒，不突出政治让步。",
+      "placate：placate 偏安抚不满，也可能靠让步，不过历史术语通常用 appease。"
+    ]
+  },
+  "q50-G31-2": {
+    "translation": "北部地区爆发持续数周的暴力骚乱后，中央政府增派力量前去平息当地局势。",
+    "explanations": [
+      "appease：appease 偏通过退让安抚对方，不突出恢复地区秩序。",
+      "mollify：mollify 偏缓和人的愤怒，不宜直接指平定一个地区。",
+      "pacify：pacify a region 指平定动乱、恢复秩序。",
+      "placate：placate 偏安抚不满的人，不是控制该地区骚乱的常规搭配。"
+    ]
+  },
+  "q50-G31-3": {
+    "translation": "虽然首席执行官的诚恳道歉缓和了最激烈的批评者的怒气，仍有几名董事对重组计划持怀疑态度。",
+    "explanations": [
+      "pacify：pacify 更侧重使安静、恢复秩序，没有精确切入言辞缓和情绪。",
+      "mollify：mollify 指软化怒气，符合道歉的效果。",
+      "appease：appease 有时也可指安抚，偏满足要求或让步。",
+      "placate：placate 也可表示以道歉安抚，不可硬排，此题非完全唯一。"
+    ]
+  },
+  "q50-G32-1": {
+    "translation": "小企业抱怨，新颁布的合规规定给员工不足十人的公司增加了沉重的行政负担。",
+    "explanations": [
+      "arduous：arduous 表艰难费力，多修饰任务或过程。",
+      "strenuous：strenuous 偏体力或精神投入大，多修饰活动。",
+      "laborious：laborious 偏繁琐费工，多形容工作过程。",
+      "onerous：onerous burden 侧重职责或义务造成的沉重负担。"
+    ]
+  },
+  "q50-G32-2": {
+    "translation": "医生告诫他，在撕裂的韧带完全愈合之前不要进行任何剧烈运动。",
+    "explanations": [
+      "onerous：onerous 指义务或负担沉重，不表示运动强度。",
+      "strenuous：strenuous exercise 是剧烈运动的常用搭配。",
+      "laborious：laborious 指操作繁琐费工，不是医嘱中运动强度术语。",
+      "arduous：arduous 指整体艰辛，不能像 strenuous 一样直接指运动强度。"
+    ]
+  },
+  "q50-G32-3": {
+    "translation": "在自动扫描技术出现之前，人工交叉核对数千份人口普查档案是一项单调又费工的任务。",
+    "explanations": [
+      "laborious：laborious 强调大量繁琐的人工劳动，贴合逐份核对。",
+      "onerous：onerous 偏指令人负担沉重的职责或规定。",
+      "strenuous：strenuous 偏高强度，不特指繁琐重复。",
+      "arduous：arduous task 也成立，偏强调艰难和费力，没有 laborious 的繁琐意味。"
+    ]
+  },
+  "q50-G33-1": {
+    "translation": "作为法官，只要与案件有丝毫私下关联，他就严格遵守回避原则。",
+    "explanations": [
+      "assiduous：assiduous 偏长期勤勉，不特指遵守道德标准。",
+      "diligent：diligent 指勤勉负责，未突出廉正。",
+      "meticulous：meticulous 指细致严谨，亦可能适合执行程序，但非道德侧重点。",
+      "scrupulous：scrupulous 表在操守或规则上严谨，呼应主动回避。"
+    ]
+  },
+  "q50-G33-2": {
+    "translation": "这位钟表匠的声誉来自他对钟表内部每一个微小齿轮和弹簧的细致关注。",
+    "explanations": [
+      "meticulous：meticulous attention to detail 强调极度细致，正对应微小部件。",
+      "diligent：diligent 强调勤勉，可形容工作态度，不强调细节精度。",
+      "assiduous：assiduous 强调长期不懈，不等于精细。",
+      "scrupulous：scrupulous 也可指非常仔细，常强调原则或严格照办。"
+    ]
+  },
+  "q50-G33-3": {
+    "translation": "她二十年来坚持不懈地培养外交关系，最终为这项历史性的贸易协定铺平了道路。",
+    "explanations": [
+      "meticulous：meticulous 强调一丝不苟，不如参考答案突出二十年坚持。",
+      "scrupulous：scrupulous 偏原则或细致，不是持续经营这一考点。",
+      "assiduous：assiduous 强调持久而勤勉的投入。",
+      "diligent：diligent 也说得通；assiduous 更突出经年不断。"
+    ]
+  },
+  "q50-G34-1": {
+    "translation": "缺少经审计的财务报表或证人证词，这名记者无法拿出依据证明对这家慈善机构的严重指控。",
+    "explanations": [
+      "augment：augment 指扩大或增加，不等于举证支持。",
+      "bolster：bolster 只说加强说服力，未达 substantiation 的具体举证意味。",
+      "corroborate：corroborate 也可说佐证指控，强调额外或独立证据，原题不绝对排除。",
+      "substantiate：substantiate allegations 指提供充分证据支持指控。"
+    ]
+  },
+  "q50-G34-2": {
+    "translation": "这项紧急刺激方案旨在提振国内消费，防止经济滑入衰退。",
+    "explanations": [
+      "bolster：bolster 指提振、支撑消费，与宏观经济政策搭配自然。",
+      "corroborate：corroborate 指独立佐证，不说佐证消费水平本身。",
+      "substantiate：substantiate 指证明说法，不表达政策提振。",
+      "augment：augment 表增加消费，句义亦可通；语体不像 bolster 那样突出支撑。"
+    ]
+  },
+  "q50-G34-3": {
+    "translation": "两名互不相关的目击者出面证实，被告在抢劫发生时远在数英里之外。",
+    "explanations": [
+      "augment：augment 表扩充，不合用独立目击来佐证的重点。",
+      "bolster：bolster 可说增强可信度，却不精准表达两人独立提供佐证。",
+      "corroborate：corroborate an alibi 指用独立来源佐证不在场证明。",
+      "substantiate：substantiate 也可能成立，侧重证实；不如 corroborate 明示旁证。"
+    ]
+  },
+  "q50-G35-1": {
+    "translation": "管理层吝啬地削减基本办公用品，高管却给自己发放丰厚奖金，员工纷纷辞职。",
+    "explanations": [
+      "austere：austere 指朴素、严厉或实行紧缩，不如 parsimonious 突出不合理的抠门。",
+      "frugal：frugal 多是精打细算，语气较正面或中性。",
+      "thrifty：thrifty 多赞许节俭，与高管给自己发大额奖金形成的指责不同。",
+      "parsimonious：parsimonious 有过度吝啬的贬义，贴合削减基层用品而高管自肥。"
+    ]
+  },
+  "q50-G35-2": {
+    "translation": "极简主义建筑师常欣赏传统日本茶室不事雕饰的雅致，那里去掉了一切多余的装饰。",
+    "explanations": [
+      "austere：austere elegance 指简单克制、不事雕饰的雅致。",
+      "thrifty：thrifty 指善于省钱，不直接描述审美。",
+      "parsimonious：parsimonious 多指过度吝啬，不是褒义的审美简约。",
+      "frugal：frugal 偏节约用度，不如 austere 适合形容风格。"
+    ]
+  },
+  "q50-G35-3": {
+    "translation": "由于勤俭持家，她提前五年还清了房贷。",
+    "explanations": [
+      "parsimonious：parsimonious 带吝啬贬义，题目未批评节俭。",
+      "austere：austere 偏严厉、朴素或紧缩，未突出理财有方。",
+      "thrifty：thrifty 指精打细算、能合理节省。",
+      "frugal：frugal 也完全可行，同样可指节俭，原题选项不唯一。"
+    ]
+  },
+  "q50-G36-1": {
+    "translation": "那名男子在保险库附近徘徊，还偷偷瞟监控摄像头，安保人员因而起了疑心。",
+    "explanations": [
+      "clandestine：clandestine 常指暗中安排的活动，glances 不如 furtive 自然。",
+      "covert：covert 偏指行动或操作隐蔽，未突出偷瞟的神态。",
+      "furtive：furtive glances 指想避人耳目地偷瞟。",
+      "surreptitious：surreptitious glances 也确立，参考答案更常凸显动作的心虚感。"
+    ]
+  },
+  "q50-G36-2": {
+    "translation": "与公开的外交制裁不同，授权实施秘密情报行动的政府很少公开承认这些行动。",
+    "explanations": [
+      "furtive：furtive 常形容眼神、举止，较少用作政府行动术语。",
+      "covert：covert intelligence operations 是隐蔽情报行动的惯用表述。",
+      "surreptitious：surreptitious 偏偷偷摸摸的方式，不如 covert 的制度语体自然。",
+      "clandestine：clandestine intelligence operations 也成立；题干 overt 对应 covert，最有力的线索是反义搭配。"
+    ]
+  },
+  "q50-G36-3": {
+    "translation": "调查报道揭露了一个秘密经营的无证作坊网络，这些作坊藏在城郊的废弃仓库里。",
+    "explanations": [
+      "furtive：furtive 常描写偷偷摸摸的举止，不太修饰组织网络。",
+      "surreptitious：surreptitious 多形容隐秘动作或手法，搭配 network 较少。",
+      "clandestine：clandestine network 突出组织采取秘密安排以逃避发现。",
+      "covert：covert network 亦可表示隐蔽网络；clandestine 更呼应非法经营。"
+    ]
+  },
+  "q50-G37-1": {
+    "translation": "在论文的结尾一章，作者巧妙地综合了社会学、经济学和城市史的研究成果。",
+    "explanations": [
+      "coalesces：coalesces 常作不及物，表示各部分自行合为一体。",
+      "consolidates：consolidates 可整合或汇总，却未突出跨学科观点综合为新认识。",
+      "amalgamates：amalgamates 可说混合，常着重本体合并。",
+      "synthesizes：synthesizes 表把不同领域的发现综合为有内在联系的结论。"
+    ]
+  },
+  "q50-G37-2": {
+    "translation": "取得决定性选举胜利后，首相迅速着手巩固自己在执政联盟中的权威。",
+    "explanations": [
+      "coalesce：coalesce 通常用部分合为一体，不用于巩固权威。",
+      "consolidate：consolidate authority 是巩固权威的常见搭配。",
+      "amalgamate：amalgamate 常指合并不同单位，不等于巩固。",
+      "synthesize：synthesize 指综合信息或合成物质。"
+    ]
+  },
+  "q50-G37-3": {
+    "translation": "起初零星的网上投诉很快汇聚成全国性的消费者抵制运动，迫使该零售商修改退货政策。",
+    "explanations": [
+      "coalesced：coalesced into 表零散部分自行聚合成为整体。",
+      "amalgamated：amalgamated 多指正式合并不同组织或事物，用在这些零星投诉上较生硬。",
+      "consolidated：consolidated 偏归并或稳固，不凸显事态自然汇聚。",
+      "synthesized：synthesized 通常需有人主动综合，不合这里的演变。"
+    ]
+  },
+  "q50-G38-1": {
+    "translation": "人权观察员记录了一些事件，当地民兵以暴力相威胁，迫使村民交出土地契据。",
+    "explanations": [
+      "coerced：coerce sb into doing 指通过威胁迫使某人做某事。",
+      "compelled：compel 通常接 sb to do，这里是 into doing。",
+      "constrained：constrain 多指限制行动或条件制约，不直接突出暴力威胁。",
+      "impelled：impel 多指情绪或内在动力促使行动，通常接 to do。"
+    ]
+  },
+  "q50-G38-2": {
+    "translation": "即使采用了创新技术，项目仍受到过时的市政分区规定和有限资金的严重制约。",
+    "explanations": [
+      "coerced：coerce 表逼某人去行动，不是法规或资金限制一个项目。",
+      "impelled：impel 表驱使去做，与限制相反。",
+      "constrained：constrain 表限制进展，契合规则和预算造成的制约。",
+      "compelled：compel 表迫使行动，通常需交代被迫做什么。"
+    ]
+  },
+  "q50-G38-3": {
+    "translation": "强烈的道义紧迫感促使这名年轻律师不顾个人风险，接下了这起公益上诉案。",
+    "explanations": [
+      "coerced：coerced 偏通过外在胁迫逼人行动。",
+      "constrained：constrained 偏限制自由或受条件所迫，不贴内心正向驱使。",
+      "impelled：impelled sb to do 表由强烈情感或信念驱使去做。",
+      "compelled：compelled 也能用于内心的义务感，此处可通，impelled 更直接突出内驱。"
+    ]
+  },
+  "q50-G39-1": {
+    "translation": "委员会主席对反复被打断感到恼火，冷冷地说了句“不予置评”，随即突然中止了听证会。",
+    "explanations": [
+      "concise：concise 是简明，强调省去冗词，不暗示恼怒。",
+      "succinct：succinct 是言简意赅，不突出语气生硬。",
+      "terse：terse 在此兼有简短与冷硬，呼应 annoyed。",
+      "laconic：laconic 表少言，也能描述短回答，不必带恼火。"
+    ]
+  },
+  "q50-G39-2": {
+    "translation": "为了帮助学生在考前高效复习，教授编写了一份简明指南，用二十页涵盖了全部主要定理。",
+    "explanations": [
+      "terse：terse 在人际语境可能显得生硬，指南强调内容组织精练。",
+      "laconic：laconic 多形容少言的人或很短的表达，不着重信息覆盖。",
+      "concise：concise 指简明精练，突出篇幅短而不失主要内容。",
+      "succinct：succinct 也可修饰 guide，意义接近，不能唯一排除。"
+    ]
+  },
+  "q50-G39-3": {
+    "translation": "这位经验丰富的登山者一贯寡言，面对我们对暴风雪的焦急询问，他只平静地说了一句：“等着。”",
+    "explanations": [
+      "laconic：laconic 形容人的寡言风格，契合 temperament。",
+      "terse：terse 可修饰一句短且可能生硬的话，不如 laconic 强调一贯少言。",
+      "concise：concise 强调语言精练，通常不是气质。",
+      "succinct：succinct 强调表达压缩且完整，不指寡言性格。"
+    ]
+  },
+  "q50-G40-1": {
+    "translation": "流行病学家警告说，仅凭短期小鼠试验推断对人体的长期副作用，在科学上并不可靠。",
+    "explanations": [
+      "conjecture：conjecture 指猜想，没有从已知数据推广到新域的含义。",
+      "surmise：surmise 指据不完整线索猜测，不是外推的技术术语。",
+      "speculate：speculate 指推测，可用于讨论，但不专指跨样本与时段推演。",
+      "extrapolate：extrapolate 指从现有数据外推到未观测对象或范围。"
+    ]
+  },
+  "q50-G40-2": {
+    "translation": "财务主管突然辞职后，市场分析人士开始猜测公司是否可能和一家竞争银行合并。",
+    "explanations": [
+      "extrapolate：extrapolate 指基于数据外推，句中没有外推基础。",
+      "speculate：speculate about a possible merger 是常用搭配，描述对可能事件的揣测。",
+      "surmise：surmise 更常接 that 从句或宾语。",
+      "conjecture：conjecture about 也能出现，较生僻，和市场分析的常用搭配相比没优势。"
+    ]
+  },
+  "q50-G40-3": {
+    "translation": "从落满灰尘的家具和杂草丛生的庭院判断，旅客们猜测这座庄园已荒废多年。",
+    "explanations": [
+      "surmised：surmise that 指根据眼前间接线索推断。",
+      "extrapolated：extrapolate 特指外推到未观测范围，不是根据迹象推断是否荒废。",
+      "speculated：speculate 通常说 speculate about，也可接 that，偏推测可能性。",
+      "conjectured：conjecture that 也成立，语气偏提出猜想；surmise 更贴从迹象判断。"
+    ]
+  },
+  "q50-G41-1": {
+    "translation": "为了让一般读者更容易读懂这部三卷本历史专著，学者决定把它节编成一本精简的书。",
+    "explanations": [
+      "curtail：curtail 表缩减规模、期限或权限，非节编书籍的常用词。",
+      "truncate：truncate 表截短，可能直接切除某一段，不保证压缩后保留要点。",
+      "abridge：abridge 指删节著作同时保留主干。",
+      "pare：pare 偏一点点削减，常用 pare down，不是出版中的专门搭配。"
+    ]
+  },
+  "q50-G41-2": {
+    "translation": "围困状态期间，紧急立法迅速通过，以限制地方当局的权限。",
+    "explanations": [
+      "pare：pare 指削减，常用 pare down，直接搭配 powers 不如 curtail 常见。",
+      "curtail：curtail powers 指限制权力，典型搭配。",
+      "truncate：truncate 偏截断或缩短，不是法律权限的常见表述。",
+      "abridge：abridge 某些法律语境可指限制权利，curtail 更常配 powers。"
+    ]
+  },
+  "q50-G41-3": {
+    "translation": "为了在经济衰退中维持经营，该制造商不得不精简产品线，只留下利润最高的型号。",
+    "explanations": [
+      "truncate：truncate 指截短，不与 down 组成此处搭配。",
+      "abridge：abridge 指删节文本，不说 abridge down 产品线。",
+      "curtail：curtail 可说削减产品线，不和这里的 down 搭配。",
+      "pare：pare down 表逐步削减直至只保留必要部分。"
+    ]
+  },
+  "q50-G42-1": {
+    "translation": "尽管税收猛增，该市财政年度结束时仍有相当大的预算赤字。",
+    "explanations": [
+      "dearth：dearth 常用 dearth of 表匮乏，并非收不抵支的预算术语。",
+      "paucity：paucity 指数量稀少，不等于预算赤字。",
+      "scarcity：scarcity 表稀缺，也不是核算差额。",
+      "deficit：budget deficit 是指支出超过收入的预算赤字。"
+    ]
+  },
+  "q50-G42-2": {
+    "translation": "在古典经济学中，稀缺性解释了为什么需求增加时，有限的自然资源能卖出更高价格。",
+    "explanations": [
+      "scarcity：scarcity 是经济学中的稀缺性，即可用资源相对于需求有限。",
+      "deficit：deficit 指两项核算量的缺口，不是资源有限这一基础概念。",
+      "dearth：dearth 泛指短缺，不是该经济学原理名称。",
+      "paucity：paucity 泛指数量太少，不是经济学术语。"
+    ]
+  },
+  "q50-G42-3": {
+    "translation": "由于那个遥远年代留下的第一手记录寥寥无几，考古学家不得不大量依赖实物遗存。",
+    "explanations": [
+      "deficit：deficit 常指可测算的差额，不如 paucity 贴合记录少。",
+      "paucity：paucity of firsthand accounts 指第一手记录寥寥无几。",
+      "scarcity：scarcity of accounts 也可表示难寻而稀缺，不是语法错误。",
+      "dearth：dearth of accounts 同样自然，本题没有绝对唯一选项。"
+    ]
+  },
+  "q50-G43-1": {
+    "translation": "他坚称，无论经济状况变得多么艰难，也绝不会因收受贿赂而自损尊严。",
+    "explanations": [
+      "disparage：disparage 指言语贬低，收贿是在行动上自损。",
+      "belittle：belittle 指轻视或让对象显得无足轻重。",
+      "denigrate：denigrate 指诋毁名声，多为言语抨击。",
+      "demean：demean oneself 指因不体面的行为自损尊严。"
+    ]
+  },
+  "q50-G43-2": {
+    "translation": "反对党没有讨论政策的缺陷，而是推出了一系列广告，意在诋毁那位参议员的操守。",
+    "explanations": [
+      "denigrate：denigrate 是诋毁名誉、抹黑，符合广告中的人身攻击。",
+      "belittle：belittle 偏把意义或贡献说小，不是针对操守的攻讦。",
+      "demean：demean 强调羞辱、损害尊严，宾语是人的操守时不如 denigrate 自然。",
+      "disparage：disparage 也可表示贬斥其操守，原题语境不能绝对排除。"
+    ]
+  },
+  "q50-G43-3": {
+    "translation": "仅仅因为实验室技术人员很少被列为第一作者，就轻视他们的贡献，这是不公平的。",
+    "explanations": [
+      "demean：demean 指损害人的尊严，不突出低估贡献的分量。",
+      "denigrate：denigrate 表诋毁或抹黑，语气比否认贡献更重。",
+      "belittle：belittle contributions 指淡化贡献、把它说得不值一提。",
+      "disparage：disparage contributions 也自然，可表示言语贬低，原题重点是将贡献看小。"
+    ]
+  },
+  "q50-G44-1": {
+    "translation": "央行利率决议公布在即，汇率一直剧烈波动，投资者也越来越谨慎。",
+    "explanations": [
+      "ephemeral：ephemeral 指短命，不表示汇率上下波动。",
+      "evanescent：evanescent 指很快消散，不是金融波动术语。",
+      "transitory：transitory 表暂时，不表达波动大小。",
+      "volatile：volatile exchange rates 指易剧烈波动的汇率。"
+    ]
+  },
+  "q50-G44-2": {
+    "translation": "政策顾问向公众保证，这次供应链瓶颈只是暂时的扰动，到秋天就会缓解。",
+    "explanations": [
+      "transitory：transitory disruption 表过渡性的、不会持久的扰动，符合缓解预期。",
+      "volatile：volatile 表不稳或波动大，不保证只是暂时存在。",
+      "evanescent：evanescent 表很快消散，通常形容短暂的感受或景象。",
+      "ephemeral：ephemeral 也表示短暂，常带转瞬即逝的意味，此处说持续至秋季才慢慢缓和。"
+    ]
+  },
+  "q50-G44-3": {
+    "translation": "经典建筑可以屹立数百年；相比之下，大多数网络梗都只是转瞬即逝的文化产物，几天后就被忘掉。",
+    "explanations": [
+      "volatile：volatile 强调不稳定，不意味短命。",
+      "ephemeral：ephemeral 表存续极短，呼应 forgotten within days。",
+      "transitory：transitory 也表示暂时，常指处于过渡期的状况。",
+      "evanescent：evanescent 也可形容很快消失，语体较抒情；本题着重文化产物寿命短。"
+    ]
+  },
+  "q50-G45-1": {
+    "translation": "这部专著里的术语极为专门，量子拓扑这个细分领域之外的人几乎无法读懂。",
+    "explanations": [
+      "equivocal：equivocal 指模棱两可，主要问题不是术语歧义。",
+      "cryptic：cryptic 指晦涩或暗含意思，未指出只有小圈子懂。",
+      "enigmatic：enigmatic 指如谜一般难解，不表学科术语专门性。",
+      "esoteric：esoteric 指仅少数专门人士理解，贴合狭窄领域。"
+    ]
+  },
+  "q50-G45-2": {
+    "translation": "候选人不想疏远选民中的任一派，因此对税制改革的问题给出了一个经过斟酌、模棱两可的回答。",
+    "explanations": [
+      "esoteric：esoteric 指只在专业小圈子里能懂，答复的关键是回避表态。",
+      "equivocal：equivocal reply 指不明确表态、可作不同解读的回答。",
+      "enigmatic：enigmatic 偏让人觉得神秘莫测，不一定策略性不表态。",
+      "cryptic：cryptic 偏晦涩如暗号，不专指两不得罪的含糊策略。"
+    ]
+  },
+  "q50-G45-3": {
+    "translation": "线人在消失得无影无踪之前，发来了一条含三个词的神秘短信，情报分析人员花了好几天才看懂。",
+    "explanations": [
+      "cryptic：cryptic 指信息含义隐藏、难以破译，对应 decipher。",
+      "esoteric：esoteric 偏专业小圈子才理解，题中没有专门学科语境。",
+      "equivocal：equivocal 强调可能有多种解释或故意不表态。",
+      "enigmatic：enigmatic 也能形容神秘信息；cryptic 更紧扣破译线索。"
+    ]
+  },
+  "q50-G46-1": {
+    "translation": "起初只是关于加班工资的小争议，很快升级为一场使铁路运输陷入瘫痪的全国性罢工。",
+    "explanations": [
+      "exacerbated：exacerbated 通常是及物动词，表示使某事恶化。",
+      "escalated：escalated into 指事态逐步升级演变为更大冲突。",
+      "compounded：compounded 常作及物，表示额外因素使困难加重。",
+      "intensified：intensified 可表示加剧，但 intensify into 不如 escalated into 自然。"
+    ]
+  },
+  "q50-G46-2": {
+    "translation": "连接山谷和港口的唯一一座桥倒塌后，救援机构面临的后勤困难进一步加重。",
+    "explanations": [
+      "escalated：escalated 强调增加或升级，此处并非困难演变为另一类冲突。",
+      "intensified：intensified 也可表示使困难加剧，未强调又添一层问题。",
+      "compounded：compounded 指新增的困难叠加在原有困难上，对应 further。",
+      "exacerbated：exacerbated 完全说得通，泛指使困难恶化，叠加意味弱一些。"
+    ]
+  },
+  "q50-G46-3": {
+    "translation": "长期暴露于细颗粒物中，会严重加重哮喘等原有呼吸系统疾病。",
+    "explanations": [
+      "exacerbate：exacerbate 指使既有病症加重，典型搭配。",
+      "escalate：escalate 常指冲突、价格或规模升级，不常用于使病症恶化。",
+      "intensify：intensify 可修饰 symptoms，直接接 conditions 不如 exacerbate 惯用。",
+      "compound：compound 偏新的问题叠加已有问题，不如 exacerbate 符合医学表述。"
+    ]
+  },
+  "q50-G47-1": {
+    "translation": "陪审团认为控方的间接证据不足以令人信服，一致裁定该嫌疑人的共谋罪名不成立。",
+    "explanations": [
+      "absolved：absolved 表免除责任或罪过，不是陪审团裁决的常用术语。",
+      "vindicated：vindicated 偏为人平反或证明观点正确，不是给出无罪裁决。",
+      "acquitted：acquitted sb of a charge 指法院或陪审团裁定某罪名不成立。",
+      "exonerated：exonerated 指澄清或免除罪责；不专指本次庭审的无罪裁决。"
+    ]
+  },
+  "q50-G47-2": {
+    "translation": "在同行嘲笑她多年之后，望远镜图像终于证实了她那个备受争议的假说，这位天文学家感到自己得到了彻底平反。",
+    "explanations": [
+      "acquitted：acquitted 指司法上的无罪裁决，原句没有案件。",
+      "vindicated：vindicated 表事实证明其判断正确，并恢复名誉。",
+      "absolved：absolved 指解除责任或罪过，不突出科学观点获证实。",
+      "exonerated：exonerated 表洗清指控，题中主要是遭嘲笑的观点被证实。"
+    ]
+  },
+  "q50-G47-3": {
+    "translation": "把技术审计外包给另一家机构，并不能免除董事会自身的信义义务。",
+    "explanations": [
+      "absolve：absolve sb from a duty 可指免除义务，题中是否外包不改变责任。",
+      "acquit：acquit 通常为法院宣告无罪，常接 of 某罪。",
+      "vindicate：vindicate 表证明无过或观点正确，不表示免除义务。",
+      "exonerate：exonerate 多指解除指控、归责，不是交由他人执行就脱责的常用表达。"
+    ]
+  },
+  "q50-G48-1": {
+    "translation": "和老虎这类独居捕食者不同，狼是群居动物，会结成有组织的群体一起捕猎和养育幼崽。",
+    "explanations": [
+      "affable：affable 表待人随和、易交流，不指动物按群生活。",
+      "convivial：convivial 表聚会或氛围欢快，不是生态习性。",
+      "gregarious：gregarious animals 指群居动物。",
+      "amiable：amiable 表性格和善，不是群居。"
+    ]
+  },
+  "q50-G48-2": {
+    "translation": "这家老酒馆出名并非因为菜肴精美，而是因为气氛暖融融、热热闹闹，老顾客常常待到午夜之后。",
+    "explanations": [
+      "convivial：convivial atmosphere 表愉快而热络的社交气氛。",
+      "gregarious：gregarious 多形容爱社交的人或群居动物，不形容氛围。",
+      "affable：affable 多形容人容易交谈，不是酒馆气氛的通常搭配。",
+      "amiable：amiable 偏温和友善，多形容人，不及 convivial 有欢聚意味。"
+    ]
+  },
+  "q50-G48-3": {
+    "translation": "学生原本害怕会见这位外表严厉的教务长，发现他其实很随和，也愿意听他们的顾虑，才松了一口气。",
+    "explanations": [
+      "gregarious：gregarious 指爱交际，不必然指平易近人。",
+      "convivial：convivial 偏善于营造欢聚气氛，不对准与学生谈话很容易接近。",
+      "affable：affable 指态度友善、容易交谈，呼应倾听顾虑。",
+      "amiable：amiable 也可指温和友善，不能绝对排除。"
+    ]
+  },
+  "q50-G49-1": {
+    "translation": "出国第一年，导师不声不响的慷慨深深影响了我，至今仍留在我的教学方式里。",
+    "explanations": [
+      "immutable：immutable 指事物不变，不是留下难以磨灭影响的常用搭配。",
+      "irrevocable：irrevocable 指不能撤销，常见于决定或承诺。",
+      "indelible：indelible mark 指无法抹去的深刻印记。",
+      "intractable：intractable 指棘手难以解决，不能表达印记持久。"
+    ]
+  },
+  "q50-G49-2": {
+    "translation": "城市贫困一直是个极其棘手的问题，几十年零敲碎打的政策干预都没能解决它。",
+    "explanations": [
+      "intractable：intractable problem 表长期难以解决的棘手问题。",
+      "indelible：indelible 指无法抹去的印记、记忆等，不突出解决难度。",
+      "irrevocable：irrevocable 指不可撤销，贫困并不是可作废的决定。",
+      "immutable：immutable 指完全不变，原句强调难治理，非断言不变。"
+    ]
+  },
+  "q50-G49-3": {
+    "translation": "签署弃权文件前，客户收到提醒：放弃未来版税的请求权，是一项在法律上不可撤销的决定。",
+    "explanations": [
+      "indelible：indelible 指无法抹去，不是表达法律不能撤回的术语。",
+      "intractable：intractable 指棘手难办，与能否撤销无关。",
+      "immutable：immutable 指不可更改，不如 irrevocable 精确表达撤销的法律效力。",
+      "irrevocable：irrevocable 指一经作出就不可撤销。"
+    ]
+  },
+  "q50-G50-1": {
+    "translation": "不受控制的货币扩张助长了肆虐的通货膨胀，几个月内就削弱了普通家庭的购买力。",
+    "explanations": [
+      "ubiquitous：ubiquitous 表无处不在，不突出物价涨势失控。",
+      "prevalent：prevalent 表普遍存在，未说明严重程度。",
+      "rampant：rampant inflation 指迅猛而难以控制的通胀，对应 unchecked。",
+      "pervasive：pervasive 表渗透广泛，未突出价格迅猛上涨。"
+    ]
+  },
+  "q50-G50-2": {
+    "translation": "咖啡连锁店在城市主要商业街上几乎到处都是，独立咖啡馆很难租到负担得起的临街店面。",
+    "explanations": [
+      "rampant：rampant 多形容不良现象肆虐，题中重点是连锁店密布。",
+      "ubiquitous：ubiquitous 指几乎处处可见，符合店铺密度的夸张表达。",
+      "pervasive：pervasive 偏渗透各领域，描述街面两旁满是具体店面不如 ubiquitous 自然。",
+      "prevalent：prevalent 也表示普遍存在，不过力度不及“随处可见”。"
+    ]
+  },
+  "q50-G50-3": {
+    "translation": "社会学家注意到，对岗位自动化的忧虑已经广泛蔓延，从工厂一路渗透到白领职业。",
+    "explanations": [
+      "pervasive：pervasive anxiety 指忧虑渗透多个群体，直接呼应 permeated。",
+      "ubiquitous：ubiquitous 也可指无处不在，强调处处出现，不如 pervasive 突出跨领域蔓延。",
+      "prevalent：prevalent 可指普遍，力度略弱且不强调渗透。",
+      "rampant：rampant 偏失控肆虐，句中主要描述覆盖范围。"
+    ]
+  }
+}

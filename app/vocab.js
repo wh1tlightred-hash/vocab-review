@@ -71,10 +71,8 @@ averse|be averse to sth / doing sth 表示反感、不愿意。|not averse to �
   const styles = `
     .ve-panel { margin-top:.65rem; border-top:1px solid var(--border); font-size:.88rem; line-height:1.6; overflow-wrap:anywhere }
     .ve-panel summary { color:var(--accent-text); cursor:pointer; padding:.65rem 0 .35rem; font-weight:600 }
-    .ve-panel p { margin:.38rem 0 }
     .ve-panel button { margin:.2rem .35rem .2rem 0; border:1px solid var(--border); background:var(--accent-soft); color:var(--accent-text); border-radius:8px; padding:.45rem .7rem; cursor:pointer; font:inherit }
     .ve-panel button:focus-visible, .ve-panel summary:focus-visible {outline:2px solid var(--accent)}
-    .ve-panel > div { padding:.6rem .75rem; border-radius:9px; background:var(--surface-alt); margin-bottom:.5rem }
     .ve-focus { outline:2px solid var(--accent); outline-offset:2px }
     [data-vocab-id] { scroll-margin-top:7rem }
   `;
@@ -181,10 +179,9 @@ averse|be averse to sth / doing sth 表示反感、不愿意。|not averse to �
     const style=doc.createElement('style');
     style.textContent=styles;
     doc.head.append(style);
-    function add(parent,tag,value,mask=false) {
+    function add(parent,tag,value) {
       const n=doc.createElement(tag);
       n.textContent=value;
-      if (mask) { n.className='zh-mask zh-mask-line'; n.tabIndex=0; }
       parent.append(n);
       return n;
     }
@@ -193,23 +190,6 @@ averse|be averse to sth / doing sth 表示反感、不愿意。|not averse to �
       b.type='button'; b.addEventListener('click',action);
     }
     function fill(panel,e) {
-      if (e.exam) {
-        const block=add(panel,'div','');
-        add(block,'p','用法 · '+e.exam.usage,true);
-        add(block,'p','辨析 · '+e.exam.contrast,true);
-        add(block,'p',e.exam.example);
-        add(block,'p',e.exam.translation,true);
-      }
-      // Retrieve the original example rather than generating dubious distractors.
-      for (const s of e.senses) {
-        if (!s.example || !s.translation) continue;
-        const task=add(panel,'div','');
-        add(task,'strong','看中文，试着用 '+e.word+' 还原例句');
-        add(task,'p',s.translation,true);
-        const answer=add(task,'details','');
-        add(answer,'summary','核对原句');
-        add(answer,'p',s.example);
-      }
       for (const id of e.related) {
         const x=byId.get(id);
         button(panel,'同词 · '+x.part.replace('part','P')+' '+x.group,()=>goTo(id));
@@ -221,10 +201,10 @@ averse|be averse to sth / doing sth 表示反感、不愿意。|not averse to �
     for (const e of entries) {
       const node=targets.get(e.id);
       node.dataset.vocabId=e.id;
-      if (e.exam) node.closest('article').dataset.search+=' '+Object.values(e.exam).join(' ').toLowerCase();
+      if (!e.related.length && !e.questionIds.length) continue;
       const panel=add(node,'details','');
       panel.className='ve-panel';
-      add(panel,'summary',[e.exam?'应试辨析':'', '例句自测',e.related.length?'同词关联':'',e.questionIds.length?'关联题':''].filter(Boolean).join(' · '));
+      add(panel,'summary',[e.related.length?'同词关联':'',e.questionIds.length?'关联题':''].filter(Boolean).join(' · '));
       panel.addEventListener('toggle',()=>{
         if (!panel.open || panel.childElementCount>1) return;
         fill(panel,e);

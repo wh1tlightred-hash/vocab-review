@@ -143,6 +143,10 @@ details,.mistake .row,.add form{margin-top:16px}
   .libbar{font-size:13px;padding:10px}
   .row{gap:7px}
 }
+@media(max-width:880px){
+  .libbar{padding:0 10px;min-height:36px;gap:8px}
+  .libbar>a{display:flex;align-items:center;min-height:36px}
+}
 @media(max-width:380px){.date svg,.bank progress{display:none}.hero p{max-width:60%}.row button{font-size:13px}.eyebrow{font-size:10px}}
 .segment span{position:relative;cursor:pointer}
 .index-shortcut{margin-top:16px}
@@ -216,3 +220,10 @@ details,.mistake .row,.add form{margin-top:16px}
 .more-points{margin-top:12px}
 .more-points>summary{color:var(--accent);padding:8px 0;margin-bottom:6px}
 .point p span,.point h3{overflow-wrap:anywhere}
+
+.question-translation{margin:12px 0}
+.option-analysis{margin:10px 0 14px;border:1px solid var(--border);border-radius:12px;padding:9px 12px;background:var(--bg)}
+.option-analysis summary{font-weight:650;color:var(--accent);cursor:pointer}
+.option-analysis ol,.lexical-explanation ol{list-style:none;margin:8px 0 0;padding:0}
+.option-analysis li{padding:8px 0;border-top:1px solid var(--border);overflow-wrap:anywhere}
+.option-analysis li p{margin:4px 0 0;color:var(--muted)}

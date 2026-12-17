@@ -1872,7 +1872,7 @@ TEM4_50_GROUPS = [
     "quizzes": [
       {
         "num": 1,
-        "q": "Persistent inflation and political instability caused the local currency to ________ sharply against major foreign reserves.",
+        "q": "Persistent inflation and political instability caused the local currency to ________ sharply against major foreign currencies.",
         "options": [
           "A. deprecate",
           "B. depreciate",
@@ -2027,7 +2027,7 @@ TEM4_50_GROUPS = [
     "quizzes": [
       {
         "num": 1,
-        "q": "Rather than treating the symptom in isolation, the linguist analysed speech sounds as ________ units that combine according to systematic rules.",
+        "q": "Rather than treating speech as an undivided stream, the linguist analysed speech sounds as ________ units that combine according to systematic rules.",
         "options": [
           "A. concrete",
           "B. discrete",
@@ -2207,7 +2207,7 @@ TEM4_50_GROUPS = [
       },
       {
         "num": 3,
-        "q": "The students appeared completely ________ in the lengthy technical specifications, staring blankly out of the lecture hall windows.",
+        "q": "For formal writing, which word unambiguously means ‘not interested’ here? The students appeared completely ________ in the lengthy technical specifications, staring blankly out of the lecture hall windows.",
         "options": [
           "A. disinterested",
           "B. uninterested",
@@ -2362,7 +2362,7 @@ TEM4_50_GROUPS = [
     "quizzes": [
       {
         "num": 1,
-        "q": "Although the spokesperson never named the rival firm directly, the ________ warning in his remarks was unmistakable.",
+        "q": "Although the spokesperson never stated the warning directly, the ________ warning in his remarks was unmistakable.",
         "options": [
           "A. illicit",
           "B. explicit",

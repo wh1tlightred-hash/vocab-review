@@ -91,7 +91,7 @@ def smoke():
             page.locator("[data-act=begin]").click()
             page.locator(".quiz .opt").first.click()
             expect(page.locator(".quiz .feedback")).to_be_visible()
-            expect(page.get_by_text("逐项详解与翻译", exact=True)).to_be_visible()
+            expect(page.get_by_text("逐项详解", exact=True)).to_be_visible()
             expect(page.get_by_text("反意疑问句 · 知识点", exact=True)).to_be_visible()
             page.locator("nav a[href='#words']").click()
             expect(page.frame_locator("#words").locator(".word-card")).to_have_count(524, timeout=20000)

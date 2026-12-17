@@ -1294,6 +1294,10 @@ body.sidebar-hidden .main-wrap { margin-left: 0; }
   font-size: 0.84rem;
 }
 .quiz-status { font-weight: 700; margin-bottom: 4px; }
+.lexical-explanation details > summary { cursor: pointer; font-weight: 700; }
+.lexical-explanation ol { list-style: none; padding: 0; margin: 6px 0 0; }
+.lexical-explanation li { padding: 7px 0; border-top: 1px solid var(--border); overflow-wrap: anywhere; }
+.lexical-explanation li p { margin: 3px 0 0; }
 .tem4-senses-list { margin-top: 6px; }
 .mini-quiz-box {
   margin-top: 14px;

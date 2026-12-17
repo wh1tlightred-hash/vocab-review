@@ -9433,7 +9433,7 @@
 
 **随堂辨析例题（G12）**
 
-- **1.** Persistent inflation and political instability caused the local currency to ________ sharply against major foreign reserves. (A. deprecate / B. depreciate / C. deprive / D. deride)
+- **1.** Persistent inflation and political instability caused the local currency to ________ sharply against major foreign currencies. (A. deprecate / B. depreciate / C. deprive / D. deride)
   - **答案**：B｜**解析**：depreciate against 意为“对……贬值”，与 currency（货币）和 inflation（通胀）构成典型经济搭配；deprecate 意为“谴责/反对”，是专四高频形近干扰项。
 - **2.** Many established scientists initially ________ the young researcher's hypothesis as sheer speculation, only to see it confirmed a decade later. (A. deprecated / B. depreciated / C. deprived / D. derided)
   - **答案**：D｜**解析**：deride sth as sth 意为“把某事嘲笑为……”，符合“将其假说讥笑为纯粹的臆测”的语境。deprecate 侧重严肃反对或谴责，不常与 as 构成“嘲笑为”的结构。
@@ -9474,7 +9474,7 @@
 
 **随堂辨析例题（G13）**
 
-- **1.** Rather than treating the symptom in isolation, the linguist analysed speech sounds as ________ units that combine according to systematic rules. (A. concrete / B. discrete / C. obsolete / D. secreted)
+- **1.** Rather than treating speech as an undivided stream, the linguist analysed speech sounds as ________ units that combine according to systematic rules. (A. concrete / B. discrete / C. obsolete / D. secreted)
   - **答案**：B｜**解析**：句意为“语言学家将语音分析为按照系统规则组合的各自独立的单元”。discrete 表“分离的、各自独立的”，与 units 搭配精准。
 - **2.** Many traditional typesetting skills became virtually ________ within a decade of the widespread adoption of desktop publishing software. (A. discrete / B. concrete / C. obsolete / D. secreted)
   - **答案**：C｜**解析**：become virtually obsolete 意为“几乎完全过时/淘汰”，符合桌面排版软件普及后传统排版技艺被取代的语境。
@@ -9519,7 +9519,7 @@
   - **答案**：A｜**解析**：句意强调她匿名捐赠全部奖金、不图私利或名声，故应选 disinterested（无私的、不谋私利的）；impartial 侧重裁判或评估中的“不偏不倚”，不修饰“慷慨”；uninterested 与 indifferent 均表缺乏兴趣或冷漠。
 - **2.** How can you remain so ________ to the suffering of people living barely a few miles from your doorstep? (A. disinterested / B. uninterested / C. indifferent / D. impartial)
   - **答案**：C｜**解析**：be indifferent to 为固定搭配，意为“对……漠不关心”，且常带责备语气；uninterested 后接介词 in，impartial 和 disinterested 表公正客观，均不与 to 构成此义。
-- **3.** The students appeared completely ________ in the lengthy technical specifications, staring blankly out of the lecture hall windows. (A. disinterested / B. uninterested / C. indifferent / D. impartial)
+- **3.** For formal writing, which word unambiguously means ‘not interested’ here? The students appeared completely ________ in the lengthy technical specifications, staring blankly out of the lecture hall windows. (A. disinterested / B. uninterested / C. indifferent / D. impartial)
   - **答案**：B｜**解析**：be uninterested in 为规范书面语中表示“对……毫无兴趣”的标准搭配，符合学生望着窗外发呆的语境。
 
 #### G15 · illicit / explicit / implicit / solicit
@@ -9564,7 +9564,7 @@
 
 **随堂辨析例题（G15）**
 
-- **1.** Although the spokesperson never named the rival firm directly, the ________ warning in his remarks was unmistakable. (A. illicit / B. explicit / C. implicit / D. solicited)
+- **1.** Although the spokesperson never stated the warning directly, the ________ warning in his remarks was unmistakable. (A. illicit / B. explicit / C. implicit / D. solicited)
   - **答案**：C｜**解析**：由从句 never named... directly（未直接点名）可知，此处警告是“含蓄的、不言明的”，故选 implicit；explicit 意为“直白明确的”，与句意相反。
 - **2.** The non-profit foundation launched a nationwide campaign to ________ private contributions for rural library construction. (A. illicit / B. explicit / C. implicit / D. solicit)
   - **答案**：D｜**解析**：to 后需接动词原形，solicit contributions 意为“募集捐款”，是正式书面语高频搭配；其余三项均为形容词。
@@ -11106,13 +11106,13 @@
 - **答案**：B
 - **解析**：vent 作名词指“通风口”，作动词意为“发泄，抒发（愤怒、不满等情绪）”。
 
-**Q10.** In 'The sudden fuel spike could derail plans to lower airfares this summer,' what is the closest synonym for 'derail' or 'stunt' in Part 1?
+**Q10.** Which verb best completes this sentence? The sudden spike in fuel prices could ______ the gradual decline in airfares this summer by forcing airlines to suspend further price cuts.
 - A. bolster
 - B. herald
 - C. check
 - D. mint
 - **答案**：C
-- **解析**：check 作动词的熟词僻义为“遏制，抑制，阻挡（发展或增长）”，与 bolster（支持）、herald（预示）相反。
+- **解析**：check 作动词的熟词僻义为“遏制，抑制，阻挡（发展或增长）”，而 bolster 表加强，herald 表预示，均不表示遏制。
 
 ### Part 2 熟词僻义动词自测（10题）
 
@@ -11434,7 +11434,7 @@
 - **答案**：B
 - **解析**：cleave 是经典两面词：单独作及物动词常指“劈开，分裂”；而 cleave to 意为“紧贴，坚守，忠于”。
 
-**Q50.** Which pair of words is a classic confusable trap where one means '引起，招致' and the other means '在某处发现'?
+**Q50.** Which pair of words is a classic confusable trap where one means '引起，招致' and the other means '发生，出现'?
 - A. affect / effect
 - B. incur / occur
 - C. adapt / adopt

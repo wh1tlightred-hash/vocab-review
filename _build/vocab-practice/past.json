@@ -1,0 +1,612 @@
+[
+  {
+    "stem": "When the fuse blew, the lift was ____ for the rest of the afternoon.",
+    "options": [
+      "out of order",
+      "out of reach",
+      "out of print",
+      "out of season"
+    ],
+    "answer": 0,
+    "translation": "保险丝烧断后，电梯整个下午都不能运行。",
+    "explanation": "保险丝烧断使电梯无法运转；out of order 常指机器或设施发生故障。",
+    "rationale": [
+      "保险丝烧断使电梯无法运转；out of order 常指机器或设施发生故障。",
+      "意为够不着，常说 keep out of reach；题中说的是电梯坏了，不是高度问题。",
+      "意为已经绝版，常形容不再印行的书刊；停运的电梯不涉及印刷。",
+      "意为不当季，常说 fruit is out of season；电梯故障与季节无关。"
+    ],
+    "focus": "out of order",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "The date on the invitation was wrong ____; nobody intended to mislead the guests.",
+    "options": [
+      "by design",
+      "by mistake",
+      "by request",
+      "by appointment"
+    ],
+    "answer": 1,
+    "translation": "请柬上的日期是不小心写错的，没有人想误导客人。",
+    "explanation": "意为不小心、误写；write the wrong date by mistake 与后文无人故意的线索一致。",
+    "rationale": [
+      "意为有意为之，如 deliberately 与 by design 近义；无人想误导客人恰好排除了故意。",
+      "意为不小心、误写；write the wrong date by mistake 与后文无人故意的线索一致。",
+      "意为应他人要求，如 available by request；题中没有人要求写错日期。",
+      "意为须预约，如 visits by appointment；请柬日期写错与预约无关。"
+    ],
+    "focus": "by mistake",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "The meter was moved to a shielded room to ____ interference from nearby transmitters as the source of the repeated signal.",
+    "options": [
+      "put up",
+      "bring along",
+      "turn in",
+      "rule out"
+    ],
+    "answer": 3,
+    "translation": "研究人员把仪表移到屏蔽室，以排查反复出现的信号是否来自附近发射器的干扰。",
+    "explanation": "rule out a cause 指排除某个原因；把仪器移入屏蔽室是为了检验屏蔽干扰后信号是否消失，从而判断能否排除干扰这一来源。",
+    "rationale": [
+      "可指张贴或搭建，如 put up a notice；此处宾语为一种可能原因，不是公告或设施。",
+      "意为随身带来，如 bring along an umbrella；重测不是把可能原因带到现场。",
+      "可指交上，如 turn in a report；题目谈诊断，不是在提交一份报告。",
+      "rule out a cause 指排除某个原因；把仪器移入屏蔽室是为了检验屏蔽干扰后信号是否消失，从而判断能否排除干扰这一来源。"
+    ],
+    "focus": "rule out",
+    "category": "短语动词"
+  },
+  {
+    "stem": "Lena accepted the offer ____ her brother, who was unable to attend in person.",
+    "options": [
+      "on behalf of",
+      "in contrast to",
+      "at the expense of",
+      "in advance of"
+    ],
+    "answer": 0,
+    "translation": "莱娜代表无法亲自到场的哥哥接受了这个提议。",
+    "explanation": "哥哥不能到场，莱娜是替他接受；on behalf of sb 表代表某人行事。",
+    "rationale": [
+      "哥哥不能到场，莱娜是替他接受；on behalf of sb 表代表某人行事。",
+      "意为和……形成对比，如 in contrast to last year；句中没有比较兄妹的做法。",
+      "意为以……为代价，如 growth at the expense of safety；并未说哥哥利益受损。",
+      "意为在……之前，如 in advance of the meeting；句中需要交代代表谁，不是先后顺序。"
+    ],
+    "focus": "on behalf of",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "I had to ____ an old map because the battery on my phone had died.",
+    "options": [
+      "get away with",
+      "fall back on",
+      "look down on",
+      "make up for"
+    ],
+    "answer": 1,
+    "translation": "手机没电了，我只好求助于一张旧地图。",
+    "explanation": "手机没电迫使说话人改用旧地图；fall back on sth 表无更好办法时退而使用。",
+    "rationale": [
+      "get away with cheating 表作弊未受处罚；手机没电后找备用手段，没有犯错逃责。",
+      "手机没电迫使说话人改用旧地图；fall back on sth 表无更好办法时退而使用。",
+      "look down on sb 表轻视某人；旧地图是解决困难的工具，不是被轻视的对象。",
+      "make up for lost time 表弥补损失；句中直接改用地图，不是补偿地图本身。"
+    ],
+    "focus": "fall back on",
+    "category": "短语动词"
+  },
+  {
+    "stem": "The volume is so low that I can barely ____ what the speaker is saying.",
+    "options": [
+      "make for",
+      "make over",
+      "make out",
+      "make up for"
+    ],
+    "answer": 2,
+    "translation": "音量太低，我几乎听不清发言人在说什么。",
+    "explanation": "make out 可指勉强听清或辨认；so low 和 barely 同时说明辨认困难。",
+    "rationale": [
+      "make for the exit 指走向出口，也可表促成；声音低带来的是听不清，不是移动。",
+      "make over a room 表改造；音量低不意味着说话人要改造发言内容。",
+      "make out 可指勉强听清或辨认；so low 和 barely 同时说明辨认困难。",
+      "make up for a mistake 表弥补过失；what the speaker is saying 是要听辨的内容，不是损失。"
+    ],
+    "focus": "make out",
+    "category": "短语动词"
+  },
+  {
+    "stem": "The agency promised to ____ the complaint and report its findings within a week.",
+    "options": [
+      "look after",
+      "look on",
+      "look up to",
+      "look into"
+    ],
+    "answer": 3,
+    "translation": "该机构承诺调查这项投诉，并在一周内报告调查结果。",
+    "explanation": "look into a complaint 指调查投诉；要 report its findings，就需要调查以取得结果。",
+    "rationale": [
+      "look after a child 表照顾；投诉需要处理或调查，不是扶养、照看。",
+      "look on 表旁观，通常作不及物短语；机构承诺给发现结果，不能只看着不处理。",
+      "look up to a mentor 表敬仰某人；complaint 是待调查事项，不是敬佩对象。",
+      "look into a complaint 指调查投诉；要 report its findings，就需要调查以取得结果。"
+    ],
+    "focus": "look into",
+    "category": "短语动词"
+  },
+  {
+    "stem": "The two versions are ____ except for one comma; every word is exactly the same.",
+    "options": [
+      "parallel",
+      "equivalent",
+      "identical",
+      "consecutive"
+    ],
+    "answer": 2,
+    "translation": "除了一个逗号以外，两个版本完全相同，每个词都一模一样。",
+    "explanation": "identical 指完全相同；every word is exactly the same 给出逐词一致的直接证据。",
+    "rationale": [
+      "parallel lines 表平行线，parallel developments 指类似发展；看起来相应不等于逐词相同。",
+      "equivalent amounts 指等效数额；哪怕功能或意义等同，措辞也不必逐字一样。",
+      "identical 指完全相同；every word is exactly the same 给出逐词一致的直接证据。",
+      "consecutive pages 指连续页码；题中比较文字是否相同，不是两版本是否相邻。"
+    ],
+    "focus": "identical",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The old theatre was ____ to its former appearance using photographs from 1928.",
+    "options": [
+      "recovered",
+      "restored",
+      "recalled",
+      "retrieved"
+    ],
+    "answer": 1,
+    "translation": "人们根据1928年的照片把老剧院恢复成了原来的模样。",
+    "explanation": "restore X to its former state 指恢复原貌；旧照片说明工程以原外观为准。",
+    "rationale": [
+      "recover from illness 指恢复健康，recover stolen goods 指找回；题中不是找回丢失的剧院。",
+      "restore X to its former state 指恢复原貌；旧照片说明工程以原外观为准。",
+      "recall a product 表召回商品，recall a memory 表回想；重建原貌不是回忆，也不是召回。",
+      "retrieve data 表取回资料；题中照片用于指导施工，并不是在取回剧院这件物品。"
+    ],
+    "focus": "restored",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The seafront apartments are empty in winter, but there is an acute ____ of rooms in July.",
+    "options": [
+      "absence",
+      "decrease",
+      "reduction",
+      "shortage"
+    ],
+    "answer": 3,
+    "translation": "冬天海滨公寓空着，到了七月却严重缺房。",
+    "explanation": "acute shortage of rooms 指房源严重不足；冬天空置与七月旺季供不应求形成对照。",
+    "rationale": [
+      "absence of light 可指没有光；房间并非完全不存在，而是七月供不应求。",
+      "decrease in bookings 指预订量下降；题中没给出房间数下降，只交代需求季节变化。",
+      "reduction in price 表价格或数量减少；冬天空置不能推出夏天主动减少房间。",
+      "acute shortage of rooms 指房源严重不足；冬天空置与七月旺季供不应求形成对照。"
+    ],
+    "focus": "shortage",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The shop offered a full ____ after confirming that the wrong jacket had been delivered.",
+    "options": [
+      "refund",
+      "discount",
+      "receipt",
+      "fare"
+    ],
+    "answer": 0,
+    "translation": "商店确认夹克送错后，提出全额退款。",
+    "explanation": "full refund 指把已付金额全部退回；送错货且确认后适合这一补救措施。",
+    "rationale": [
+      "full refund 指把已付金额全部退回；送错货且确认后适合这一补救措施。",
+      "a discount on a jacket 指买夹克享受折扣；送错货后退还已付款不是打折。",
+      "a receipt for a purchase 是购物凭证；收据不能作为送错货后的退款。",
+      "bus fare 指车费；题中争议是网购送错夹克，不是乘车票价。"
+    ],
+    "focus": "refund",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The class has just one microphone, so the pupils have agreed to ____ using it, one after another.",
+    "options": [
+      "take offence",
+      "take notice",
+      "take effect",
+      "take turns"
+    ],
+    "answer": 3,
+    "translation": "班上只有一支麦克风，因此同学们约好一个接一个地轮流使用。",
+    "explanation": "one after another 是轮流的直接线索；take turns doing sth 表轮流做某事。",
+    "rationale": [
+      "take offence 表觉得受冒犯，常接 at；一支麦克风导致轮用，不是有人因此被冒犯。",
+      "take notice 表开始关注，常接 of；学生约定的是使用麦克风的次序，不是留意它。",
+      "take effect 表规定或药物等生效；主语是学生，using it 指轮流操作实物。",
+      "take turns doing sth 表轮流做某事；同学依次用同一支麦克风，符合语境。"
+    ],
+    "focus": "take turns",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "I can cover Tuesday’s shift, ____ that someone takes mine on Friday.",
+    "options": [
+      "in case",
+      "for fear",
+      "by chance",
+      "on condition"
+    ],
+    "answer": 3,
+    "translation": "我可以代上周二的班，条件是有人替我上周五的班。",
+    "explanation": "on condition that 意为条件是；我愿意代周二班，前提是别人代我的周五班。",
+    "rationale": [
+      "in case 表为避免某种情况而预先准备；替上周五班是交换条件，不是预防。",
+      "for fear that 表唯恐某事发生；句子不表达害怕对方替班，而是要求对方替班。",
+      "by chance 表偶然，常修饰 meet 或 find；不是故意提出条件的连词，也不能接 that。",
+      "on condition that 意为条件是；我愿意代周二班，前提是别人代我的周五班。"
+    ],
+    "focus": "on condition",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "We were about to leave when the host asked us to ____ a minute until she found our coats.",
+    "options": [
+      "hang up",
+      "hang on",
+      "hang back",
+      "hang out"
+    ],
+    "answer": 1,
+    "translation": "我们正要离开，主人让我们稍等片刻，她去找我们的外套。",
+    "explanation": "hang on a minute 是稍等一下的常用口语；主人尚在找客人的外套，客人需要等。",
+    "rationale": [
+      "hang up the phone 指挂电话，也可说 hang up a coat；主人要客人稍等，不是挂断电话。",
+      "hang on a minute 是稍等一下的常用口语；主人尚在找客人的外套，客人需要等。",
+      "hang back 指因犹豫而不向前；客人不是自己畏缩，只是在主人请求下短暂停留。",
+      "hang out with friends 表和朋友消磨时间；等拿外套是短暂等候，不是社交闲逛。"
+    ],
+    "focus": "hang on",
+    "category": "短语动词"
+  },
+  {
+    "stem": "If your name is spelled incorrectly, please ____ it before the labels are printed.",
+    "options": [
+      "point to",
+      "point at",
+      "point out",
+      "point towards"
+    ],
+    "answer": 2,
+    "translation": "如果你的名字拼错了，请在打印标签前指出来。",
+    "explanation": "point out an error 指明确指出错误；代词在动词和小品词之间写成 point it out。",
+    "rationale": [
+      "point to evidence 是指向或表明证据；人名拼写错需要明确指出，而且此处代词不可放在 to 前。",
+      "point at a map 是用手指着地图；题中需要告知印错之处，句法也应是 point at it。",
+      "point out an error 指明确指出错误；代词在动词和小品词之间写成 point it out。",
+      "point towards the door 表朝门指或指向门；方向义不合语境，代词也不放在 towards 前。"
+    ],
+    "focus": "point out",
+    "category": "短语动词"
+  },
+  {
+    "stem": "The twins are so alike that even their classmates sometimes ____ one for the other.",
+    "options": [
+      "replace",
+      "exchange",
+      "substitute",
+      "mistake"
+    ],
+    "answer": 3,
+    "translation": "这对双胞胎太像了，连同学有时也会把一个错认成另一个。",
+    "explanation": "mistake A for B 指把A误认成B；so alike 说明为什么有时认不出谁是谁。",
+    "rationale": [
+      "replace A with B 指用B换掉A；同学的问题是认错身份，不是替换人。",
+      "exchange A for B 表把A拿去交换B；两位双胞胎没有发生任何交易或互换。",
+      "substitute A for B 表主动用A代替B；这里是非故意地错认，不能用替代义。",
+      "mistake A for B 指把A误认成B；so alike 说明为什么有时认不出谁是谁。"
+    ],
+    "focus": "mistake",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "He kept interrupting her, so at last she told him to let her finish her ____ of thought.",
+    "options": [
+      "train",
+      "track",
+      "course",
+      "path"
+    ],
+    "answer": 0,
+    "translation": "他一直打断她，她终于让他等她把思路讲完。",
+    "explanation": "train of thought 指一连串思路；说话被反复打断，要求把整段思路说完。",
+    "rationale": [
+      "train of thought 指一连串思路；说话被反复打断，要求把整段思路说完。",
+      "lose track of sth 指跟不上或失去线索；track 不是此处表示说话思路的固定搭配。",
+      "course of action 指行动方案；她要完成的是说话思路，不是在结束一项行动方案。",
+      "path to success 指通往成功的道路；路径义不能替代 train of thought 这一惯用搭配。"
+    ],
+    "focus": "train",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "The police found his explanation ____ because the timestamps contradicted every key detail.",
+    "options": [
+      "impartial",
+      "impatient",
+      "implausible",
+      "imprecise"
+    ],
+    "answer": 2,
+    "translation": "警方认为他的解释难以令人相信，因为时间戳与每个关键细节都矛盾。",
+    "explanation": "implausible explanation 指说法难以令人相信；时间戳反驳关键细节，直接否定可信度。",
+    "rationale": [
+      "impartial judge 指公正、不偏袒的法官；与时间证据冲突说明不可信，不说明偏袒。",
+      "impatient customer 指不耐烦的顾客；解释本身不是有耐心或无耐心的人。",
+      "implausible explanation 指说法难以令人相信；时间戳反驳关键细节，直接否定可信度。",
+      "imprecise measurement 指不够精确的测量；题中不是措辞欠精确，而是与记录明确矛盾。"
+    ],
+    "focus": "implausible",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The foundation ____ a grant to each of the three winning teams at the closing ceremony.",
+    "options": [
+      "rewarded",
+      "remitted",
+      "repaid",
+      "awarded"
+    ],
+    "answer": 3,
+    "translation": "基金会在闭幕式上向三个获胜团队各颁发了一笔资助金。",
+    "explanation": "award a grant to sb 表授予某人资助金；获胜团队和颁奖典礼提供授予语境。",
+    "rationale": [
+      "reward an employee with a bonus 指给员工奖金；不能用 reward a grant to 表颁发资助。",
+      "remit fees 可指汇付费用或免除费用；典礼上给获胜者授予款项，不是描述汇款手续。",
+      "repay a loan 指偿还贷款；题中并没有获奖团队借钱给基金会。",
+      "award a grant to sb 表授予某人资助金；获胜团队和颁奖典礼提供授予语境。"
+    ],
+    "focus": "awarded",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The files were all saved, so there was no need to ____ the entire survey from scratch.",
+    "options": [
+      "carry out",
+      "carry off",
+      "carry over",
+      "carry on with"
+    ],
+    "answer": 0,
+    "translation": "文件全都保存下来了，不必从头再做整项调查。",
+    "explanation": "carry out a survey 指执行调查；from scratch 表从头开始，现有文件可避免重新执行。",
+    "rationale": [
+      "carry out a survey 指执行调查；from scratch 表从头开始，现有文件可避免重新执行。",
+      "carry off a difficult performance 可指漂亮完成难事；调查的常用搭配是 carry out a survey。",
+      "carry over an unused balance 指将余额结转；题中不说把调查移至下一阶段。",
+      "carry on with a survey 表继续已有调查；from scratch 明确说从零重做，不是接着做。"
+    ],
+    "focus": "carry out",
+    "category": "短语动词"
+  },
+  {
+    "stem": "The extra sales were enough to ____ the cost of renting a larger shop.",
+    "options": [
+      "offset",
+      "onset",
+      "outset",
+      "upset"
+    ],
+    "answer": 0,
+    "translation": "额外销售所得足以抵消租用更大店面的成本。",
+    "explanation": "offset the cost 指抵消费用；额外销售收入与租金成本方向相反，构成抵消关系。",
+    "rationale": [
+      "offset the cost 指抵消费用；额外销售收入与租金成本方向相反，构成抵消关系。",
+      "the onset of winter 指冬季开始；此处 to 后缺动词，不能用名词 onset。",
+      "at the outset 指一开始；outset 是名词，不是抵消租店面成本的动作。",
+      "upset the schedule 指打乱计划；收入不能用 upset the cost 表抵消费用。"
+    ],
+    "focus": "offset",
+    "reference": "2018 offset",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "If the airline refuses to compensate you, you may ____ a formal complaint with the regulator.",
+    "options": [
+      "fulfil",
+      "file",
+      "frame",
+      "float"
+    ],
+    "answer": 1,
+    "translation": "航空公司若拒绝赔偿，你可以向监管机构正式投诉。",
+    "explanation": "file a complaint with a regulator 指向监管机构正式提出投诉；赔付被拒是启动程序的理由。",
+    "rationale": [
+      "fulfil an obligation 指履行义务；投诉不是等待履行的承诺或责任。",
+      "file a complaint with a regulator 指向监管机构正式提出投诉；赔付被拒是启动程序的理由。",
+      "frame a question 表组织问题措辞；题中不是构思投诉怎么写，而是向监管机构递交。",
+      "float a proposal 表试探性提出建议；formal complaint 是正式申诉，不是征求意见。"
+    ],
+    "focus": "file",
+    "reference": "2018 file",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "Please check the seal twice to ____ that no water can enter the case.",
+    "options": [
+      "assure",
+      "insure",
+      "ensure",
+      "reassure"
+    ],
+    "answer": 2,
+    "translation": "请检查两遍密封，以确保水不会进入箱内。",
+    "explanation": "ensure that 表确保从句所述结果；检查两次是措施，不进水是要确保的结果。",
+    "rationale": [
+      "assure someone that 表向人保证；这里没有接收保证的人，目的是采取措施防漏。",
+      "insure a house against fire 表给房子投保；检查密封是在防止进水，不是买保险。",
+      "ensure that 表确保从句所述结果；检查两次是措施，不进水是要确保的结果。",
+      "reassure a worried parent 表安抚担心的人；这里没有需要安慰的人。"
+    ],
+    "focus": "ensure",
+    "reference": "2017 assure/ensure",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The designer explained, ‘This seat was not adapted from a standard model. I made it ____ for children under five, to fit their size.’",
+    "options": [
+      "generally",
+      "universally",
+      "incidentally",
+      "specifically"
+    ],
+    "answer": 3,
+    "translation": "设计师解释说：「这个座椅并非从标准型号改来的。我特意为五岁以下的儿童做了它，让座椅适合他们的体型。」",
+    "explanation": "specifically for 指有明确的专门对象；设计者不是陈述座椅的一般用途，而是解释为适配这一年龄段特意制作。",
+    "rationale": [
+      "generally 表通常或笼统地；设计者点明这项设计的特定对象与目的，不是说常见使用场合。",
+      "universally 表普遍、无例外，如 universally available；题干却特意限于五岁以下的儿童。",
+      "incidentally 表顺便或碰巧，常用来引出附带信息；儿童的体型是出发点，不是附带用途。",
+      "specifically for 表专门为了某个特定对象；for children under five 与无法沿用通用型号的设计线索吻合。"
+    ],
+    "focus": "specifically",
+    "reference": "2019 specifically",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The course book is ____ to different class sizes: teachers can use the same tasks in pairs or groups.",
+    "options": [
+      "adaptable",
+      "adoptive",
+      "adept",
+      "addictive"
+    ],
+    "answer": 0,
+    "translation": "这本教材能适应不同班级人数：教师可以让学生两人一组或多人一组完成相同任务。",
+    "explanation": "adaptable to different conditions 表能适应变化；同样任务能用于不同人数，就是能适配班级规模。",
+    "rationale": [
+      "adaptable to different conditions 表能适应变化；同样任务能用于不同人数，就是能适配班级规模。",
+      "adoptive parents 指养父母；它通常修饰和收养有关的人或关系，不表教材可调节。",
+      "adept at doing 表某人擅长某事；这里谈教材适配能力，不谈人的熟练程度。",
+      "addictive game 指让人上瘾的游戏；可分组使用不能推出教材令人上瘾。"
+    ],
+    "focus": "adaptable",
+    "reference": "2019 adaptable",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "In the ____ of the flood, dozens of families needed temporary shelter and clean water.",
+    "options": [
+      "outset",
+      "aftermath",
+      "foreground",
+      "prelude"
+    ],
+    "answer": 1,
+    "translation": "洪灾过后，几十户家庭需要临时住所和干净的水。",
+    "explanation": "in the aftermath of a flood 指洪水造成破坏后的时期；临时住所和饮水是灾后应对。",
+    "rationale": [
+      "at the outset 指在起初；需要临时收容是洪灾造成的后果，不是灾初情形。",
+      "in the aftermath of a flood 指洪水造成破坏后的时期；临时住所和饮水是灾后应对。",
+      "in the foreground 指在视野前景；它不能引出洪灾发生之后的救援时期。",
+      "a prelude to an event 指某事件的前奏；收容和供水是洪灾之后，不在它之前。"
+    ],
+    "focus": "aftermath",
+    "reference": "2016 aftermath",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The outdoor screening was cancelled ____ the sudden drop in temperature, not because of a projector fault.",
+    "options": [
+      "prior to",
+      "regardless of",
+      "owing to",
+      "instead of"
+    ],
+    "answer": 2,
+    "translation": "露天放映因气温骤降取消，并不是因为投影仪故障。",
+    "explanation": "owing to + 名词表示原因；not because of 排除设备故障，确认气温骤降才是原因。",
+    "rationale": [
+      "prior to 表在……之前；末尾 not because of 表明要比较两种原因，不是排序。",
+      "regardless of weather 表不论天气如何；句子强调正是气温骤降才取消，不是无论气温。",
+      "owing to + 名词表示原因；not because of 排除设备故障，确认气温骤降才是原因。",
+      "instead of 表用A替代B，如 tea instead of coffee；气温骤降不是放映的替代选项。"
+    ],
+    "focus": "owing to",
+    "reference": "2016 原因和时间短语",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "The advertised price is ____ change and may rise without notice.",
+    "options": [
+      "responsible for",
+      "familiar with",
+      "capable of",
+      "subject to"
+    ],
+    "answer": 3,
+    "translation": "公布的价格可能变动，也可能不事先通知就上涨。",
+    "explanation": "subject to change 固定表达，指仍可能变动；后文可能无预警上涨正是具体说明。",
+    "rationale": [
+      "responsible for 表负责某事或造成某事；价格不是推动或负责变更的主体。",
+      "familiar with a rule 表熟悉规则；价格不能拥有熟悉某个事物的知识。",
+      "capable of doing 表有能力做某事；may rise without notice 说的是价格可能被调，不谈能力。",
+      "subject to change 固定表达，指仍可能变动；后文可能无预警上涨正是具体说明。"
+    ],
+    "focus": "subject to",
+    "reference": "2019 subject to",
+    "category": "固定搭配"
+  },
+  {
+    "stem": "After several tests, the patient was ____ with a rare allergy to a preservative.",
+    "options": [
+      "diagnosed",
+      "prescribed",
+      "vaccinated",
+      "cured"
+    ],
+    "answer": 0,
+    "translation": "经过几项检查，患者被确诊对一种防腐剂有罕见的过敏反应。",
+    "explanation": "be diagnosed with a condition 表被确诊患有某病；检查结果明确了过敏这一病情。",
+    "rationale": [
+      "be diagnosed with a condition 表被确诊患有某病；检查结果明确了过敏这一病情。",
+      "be prescribed antibiotics 指医生开了抗生素；过敏是诊断，不是开给病人的药物。",
+      "be vaccinated against a disease 表接种疫苗防病；检查发现过敏不是免疫接种。",
+      "be cured of a disease 指病被治好；题中只确认患者过敏，没有说明康复。"
+    ],
+    "focus": "diagnosed",
+    "reference": "2021 diagnosed with",
+    "category": "语境词义辨析"
+  },
+  {
+    "stem": "The city tightened building inspections ____ a bridge collapse that exposed serious flaws in its oversight.",
+    "options": [
+      "on the verge of",
+      "in the wake of",
+      "in the absence of",
+      "on the strength of"
+    ],
+    "answer": 1,
+    "translation": "一座桥梁坍塌暴露出严重的监管缺陷后，该市加强了建筑检查。",
+    "explanation": "in the wake of a collapse 指坍塌发生后；强化检查是城市对已发生事故的响应。",
+    "rationale": [
+      "on the verge of collapse 指濒临坍塌；题中桥已塌且暴露了问题，不是在将塌时。",
+      "in the wake of a collapse 指坍塌发生后；强化检查是城市对已发生事故的响应。",
+      "in the absence of evidence 指没有证据时；题中确实有桥梁坍塌，不是没有事故。",
+      "on the strength of a report 指凭报告作决定；题中侧重事故发生后采取应对，不把坍塌当作某项举证材料。"
+    ],
+    "focus": "in the wake of",
+    "reference": "2021 in the wake of",
+    "category": "固定搭配"
+  }
+]

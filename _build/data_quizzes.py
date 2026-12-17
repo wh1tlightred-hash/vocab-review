@@ -57,10 +57,10 @@ QUIZZES = {
             "explanation": "vent 作名词指“通风口”，作动词意为“发泄，抒发（愤怒、不满等情绪）”。",
         },
         {
-            "q": "In 'The sudden fuel spike could derail plans to lower airfares this summer,' what is the closest synonym for 'derail' or 'stunt' in Part 1?",
+            "q": "Which verb best completes this sentence? The sudden spike in fuel prices could ______ the gradual decline in airfares this summer by forcing airlines to suspend further price cuts.",
             "options": ["bolster", "herald", "check", "mint"],
             "answer": "C",
-            "explanation": "check 作动词的熟词僻义为“遏制，抑制，阻挡（发展或增长）”，与 bolster（支持）、herald（预示）相反。",
+            "explanation": "check 作动词的熟词僻义为“遏制，抑制，阻挡（发展或增长）”，而 bolster 表加强，herald 表预示，均不表示遏制。",
         },
     ],
     "P2": [
@@ -310,7 +310,7 @@ QUIZZES = {
             "explanation": "cleave 是经典两面词：单独作及物动词常指“劈开，分裂”；而 cleave to 意为“紧贴，坚守，忠于”。",
         },
         {
-            "q": "Which pair of words is a classic confusable trap where one means '引起，招致' and the other means '在某处发现'?",
+            "q": "Which pair of words is a classic confusable trap where one means '引起，招致' and the other means '发生，出现'?",
             "options": [
                 "affect / effect",
                 "incur / occur",

@@ -6,6 +6,7 @@ const view = $('#view');
 const frame = $('#words');
 const file = 'TEM4与考研英语一熟词僻义词汇全集.html';
 const legacy = window.legacyQuestions || [];
+const lexical = window.TEM4_WORD_PRACTICE || {legacy:{},questions:[]};
 const pack = window.TEM4_GRAMMAR || {topics:[], questions:[]};
 const revised = window.TEM4_SUPPLEMENT || {pack:{topics:[],questions:[]},index:{sections:[],sets:[],vocab:[]}};
 const book = revised.index;
@@ -62,12 +63,12 @@ function indexData() {
     if (!topics.has(t.id)) topics.set(t.id,t);
   }
   deck = new Map();
-  for (const q of [...legacy,...pack.questions,...supplemental.questions,...Object.values(state.grammar)]) {
+  for (const q of [...legacy,...pack.questions,...supplemental.questions,...lexical.questions,...Object.values(state.grammar)]) {
     if (deck.has(q.id)) continue;
     const category = topics.get(q.topicId)?.title || q.category || '其他';
     const answer = typeof q.answer === 'number' ? q.answer : 'ABCD'.indexOf(q.answer);
     const pool = q.scope || (supplementalIds.has(q.id) ? 'supplement' : state.grammar[q.id] ? 'private' : 'grammar');
-    deck.set(q.id, {...q,category,answer,pool});
+    deck.set(q.id, {...q,...lexical.legacy[q.id],category,answer,pool});
   }
 }
 function toast(msg) {
@@ -123,6 +124,7 @@ function home() {
   const rows = [
     ['main','熟词僻义自测','Part 1–6'],
     ['tem4-50','专四偏难辨析','Part 8'],
+    ['vocab-practice','专四词汇辨析 · 新题','华研资料与历年考法 · 原创练习'],
     ['grammar','语法与句法','原创练习'],
     ['supplement','原创专项补练','按资料考点编写'],
     ['private','个人题库','仅本人']
@@ -161,7 +163,7 @@ function home() {
   ${status.owner?'':'<p class="foot">公开预览 · 进度只保留到刷新页面为止。<a href="#me">个人账户</a></p>'}`;
 }
 
-const sourceNames = {all:'全部题库',main:'熟词僻义自测','tem4-50':'专四偏难辨析',grammar:'原创语法练习',supplement:'原创专项补练',private:'个人题库'};
+const sourceNames = {all:'全部题库',main:'熟词僻义自测','tem4-50':'专四偏难辨析','vocab-practice':'专四词汇辨析 · 新题',grammar:'原创语法练习',supplement:'原创专项补练',private:'个人题库'};
 const pools = () => [...deck.values()].filter(q=>sourceChoice==='all' || sourceChoice===q.pool);
 const chapter = q => q.topicId ? q.category : q.pool==='main' ? q.source.split(' · ')[0]+' · 熟词僻义' : q.category;
 const option = (value,label,current) => `<option value="${esc(value)}" ${value===current?'selected':''}>${esc(label)}</option>`;
@@ -202,15 +204,19 @@ function launcher() {
     <button class="primary" data-act="begin" ${size?'':'disabled'}>开始练习 · ${size} 题 ${icon('arrow')}</button>
     ${modeChoice==='topic'?grammarCard(topics.get(chosen[0]?.topicId)):''}
   </section>
-  <p class="foot">${legacy.length} 道原站自测题 + ${pack.questions.length} 道原创语法题 + ${supplemental.questions.length} 道原创专项补练。线上套卷为练习分组，并非原 PDF 模拟套卷或历年真题。</p>`;
+  <p class="foot">${legacy.length} 道原站自测题 + ${pack.questions.length} 道原创语法题 + ${supplemental.questions.length} 道原创专项补练 + ${lexical.questions.length} 道词汇新题。线上套卷为练习分组，并非原 PDF 模拟套卷或历年真题。</p>`;
 }
 function explanation(q,choice) {
   const right = q.answer===choice;
-  return `<div class="feedback ${right?'yes':'no'}"><b>${choice==null?'未作答':right?'回答正确':'回答错误'} · 正确答案 ${'ABCD'[q.answer]}</b>
+  const lexicalItem=['main','tem4-50','vocab-practice'].includes(q.pool) || ['book-near-words','book-phrasal-verbs'].includes(q.topicId);
+  const detailed=Array.isArray(q.explanations) && q.explanations.length===4;
+  return `<div class="feedback ${right?'yes':'no'}"><b>${choice==null?'未作答':right?'回答正确':'回答错误'} · 正确答案 ${'ABCD'[q.answer]} ${esc(q.options[q.answer])}</b>
     <p>${esc(q.explanation)}</p></div>
-    ${q.explanations?.length ? `<details><summary>逐项详解与翻译</summary>
-      ${q.explanations.map((s,i)=>`<p><b>${'ABCD'[i]}.</b> ${esc(s)}</p>`).join('')}
-      ${q.translation?`<p>译文：${esc(q.translation)}</p>`:''}</details>`:''}
+    ${q.translation?`<p class="question-translation"><b>整句翻译：</b>${esc(q.translation)}</p>`:''}
+    ${detailed?`<details class="option-analysis" ${lexicalItem?'open':''}><summary>逐项详解</summary>
+      <ol>${q.explanations.map((s,i)=>`<li><b>${'ABCD'[i]}. ${esc(q.options[i])}${i===q.answer?'（正解）':''}</b><p>${esc(s)}</p></li>`).join('')}</ol>
+      </details>`:''}
+    ${q.reference?`<small class="muted">参考考点：${esc(q.reference)}（本题为原创）</small>`:''}
     ${grammarCard(topics.get(q.topicId))}
     ${q.pool==='main'||q.pool==='tem4-50'?action('locate','在词库中查看原题','link',q.id):''}`;
 }
@@ -519,13 +525,66 @@ function locate() {
     return;
   }
   const el=type==='quiz'?doc.querySelector('[data-qid="'+CSS.escape(id)+'"]'):doc.getElementById(id);
-  el?.scrollIntoView({block:'center'});
+  el?.scrollIntoView({block:'center',behavior:'instant'});
+}
+let removeWordMenuListener = () => {};
+function mountWordMenu(doc) {
+  const bar = doc.querySelector('.topbar');
+  const row = bar?.querySelector('.topbar-row');
+  const filters = bar?.querySelector('.pill-bar');
+  const search = row?.querySelector('.search-box');
+  const contents = search && [...row.children].slice([...row.children].indexOf(search)+1);
+  if (!filters || !contents?.length) return;
+  const media = window.matchMedia('(max-width:880px)');
+  const style = doc.createElement('style');
+  style.textContent = `
+    .word-menu-toggle { display:none; }
+    @media (max-width:880px) { html { scroll-padding-top:56px; } }
+    .word-menu-controls { display:contents; }
+    .word-menu-compact { padding:4px 8px; max-height:52dvh; overflow:auto; }
+    .word-menu-compact .topbar-row { display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:6px; }
+    .word-menu-compact .search-box { min-width:0; }
+    .word-menu-compact .search-box input { min-height:44px; font-size:16px; }
+    .word-menu-compact .word-menu-toggle { display:inline-block; }
+    .word-menu-compact .word-menu-toggle,
+    .word-menu-compact #toggleSidebar { min-height:44px; padding:6px; white-space:nowrap; }
+    .word-menu-compact .word-menu-controls { display:flex; grid-column:1/-1; gap:6px; flex-wrap:wrap; align-items:center; }
+    .word-menu-compact:not(.word-menu-open) .word-menu-controls,
+    .word-menu-compact:not(.word-menu-open) #word-menu-filters { display:none; }
+    @media print { .word-menu-toggle { display:none!important; } }
+  `;
+  doc.head.append(style);
+  const toggle = doc.createElement('button');
+  toggle.type='button';
+  toggle.className='btn-icon word-menu-toggle';
+  const tools = doc.createElement('div');
+  tools.id='word-menu-tools';
+  tools.className='word-menu-controls';
+  filters.id='word-menu-filters';
+  toggle.setAttribute('aria-controls','word-menu-tools word-menu-filters');
+  search.querySelector('input')?.setAttribute('aria-label','搜索词库');
+  tools.append(...contents);
+  row.append(toggle,tools);
+  let open=false;
+  const update = () => {
+    bar.classList.toggle('word-menu-compact',media.matches);
+    bar.classList.toggle('word-menu-open',open);
+    toggle.setAttribute('aria-expanded',String(open));
+    toggle.textContent=open?'收起菜单':'展开菜单';
+  };
+  toggle.addEventListener('click',()=>{open=!open;update();});
+  media.addEventListener('change',update);
+  removeWordMenuListener = () => media.removeEventListener('change',update);
+  update();
 }
 frame.addEventListener('load',()=>{
+  removeWordMenuListener();
   const doc=frame.contentDocument;
   if(!frame.getAttribute('src'))return;
   if (!doc) {toast('请通过同源网站打开，独立词库仍可使用。');return;}
+  mountWordMenu(doc);
   doc.getElementById('themeToggle')?.addEventListener('click',()=>setTheme(doc.documentElement.dataset.theme));
+  window.LegacyQuiz?.addExplanations(lexical.legacy,doc);
   window.LegacyQuiz?.onAnswer((q,letter,ok)=>{
     record(q,'ABCD'.indexOf(letter),ok,'legacy'); save();
   },doc);

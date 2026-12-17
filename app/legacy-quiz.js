@@ -63,5 +63,38 @@
     };
   }
 
-  window.LegacyQuiz = { extract, onAnswer };
+  // Inject as text nodes into the generated, same-origin vocabulary page.
+  // Content stays inside its existing hidden feedback until a question is graded.
+  function addExplanations(notes, doc) {
+    for (const card of doc.querySelectorAll('.quiz-card[data-qid]')) {
+      const data = notes[card.dataset.qid];
+      const feedback = card.querySelector('.quiz-feedback');
+      if (!data || !feedback || feedback.querySelector('.lexical-explanation')) continue;
+      const q = readCard(card);
+      const section = doc.createElement('section');
+      section.className = 'lexical-explanation';
+      const translation = doc.createElement('p');
+      const lead = doc.createElement('strong');
+      lead.textContent = '整句翻译：';
+      translation.append(lead, data.translation);
+      const details = doc.createElement('details');
+      details.open = true;
+      const summary = doc.createElement('summary');
+      summary.textContent = '逐项详解';
+      const list = doc.createElement('ol');
+      data.explanations.forEach((note, i) => {
+        const row = doc.createElement('li');
+        const choice = doc.createElement('strong');
+        choice.textContent = `${'ABCD'[i]}. ${q.options[i]}${'ABCD'[i] === q.answer ? '（正解）' : ''}`;
+        const reason = doc.createElement('p');
+        reason.textContent = note;
+        row.append(choice, reason);
+        list.append(row);
+      });
+      details.append(summary, list);
+      section.append(translation, details);
+      feedback.append(section);
+    }
+  }
+  window.LegacyQuiz = { extract, onAnswer, addExplanations };
 })();
