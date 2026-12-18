@@ -13,6 +13,7 @@ const book = revised.index;
 const supplemental = revised.pack;
 const knowledge = window.TEM4_KNOWLEDGE || [];
 const transfer = window.TEM4_TRANSFER || {sets:[],questions:[]};
+const transferLabel = transfer.sets.length > 1 ? `Test 1–${transfer.sets.length}` : (transfer.sets[0]?.name || '分套复盘');
 const standardIds = new Set(pack.topics.map(t=>t.id));
 const supplementalIds = new Set(supplemental.questions.map(q=>q.id));
 const panels = {home:'首页',words:'词库',train:'训练',wrong:'错题',me:'我的'};
@@ -123,13 +124,13 @@ function home() {
     ['words','熟词僻义','524 张词卡','words'],
     ['grammar','语法专项',`${knowledge.length || standardIds.size} 个专题 · 查知识点`,'knowledge'],
     ['wrong','错题复习',`${review} 题待复习`,'wrong'],
-    ...(transfer.sets.length?[['grammar','讲题复盘',`Test 1–3 · ${transfer.questions.length} 道举一反三`,'review']]:[])
+    ...(transfer.sets.length?[['grammar','讲题复盘',`${transferLabel} · ${transfer.questions.length} 道举一反三`,'review']]:[])
   ];
   const rows = [
     ['main','熟词僻义自测','Part 1–6'],
     ['tem4-50','专四偏难辨析','Part 8'],
     ['vocab-practice','专四词汇辨析 · 新题','华研资料与历年考法 · 原创练习'],
-    ['transfer','讲题复盘 · 巩固练习','Test 1–3 · 原创练习'],
+    ['transfer','讲题复盘 · 巩固练习',`${transferLabel} · 原创练习`],
     ['grammar','语法与句法','原创练习'],
     ['supplement','原创专项补练','按资料考点编写'],
     ['private','个人题库','仅本人']
@@ -329,7 +330,7 @@ function transferReview(){
     <div class="knowledge-nav">${link('home','回到首页')}<div>${link('train/transfer','全部巩固练习')}${link('knowledge','语法知识库')}</div></div>
     <section class="card knowledge-intro">
       <h2>把讲过的题，变成会做的新题</h2>
-      <p>按插班生英语 Test 1–3 整理：先看用法和干扰项，再做换过语境的题。这里是原创复习材料，不是原卷或答案表。</p>
+      <p>按插班生英语 ${esc(transferLabel)} 整理：先看用法和干扰项，再做换过语境的题。这里是原创复习材料，不是原卷或答案表。</p>
       <label for="transfer-query">搜索考点或英文结构</label>
       <input id="transfer-query" type="search" placeholder="例如 consider、charge、虚拟语气" value="${esc(transferQuery)}">
       <div class="transfer-tabs" role="group" aria-label="选择复盘套题">${[['','全部'],...transfer.sets.map(r=>[r.id,r.name])].map(([id,label])=>

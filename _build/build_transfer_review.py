@@ -1,4 +1,4 @@
-"""Build original review materials based on three exercise analyses, not the exam stems."""
+"""Build original review materials based on exercise analyses, not the exam stems."""
 import argparse
 import json
 import re
@@ -11,6 +11,7 @@ META = [
     ("词义边界和限定词", ["determiners", "comparison", "nonfinite"]),
     ("固定搭配和从句结构", ["subjunctive", "nominal-clauses", "nonfinite"]),
     ("非谓语、易混词和时间参照", ["nonfinite", "pronouns", "subjunctive"]),
+    ("固定搭配、完成式与主谓一致", ["nonfinite", "nominal-clauses", "comparison", "inversion"]),
 ]
 def text(x):
     return isinstance(x, str) and x.strip()

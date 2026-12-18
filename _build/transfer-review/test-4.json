@@ -1,0 +1,254 @@
+{
+  "notes": [
+    {
+      "title": "inferior / efficient / effective：看比较标准",
+      "rule": "inferior to 表质量、等级或表现较差；be of inferior quality 表品质较低。effective 问能否达到目标，efficient 问达标时是否少耗时间或资源。",
+      "example": "The new pump is more efficient, though both models are equally effective.",
+      "trap": "inferior 已含比较义，标准用 to，不用 than；efficient 不等于效果更强。"
+    },
+    {
+      "title": "nor / neither：否定承接与部分倒装",
+      "rule": "Nor/Neither 放在分句开头承接前一否定时，用助动词、情态动词或 be + 主语；一般过去时用 did，实义动词回原形。",
+      "example": "The lifts did not work, nor did the emergency lights come on.",
+      "trap": "常规陈述也可用主语在前、否定句末加 either；不要写 did … came。"
+    },
+    {
+      "title": "祈使句的反意问句；of 和 for",
+      "rule": "请求类祈使句常接 will you?；Let’s … 提议大家一起做，常接 shall we?。It was careless of you to… 评价人；It was difficult for you to… 描述事情对谁难。",
+      "example": "Leave the key at reception, will you? Let’s check the address first, shall we?",
+      "trap": "Let us 若是请别人允许我们做某事，可用 will you?；真实祈使句的尾问还受语气影响，并非只允许 will you。"
+    },
+    {
+      "title": "refer to / evaluate / assess：动作是什么",
+      "rule": "refer to 可表提到、查阅或引用；refer to A as B 为称 A 为 B。evaluate 与 assess 都能表评价；estimate 偏估算，calculate 偏按数据计算。",
+      "example": "The panel referred to the survey when evaluating the pilot programme.",
+      "trap": "别把 evaluate 与 assess 说成绝不重合；若题干仅给「评估能力」，两者可能都自然。"
+    },
+    {
+      "title": "时间短语：behind schedule / prior to",
+      "rule": "behind schedule 比计划晚，behind the times 是观念落伍；on time 指准时，in time 指赶得及；prior to 后接名词、代词或 -ing。",
+      "example": "Please register prior to attending; the earlier session is running behind schedule.",
+      "trap": "as soon as 引导时间从句，普通将来语境用现在时；转述既定的过去安排常见 finished what I was doing，不把 would 直接塞进时间从句。"
+    },
+    {
+      "title": "indispensable / indicative / inevitable / inherent",
+      "rule": "indispensable to/for 为不可或缺；indicative of 表明某种情况；inevitable 表不可避免；inherent in 表某性质固有。",
+      "example": "Some delay is inevitable, but the error is not inherent in the method.",
+      "trap": "都能形容重要或值得关注的情形，关键是看「必需、表征、必然、固有」哪层意思和介词。"
+    },
+    {
+      "title": "see a good deal of：谈见面频次",
+      "rule": "see a good/great deal of someone 表经常见到；在其他搭配中 a great deal of 可修饰不可数名词，如 effort。",
+      "example": "Since we started sharing an office, I’ve seen a good deal of Maya.",
+      "trap": "a number of 通常接可数复数；haven’t seen much of each other 也自然，不是只有 a good deal of 能表达见面频次。"
+    },
+    {
+      "title": "available / opportunity：可用与机会",
+      "rule": "available 可表示资源可取得、座位未占或人有空。open up opportunities 表创造机会，seize an opportunity 表把握机会。",
+      "example": "The scholarships available to first-year students open up opportunities for travel.",
+      "trap": "available to 指可用对象，available for 指用途或时段；opportunity 通常不是采购库存里的可用量。"
+    },
+    {
+      "title": "deliberately / consequently / accordingly",
+      "rule": "deliberately 表有意地；consequently 表因此；accordingly 可表示因此，也可表示按新情况相应调整。",
+      "example": "The route was closed, so we adjusted our plans accordingly.",
+      "trap": "continuously 是不中断地，consistently 是一贯地，constantly 是不断或频繁地；三者都不标记因果。"
+    },
+    {
+      "title": "by nature / at heart；take into account",
+      "rule": "by nature 表天性或固有倾向，at heart 指人内心真实的特点。take sth into account / take account of sth 表把某因素纳入判断。",
+      "example": "She is cautious by nature and took the weather into account.",
+      "trap": "account for 可表解释某事或占一定比例；on no account 是否定短语，不等于「把……考虑进去」。"
+    },
+    {
+      "title": "完成式不定式：先对照主句时间",
+      "rule": "be reported/believed to have done：所述动作早于报道或认知的时间。to be doing 表同时进行，to have been done 还要求主语承受动作。",
+      "example": "The team is believed to have tested the prototype in June.",
+      "trap": "be supposed to have done 可表示据认为早已做过，也可能表示本应做完，要看上下文。"
+    },
+    {
+      "title": "exhaust / waste / spend / consume",
+      "rule": "exhaust one’s patience 表耗尽耐心；exhaust all options 表穷尽选择。waste time/money 强调浪费，spend time/money 强调用掉，consume fuel/energy 强调消耗。 overlook 还可表示不予追究。",
+      "example": "Their repeated cancellations exhausted our patience.",
+      "trap": "exhaust sb 还可表示使某人筋疲力尽；不要因中文都能说「耗」就机械替换。 keep up a correspondence 是维持通信，keep up with 是跟上，keep on doing 是继续做；cope with 是应付。"
+    },
+    {
+      "title": "从句作主语：别被从句里的复数带跑",
+      "rule": "单个 how 或 whether 从句作为整体主语时，主句谓语通常用单数。先圈出整个从句，再找主句谓语。",
+      "example": "How often the buses run depends on the season.",
+      "trap": "buses run 是从句内部搭配。不要把这条泛化成所有 what 从句一律用单数；补语和所指会影响部分句子的数。"
+    },
+    {
+      "title": "must have done：对过去的判断",
+      "rule": "must have done 多表根据迹象作出的强推断；may/might have done 是可能，should have done 可表示本应做或按理已做，had to do 是过去的必要。",
+      "example": "Her shoes are soaked; she must have walked through the puddles.",
+      "trap": "强推断不是已证实的事实；要表达过去不得不做，用 had to，不用 must have done。"
+    },
+    {
+      "title": "appeal / vicinity / proximity：按搭配选",
+      "rule": "an appeal for help 是求助；appeal to sb for help 是向某人求助，appeal to sb 也可表示吸引。in the vicinity of 指在附近；in close proximity to 指相距很近。",
+      "example": "The shelter issued an appeal for blankets in the vicinity of the station.",
+      "trap": "两种「附近」含义有重叠，尤其要查搭配：vicinity of、proximity to；attract 语义不能代替名词 appeal 的「呼吁」。"
+    },
+    {
+      "title": "两者比较、-ing 主体与后置修饰",
+      "rule": "从明确的两项选一个，正式考题常用 the + 比较级。正式英语可用 our/your + -ing 指明动作主体。名词后 within … 表在内部，surrounding … 则是 -ing 短语，表围在外面。",
+      "example": "Of the two rooms, we took the quieter one. The samples within the ring were labelled separately.",
+      "trap": "实际用法中两项也可见最高级；口语中也用 me/us + -ing。遇到 within 与 surrounding，不要说两者只有一个合语法，要凭题意；缺少区分线索时，不适合硬判单选。 如题中未明确水分在细胞内还是周围，within plant cells 与 surrounding plant cells 都有句法依据，不能把后者判成语法错。"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "a good deal of",
+      "stem": "The two translators share an office and see a good ____ of each other during the week.",
+      "options": [
+        "amount",
+        "quantity",
+        "deal",
+        "number"
+      ],
+      "answer": 2,
+      "translation": "两位译者共用一间办公室，工作日经常见面。",
+      "explanation": "see a good deal of each other 表经常见到彼此。",
+      "rationale": [
+        "amount 常与不可数事物搭配，不构成此处见面的惯用表达。",
+        "quantity 用于可计量的事物，这里是在说碰面频次。",
+        "see a good deal of each other 表经常见到彼此。",
+        "a number of 通常接可数复数，each other 不是一组可清点的事物。"
+      ]
+    },
+    {
+      "focus": "完成式不定式",
+      "stem": "The archivist is reported ____ the missing letters in a sealed box last Friday.",
+      "options": [
+        "to find",
+        "to have found",
+        "to be finding",
+        "to have been found"
+      ],
+      "answer": 1,
+      "translation": "据报道，档案员上周五在一个密封盒里找到了那些遗失的信。",
+      "explanation": "找信早于现在的报道，档案员是施事，用 to have found。",
+      "rationale": [
+        "to find 不标出早于报道的时间，与 last Friday 的叙述不配。",
+        "完成式标先时；档案员找到信，主动语态正确。",
+        "进行式强调与报道的时间背景同时进行，不符合已找到的叙述。",
+        "完成被动把档案员当成被找到的人，也无法解释后面的宾语。"
+      ]
+    },
+    {
+      "focus": "exhaust one’s patience",
+      "stem": "After six unanswered emails, the supplier had finally ____ the buyer’s patience.",
+      "options": [
+        "spent",
+        "occupied",
+        "exhausted",
+        "consumed"
+      ],
+      "answer": 2,
+      "translation": "连续六封邮件都没得到回复，供应商终于耗尽了买方的耐心。",
+      "explanation": "exhaust someone’s patience 是让某人再也忍耐不了。",
+      "rationale": [
+        "spend 常接 time 或 money，不这样搭配 patience。",
+        "occupy 表占据或使忙碌，不表示把耐心耗尽。",
+        "exhaust someone’s patience 是让某人再也忍耐不了。",
+        "consume 常与能量、资源、燃料连用，此处惯用搭配是 exhaust。"
+      ]
+    },
+    {
+      "focus": "主语从句的谓语",
+      "stem": "How well the new filters work ____ on how often they are cleaned.",
+      "options": [
+        "depend",
+        "depending",
+        "are depending",
+        "depends"
+      ],
+      "answer": 3,
+      "translation": "新过滤器效果有多好，取决于它们多久清洗一次。",
+      "explanation": "整个 how 从句是主语，主句用第三人称单数 depends。",
+      "rationale": [
+        "depend 会错误地与从句内部的 filters 一致。",
+        "depending 不能独自承担本句的主句谓语。",
+        "复数 are 与整个从句不一致；此处陈述一般关系。",
+        "主句主语是 How well the new filters work，通常用单数。"
+      ]
+    },
+    {
+      "focus": "an appeal for",
+      "stem": "The animal shelter issued an ____ for spare blankets before the cold spell.",
+      "options": [
+        "appeal",
+        "attraction",
+        "application",
+        "appointment"
+      ],
+      "answer": 0,
+      "translation": "寒潮来临前，动物收容所呼吁大家捐出多余的毛毯。",
+      "explanation": "issue an appeal for sth 表公开呼吁提供某物。",
+      "rationale": [
+        "issue an appeal for sth 表公开呼吁提供某物。",
+        "attraction 指吸引力或有吸引力的事物，不表呼吁。",
+        "application for 指正式申请；此处是向公众发出求助。",
+        "appointment 通常指预约或任命，不指募集物资。"
+      ]
+    },
+    {
+      "focus": "the + 比较级",
+      "stem": "Of the two layouts, the editors chose ____ because it used less space.",
+      "options": [
+        "the more compactest",
+        "the more compact",
+        "the compactly",
+        "the most compact than the other"
+      ],
+      "answer": 1,
+      "translation": "在两种版式中，编辑选了更紧凑的那个，因为它占用空间更少。",
+      "explanation": "明确比较两者，the more compact 代指更紧凑的那个版式。",
+      "rationale": [
+        "more 与 -est 不能叠成一处比较。",
+        "the more compact 省略了已明确的 layout，比较对象有两个。",
+        "compactly 是副词，不能在此充当省略 layout 后留下的形容词。",
+        "most 是最高级形式，不能用 than the other 这样衔接。"
+      ]
+    },
+    {
+      "focus": "介词 to 与 -ing",
+      "stem": "Would you object to ____ the rehearsal by half an hour?",
+      "options": [
+        "our postponing",
+        "us to postpone",
+        "we postpone",
+        "our having postpone"
+      ],
+      "answer": 0,
+      "translation": "你会反对我们把排练推迟半个小时吗？",
+      "explanation": "object to 的 to 是介词，our postponing 标出推迟者是我们。",
+      "rationale": [
+        "our postponing 是正式语体中自然的动名词结构。",
+        "介词 to 后不能用 us to postpone 这套结构。",
+        "we postpone 为有限分句，不能直接接在介词 to 后。",
+        "having 后若用完成式，动词应为过去分词 postponed；本句也没要求表达先完成。"
+      ]
+    },
+    {
+      "focus": "keep up a correspondence",
+      "stem": "After the exchange programme ended, the two students ____ a correspondence for years.",
+      "options": [
+        "kept on",
+        "kept to",
+        "kept up",
+        "kept up with"
+      ],
+      "answer": 2,
+      "translation": "交换项目结束后，两名学生继续通信了好几年。",
+      "explanation": "keep up a correspondence 表维持书信往来。",
+      "rationale": [
+        "keep on 常接 -ing，如 kept on writing；不这样接 correspondence。",
+        "keep to 常接 schedule 或 plan，指按计划或规则做。",
+        "keep up a correspondence 表维持书信往来。",
+        "keep up with 常指跟上别人或跟进消息，不是维持双方的书信往来。"
+      ]
+    }
+  ]
+}
