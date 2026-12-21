@@ -1,0 +1,338 @@
+{
+  "notes": [
+    {
+      "title": "1. Supreme Court",
+      "rule": "美国联邦最高法院的专名用 Supreme。",
+      "example": "The Supreme Court heard the case.",
+      "trap": "superior 表较高一级，常接 to。"
+    },
+    {
+      "title": "2. arrange for",
+      "rule": "arrange for sth 表为某事做安排。",
+      "example": "We arranged for a taxi to collect them.",
+      "trap": "arrange sth 也可以直接表示筹办，for 并非永远必需。"
+    },
+    {
+      "title": "3. focus light on",
+      "rule": "镜头把光线聚焦到表面。",
+      "example": "The lens focuses light on the sensor.",
+      "trap": "concentrate 也可指集中，光学成像优先考虑 focus。"
+    },
+    {
+      "title": "4. in memory of",
+      "rule": "为纪念逝者。",
+      "example": "They planted a tree in memory of their teacher.",
+      "trap": "in line with 与……一致，in the light of 鉴于。"
+    },
+    {
+      "title": "5. diplomatic",
+      "rule": "形容说话办事有分寸，善于处理人际关系。",
+      "example": "She gave a diplomatic reply.",
+      "trap": "diligent 是勤奋的，generous 是慷慨的。"
+    },
+    {
+      "title": "6. deliberate",
+      "rule": "作动词指仔细商议，with 接人，on 接议题。",
+      "example": "We deliberated on the proposal.",
+      "trap": "作形容词可指故意的。duplicate 意为复制。"
+    },
+    {
+      "title": "7. expenditure",
+      "rule": "用于某个领域的支出，常接 on。",
+      "example": "Expenditure on education rose.",
+      "trap": "revenue 收入，savings 积蓄，economics 经济学。"
+    },
+    {
+      "title": "8. embody 与 embed",
+      "rule": "be embodied in 表在某物中得到体现或被收录。",
+      "example": "These principles are embodied in the charter.",
+      "trap": "embed 强调嵌入，entail 表必然涉及。叙述实验写入报告也常用 include。"
+    },
+    {
+      "title": "9. flush with",
+      "rule": "脸因情绪而涨红。",
+      "example": "His face flushed with embarrassment.",
+      "trap": "flash 表闪光，常见 eyes flashed。"
+    },
+    {
+      "title": "10. fellowship",
+      "rule": "聚会中人与人之间的友谊、融洽感。",
+      "example": "A sense of fellowship grew among us.",
+      "trap": "membership 会员资格，scholarship 奖学金或学问，workmanship 工艺。"
+    },
+    {
+      "title": "11. make the most of",
+      "rule": "充分利用时间、资源或机会。",
+      "example": "Make the most of your first year.",
+      "trap": "也可以说 get the most out of。"
+    },
+    {
+      "title": "12. dwell on",
+      "rule": "详述某话题或反复想着某事。",
+      "example": "Do not dwell on past mistakes.",
+      "trap": "dwell in 指居住在某地。"
+    },
+    {
+      "title": "13. generation gap",
+      "rule": "两代人观念差异形成代沟。",
+      "example": "Music helped bridge the generation gap.",
+      "trap": "interval 常指时间间隔。"
+    },
+    {
+      "title": "14. make out",
+      "rule": "看清或听清，常与 can 或 could 连用。",
+      "example": "I could barely make out the sign.",
+      "trap": "see through 识破，see off 送行，make up 编造或组成。"
+    },
+    {
+      "title": "15. a nuisance",
+      "rule": "反复造成麻烦的人或事可称为 a nuisance。",
+      "example": "These flies are a real nuisance.",
+      "trap": "trouble 泛指麻烦时通常不可数。annoyance 也能指烦人的事。"
+    },
+    {
+      "title": "16. 情感 should",
+      "rule": "It is strange that sb should have done 表对已发生的事感到意外。",
+      "example": "It is odd that he should have left so early.",
+      "trap": "此处 should 可译为竟然，不表示义务或责备。"
+    },
+    {
+      "title": "17. otherwise 含蓄条件",
+      "rule": "otherwise 可还原成与事实相反的 if 从句。",
+      "example": "I have a class. Otherwise I would join you.",
+      "trap": "过去反事实用 would have done。正式英式英语中第一人称也可用 should。"
+    },
+    {
+      "title": "18. lest",
+      "rule": "表示以免，后用动词原形或 should 加原形。",
+      "example": "She whispered lest anyone hear her.",
+      "trap": "主语即便是第三人称单数也不加 s。"
+    },
+    {
+      "title": "19. so 前置倒装",
+      "rule": "So + 形容词 + be + 主语 + that 从句。",
+      "example": "So narrow was the path that we walked in single file.",
+      "trap": "such 常搭配名词短语。"
+    },
+    {
+      "title": "20. whatever 让步",
+      "rule": "whatever 引导让步从句可换成 no matter what。",
+      "example": "I will go, whatever the weather is like.",
+      "trap": "不要叠用 no matter 和 whatever。"
+    },
+    {
+      "title": "21. credible 与 creditable",
+      "rule": "credible 是可信的，creditable 是值得称赞的。",
+      "example": "The witness gave a credible account.",
+      "trap": "conceivable 和 imaginable 表可以想象的。"
+    },
+    {
+      "title": "22. compensation for",
+      "rule": "对损失或缺憾的补偿。",
+      "example": "We received compensation for the delay.",
+      "trap": "remedy 补救办法，treatment 治疗，comfort 安慰。"
+    },
+    {
+      "title": "23. the smaller of which",
+      "rule": "两者中较小的那个用 the smaller，of which 指明范围。",
+      "example": "I own two desks, the smaller of which folds up.",
+      "trap": "拆成两句后是 The smaller of the two folds up."
+    },
+    {
+      "title": "24. bring down",
+      "rule": "可表示使政府倒台。",
+      "example": "The scandal brought down the government.",
+      "trap": "set down 写下，put down 镇压，send down 使下降或开除。"
+    },
+    {
+      "title": "25. inaccessible to",
+      "rule": "地点难以进入或物品难以触及。",
+      "example": "The upper shelf is inaccessible to toddlers.",
+      "trap": "unavailable 不可用，unattainable 目标难以实现，impracticable 不可行。"
+    },
+    {
+      "title": "26. disposal of",
+      "rule": "废弃物的处理，动词形式为 dispose of。",
+      "example": "The disposal of batteries requires care.",
+      "trap": "dispersal 散布，disposition 性情或安排，dissolution 解散或溶解。"
+    },
+    {
+      "title": "27. put away",
+      "rule": "用完收好，留待下次使用。",
+      "example": "Put your winter coats away.",
+      "trap": "give away 送人，get rid of 摆脱，do away with 废除。"
+    },
+    {
+      "title": "28. representative of",
+      "rule": "形容词后接 of，表示能体现某种特征。",
+      "example": "Is this sample representative of the population?",
+      "trap": "动词 represent 直接接宾语。"
+    },
+    {
+      "title": "29. carry signals",
+      "rule": "通信媒介传输信号、节目或通话。",
+      "example": "This cable carries both sound and video.",
+      "trap": "extend 是延长，bring 和 take 更强调移动方向。"
+    },
+    {
+      "title": "30. susceptible to",
+      "rule": "容易受到某事影响，to 是介词。",
+      "example": "He is susceptible to flattery.",
+      "trap": "sensible 明智的，contemptible 可鄙的，suspicious of 对……怀疑。"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "in memory of",
+      "stem": "They planted a tree in ____ of their teacher.",
+      "options": [
+        "line",
+        "light",
+        "memory",
+        "touch"
+      ],
+      "answer": 2,
+      "translation": "他们种树纪念老师。",
+      "explanation": "为纪念逝者。 in line with 与……一致，in the light of 鉴于。",
+      "rationale": [
+        "in line with 表一致",
+        "in the light of 需要 the",
+        "in memory of 表纪念",
+        "in touch with 表保持联系"
+      ]
+    },
+    {
+      "focus": "flush with",
+      "stem": "His face ____ with embarrassment.",
+      "options": [
+        "flushed",
+        "flashed",
+        "rushed",
+        "crashed"
+      ],
+      "answer": 0,
+      "translation": "他尴尬得脸红了。",
+      "explanation": "脸因情绪而涨红。 flash 表闪光，常见 eyes flashed。",
+      "rationale": [
+        "脸涨红",
+        "闪光",
+        "冲向",
+        "猛烈碰撞"
+      ]
+    },
+    {
+      "focus": "make the most of",
+      "stem": "Make the most ____ your first year.",
+      "options": [
+        "at",
+        "out",
+        "from",
+        "of"
+      ],
+      "answer": 3,
+      "translation": "充分利用你的第一年。",
+      "explanation": "充分利用时间、资源或机会。 也可以说 get the most out of。",
+      "rationale": [
+        "at 引出地点等",
+        "out 单独不能引出对象",
+        "from 表来源",
+        "make the most of 是固定结构"
+      ]
+    },
+    {
+      "focus": "make out",
+      "stem": "I could barely ____ the sign.",
+      "options": [
+        "see off",
+        "make out",
+        "put away",
+        "give away"
+      ],
+      "answer": 1,
+      "translation": "我几乎看不清那块标牌。",
+      "explanation": "看清或听清，常与 can 或 could 连用。 see through 识破，see off 送行，make up 编造或组成。",
+      "rationale": [
+        "给人送行",
+        "勉强辨认",
+        "收好",
+        "赠送或泄露"
+      ]
+    },
+    {
+      "focus": "lest",
+      "stem": "She whispered lest anyone ____ her.",
+      "options": [
+        "hears",
+        "heard",
+        "hear",
+        "has heard"
+      ],
+      "answer": 2,
+      "translation": "她压低声音，以免有人听见。",
+      "explanation": "表示以免，后用动词原形或 should 加原形。 主语即便是第三人称单数也不加 s。",
+      "rationale": [
+        "虚拟式不加 s",
+        "不按主句过去时变化",
+        "lest 后可直接接原形",
+        "现在完成时不合预防语义"
+      ]
+    },
+    {
+      "focus": "so 前置倒装",
+      "stem": "____ narrow was the path that we walked in single file.",
+      "options": [
+        "So",
+        "Such",
+        "Very",
+        "Too"
+      ],
+      "answer": 0,
+      "translation": "小路如此狭窄，我们只得排成一列走。",
+      "explanation": "So + 形容词 + be + 主语 + that 从句。 such 常搭配名词短语。",
+      "rationale": [
+        "so 加形容词前置引起倒装",
+        "such 通常修饰名词短语",
+        "very 不引出该结果句",
+        "too 通常配不定式"
+      ]
+    },
+    {
+      "focus": "the smaller of which",
+      "stem": "I own two desks, ____ folds up.",
+      "options": [
+        "smaller of which",
+        "the smaller of which",
+        "the smaller of them",
+        "which the smaller"
+      ],
+      "answer": 1,
+      "translation": "我有两张书桌，较小的那张能折起来。",
+      "explanation": "两者中较小的那个用 the smaller，of which 指明范围。 拆成两句后是 The smaller of the two folds up.",
+      "rationale": [
+        "特指两者中较小者缺 the",
+        "范围由 of which 引出",
+        "独立句之间不能只用逗号",
+        "缺少表示范围的 of"
+      ]
+    },
+    {
+      "focus": "susceptible to",
+      "stem": "He is ____ to flattery.",
+      "options": [
+        "suspicious",
+        "contemptible",
+        "suspecting",
+        "susceptible"
+      ],
+      "answer": 3,
+      "translation": "他很容易被奉承话打动。",
+      "explanation": "容易受到某事影响，to 是介词。 sensible 明智的，contemptible 可鄙的，suspicious of 对……怀疑。",
+      "rationale": [
+        "怀疑某事通常接 of",
+        "表示可鄙的",
+        "怀疑的动作不合句意",
+        "接 to 表易受影响"
+      ]
+    }
+  ]
+}

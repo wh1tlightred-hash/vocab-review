@@ -13,7 +13,7 @@ const book = revised.index;
 const supplemental = revised.pack;
 const knowledge = window.TEM4_KNOWLEDGE || [];
 const transfer = window.TEM4_TRANSFER || {sets:[],questions:[]};
-const transferLabel = transfer.sets.length > 1 ? `Test 1–${transfer.sets.length}` : (transfer.sets[0]?.name || '分套复盘');
+const transferLabel = transfer.sets.length > 1 ? `${transfer.sets.length} 套` : (transfer.sets[0]?.name || '分套复盘');
 const standardIds = new Set(pack.topics.map(t=>t.id));
 const supplementalIds = new Set(supplemental.questions.map(q=>q.id));
 const panels = {home:'首页',words:'词库',train:'训练',wrong:'错题',me:'我的'};
@@ -330,7 +330,7 @@ function transferReview(){
     <div class="knowledge-nav">${link('home','回到首页')}<div>${link('train/transfer','全部巩固练习')}${link('knowledge','语法知识库')}</div></div>
     <section class="card knowledge-intro">
       <h2>把讲过的题，变成会做的新题</h2>
-      <p>按插班生英语 ${esc(transferLabel)} 整理：先看用法和干扰项，再做换过语境的题。这里是原创复习材料，不是原卷或答案表。</p>
+      <p>按插班生英语与专四模拟题共 ${esc(transferLabel)} 整理：先看用法和干扰项，再做换过语境的题。这里是原创复习材料，不是原卷或答案表。</p>
       <label for="transfer-query">搜索考点或英文结构</label>
       <input id="transfer-query" type="search" placeholder="例如 consider、charge、虚拟语气" value="${esc(transferQuery)}">
       <div class="transfer-tabs" role="group" aria-label="选择复盘套题">${[['','全部'],...transfer.sets.map(r=>[r.id,r.name])].map(([id,label])=>

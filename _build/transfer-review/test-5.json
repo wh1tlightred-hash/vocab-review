@@ -1,0 +1,338 @@
+{
+  "notes": [
+    {
+      "title": "1. rigid rule",
+      "rule": "rigid 指规矩严格、没有通融余地。",
+      "example": "The lab has a rigid rule against eating.",
+      "trap": "rough rule 是粗略准则。universal 强调适用于所有人。"
+    },
+    {
+      "title": "2. in storage",
+      "rule": "put sth in storage 表把暂时不用的物品寄存起来。",
+      "example": "Our piano is in storage.",
+      "trap": "stocking 是长袜，也可以指备货过程。"
+    },
+    {
+      "title": "3. without exception",
+      "rule": "表示无一例外，常与 all 或 everyone 连用。",
+      "example": "All applicants must sign without exception.",
+      "trap": "exclusion 是排除，modification 是修改。"
+    },
+    {
+      "title": "4. had it not been for",
+      "rule": "过去反事实条件句省略 if，把 had 提到主语前。",
+      "example": "Had it not been for the fog, we would have landed.",
+      "trap": "还原为 if it had not been for。主句用 would have done。"
+    },
+    {
+      "title": "5. by doing",
+      "rule": "用 by 加动名词回答如何做到。",
+      "example": "By comparing samples, we found the error.",
+      "trap": "to do 表目的，注意手段和目标的方向。"
+    },
+    {
+      "title": "6. groan",
+      "rule": "受伤或疼痛时低声呻吟。",
+      "example": "The patient groaned in pain.",
+      "trap": "glare 怒视，grab 抓住，gamble 赌博。"
+    },
+    {
+      "title": "7. grief 与 grieve",
+      "rule": "grief 是悲痛，grieve 是动词。",
+      "example": "She was overcome with grief.",
+      "trap": "anxiety 常指对未发生的事感到焦虑。"
+    },
+    {
+      "title": "8. gracious 与 graceful",
+      "rule": "gracious 形容待人亲切有礼。",
+      "example": "Our gracious host offered us tea.",
+      "trap": "graceful 动作优雅，grateful 感激，gratitude 是名词。"
+    },
+    {
+      "title": "9. haunt 的名词义",
+      "rule": "a favourite haunt of 表经常出没的地方。",
+      "example": "The pond is a favourite haunt of herons.",
+      "trap": "dweller 是居住者。haunt 作动词还可指萦绕心头。"
+    },
+    {
+      "title": "10. heighten confidence",
+      "rule": "heighten 指提高程度，常修饰情感和意识。",
+      "example": "The win heightened their confidence.",
+      "trap": "hasten 加快进程，produce 强调产生。"
+    },
+    {
+      "title": "11. omit",
+      "rule": "遗漏文字或内容用 omit。",
+      "example": "Do not omit the final paragraph.",
+      "trap": "withdraw 撤回，leak 泄露。"
+    },
+    {
+      "title": "12. efficient 与 effective",
+      "rule": "efficient 侧重办事利落，effective 侧重取得预期效果。",
+      "example": "An efficient clerk processed all the forms in an hour.",
+      "trap": "adequate 仅表示够用。effective 也可形容人。"
+    },
+    {
+      "title": "13. tired of",
+      "rule": "be tired of 表厌烦。",
+      "example": "I am tired of waiting.",
+      "trap": "tired from 表因做某事而疲惫。"
+    },
+    {
+      "title": "14. in association with",
+      "rule": "表示与某人或机构合作。",
+      "example": "We ran the survey in association with a museum.",
+      "trap": "in touch with 保持联系，in tune with 协调一致。"
+    },
+    {
+      "title": "15. provided that",
+      "rule": "表示只要，后接完整条件，that 可省。",
+      "example": "You may stay provided you keep quiet.",
+      "trap": "unless 自带否定意义，留意从句是否已有 not。"
+    },
+    {
+      "title": "16. 同位语与谓语",
+      "rule": "去掉逗号间的名词短语，再看主句是否有谓语。",
+      "example": "Kyoto, a city in Japan, is famous for its temples.",
+      "trap": "which is 只能充当从句的主谓部分。"
+    },
+    {
+      "title": "17. not so much A as B",
+      "rule": "与其说是 A，不如说是 B，重心在后。",
+      "example": "It was not so much luck as patience.",
+      "trap": "more A than B 的重心在前。"
+    },
+    {
+      "title": "18. 将来完成时的被动",
+      "rule": "到未来某时已经被完成，用 will have been done。",
+      "example": "By Friday the bridge will have been repaired.",
+      "trap": "will be repaired 仅说明未来会修。"
+    },
+    {
+      "title": "19. make up 与占比",
+      "rule": "部分作主语，make up 后接占比或整体。",
+      "example": "Volunteers make up half the team.",
+      "trap": "stand for 代表某种含义，conform to 符合。"
+    },
+    {
+      "title": "20. in common with",
+      "rule": "表示与某人一样，后面说共同点。",
+      "example": "In common with his sister, he loves jazz.",
+      "trap": "in conjunction with 强调联合行动。"
+    },
+    {
+      "title": "21. draw money",
+      "rule": "draw 或 withdraw money from an account 表取钱。",
+      "example": "I drew some cash from the bank.",
+      "trap": "gain 指获得，不强调从账户取出。"
+    },
+    {
+      "title": "22. put up with",
+      "rule": "忍受令人不快的事。",
+      "example": "I cannot put up with the noise.",
+      "trap": "put out 扑灭，put down 放下，put forward 提出。"
+    },
+    {
+      "title": "23. insurance against",
+      "rule": "against 引出防范的风险。",
+      "example": "Backups are insurance against data loss.",
+      "trap": "for 可引出保障对象或用途。"
+    },
+    {
+      "title": "24. 时间作主语的 witness",
+      "rule": "某一时期见证变化时用主动语态，结束的历史时期用一般过去时。",
+      "example": "The 1990s witnessed rapid growth.",
+      "trap": "witness 后直接接变化或事件。"
+    },
+    {
+      "title": "25. by which time",
+      "rule": "到那时为止，which time 回指前文时间。",
+      "example": "We arrived at six, by which time the shop had closed.",
+      "trap": "at 指时点，by 突出截止前已经完成。"
+    },
+    {
+      "title": "26. following",
+      "rule": "作介词相当于 after，后接先发生的事情。",
+      "example": "Following a short break, the talks resumed.",
+      "trap": "若用 followed by，by 后引出后发生的事。"
+    },
+    {
+      "title": "27. deliver",
+      "rule": "递送报纸、信件、包裹。",
+      "example": "Milk is delivered every morning.",
+      "trap": "derive from 源于，discharge 排出或准许出院。"
+    },
+    {
+      "title": "28. career",
+      "rule": "职业生涯强调长期发展轨迹。",
+      "example": "She began her career as a dancer.",
+      "trap": "occupation 职业类别，employment 就业，profession 常指专业性职业。"
+    },
+    {
+      "title": "29. essentially",
+      "rule": "在说明主要用途时可译为主要地，允许例外。",
+      "example": "This is essentially a textbook, though it includes games.",
+      "trap": "completely 排除例外，necessarily 表必然。"
+    },
+    {
+      "title": "30. deeply appreciated",
+      "rule": "appreciate 直接接感激或欣赏的对象。",
+      "example": "Your help is deeply appreciated.",
+      "trap": "appeal to sb 吸引某人，approve of 表赞同。"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "had it not been for",
+      "stem": "____ it not been for the fog, we would have landed.",
+      "options": [
+        "Has",
+        "Did",
+        "Had",
+        "Were"
+      ],
+      "answer": 2,
+      "translation": "若非大雾，我们早就着陆了。",
+      "explanation": "过去反事实条件句省略 if，把 had 提到主语前。 还原为 if it had not been for。主句用 would have done。",
+      "rationale": [
+        "现在完成时不合过去假设",
+        "后面应接动词原形",
+        "过去完成时倒装",
+        "不能直接接 been"
+      ]
+    },
+    {
+      "focus": "by doing",
+      "stem": "____ samples, we found the error.",
+      "options": [
+        "By comparing",
+        "To comparing",
+        "Compare",
+        "Compared"
+      ],
+      "answer": 0,
+      "translation": "通过比较样本，我们发现了错误。",
+      "explanation": "用 by 加动名词回答如何做到。 to do 表目的，注意手段和目标的方向。",
+      "rationale": [
+        "by 加动名词表手段",
+        "目的不定式接原形",
+        "祈使句与主句缺连接",
+        "样本是比较的对象，需主动结构"
+      ]
+    },
+    {
+      "focus": "gracious 与 graceful",
+      "stem": "Our ____ host offered us tea.",
+      "options": [
+        "gratefully",
+        "gratitude",
+        "gracefully",
+        "gracious"
+      ],
+      "answer": 3,
+      "translation": "热情好客的主人请我们喝茶。",
+      "explanation": "gracious 形容待人亲切有礼。 graceful 动作优雅，grateful 感激，gratitude 是名词。",
+      "rationale": [
+        "副词不能直接修饰 host",
+        "感激之情不合语义",
+        "副词表示动作优雅",
+        "形容主人亲切有礼"
+      ]
+    },
+    {
+      "focus": "haunt 的名词义",
+      "stem": "The pond is a favourite ____ of herons.",
+      "options": [
+        "tenant",
+        "haunt",
+        "resident",
+        "occupant"
+      ],
+      "answer": 1,
+      "translation": "这池塘是鹭鸟常来的地方。",
+      "explanation": "a favourite haunt of 表经常出没的地方。 dweller 是居住者。haunt 作动词还可指萦绕心头。",
+      "rationale": [
+        "租户指人",
+        "指常去的地点",
+        "居民是居住者",
+        "占用者并非地点"
+      ]
+    },
+    {
+      "focus": "not so much A as B",
+      "stem": "It was not so much luck ____ patience.",
+      "options": [
+        "than",
+        "that",
+        "as",
+        "like"
+      ],
+      "answer": 2,
+      "translation": "与其说靠运气，不如说靠耐心。",
+      "explanation": "与其说是 A，不如说是 B，重心在后。 more A than B 的重心在前。",
+      "rationale": [
+        "more 才配 than",
+        "这里没有结果从句",
+        "not so much 与 as 配对",
+        "like 表相似"
+      ]
+    },
+    {
+      "focus": "将来完成时的被动",
+      "stem": "By Friday the bridge ____.",
+      "options": [
+        "will have repaired",
+        "will have been repaired",
+        "will repairing",
+        "has repairing"
+      ],
+      "answer": 1,
+      "translation": "到周五这座桥就已经修好了。",
+      "explanation": "到未来某时已经被完成，用 will have been done。 will be repaired 仅说明未来会修。",
+      "rationale": [
+        "桥不能主动维修",
+        "未来截止点前完成且桥承受动作",
+        "will 后缺 be",
+        "完成时需过去分词"
+      ]
+    },
+    {
+      "focus": "make up 与占比",
+      "stem": "Volunteers ____ half the team.",
+      "options": [
+        "make up",
+        "stand for",
+        "conform to",
+        "build on"
+      ],
+      "answer": 0,
+      "translation": "志愿者占团队人数的一半。",
+      "explanation": "部分作主语，make up 后接占比或整体。 stand for 代表某种含义，conform to 符合。",
+      "rationale": [
+        "表示组成或占比",
+        "象征或支持",
+        "符合规范",
+        "在原有基础上发展"
+      ]
+    },
+    {
+      "focus": "by which time",
+      "stem": "We arrived at six, ____ which time the shop had closed.",
+      "options": [
+        "during",
+        "for",
+        "until",
+        "by"
+      ],
+      "answer": 3,
+      "translation": "我们六点到了，那时商店已经关门了。",
+      "explanation": "到那时为止，which time 回指前文时间。 at 指时点，by 突出截止前已经完成。",
+      "rationale": [
+        "强调一段时间内",
+        "表示持续时长",
+        "表示持续到某时",
+        "强调截至当时已经完成"
+      ]
+    }
+  ]
+}

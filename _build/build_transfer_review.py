@@ -12,6 +12,9 @@ META = [
     ("固定搭配和从句结构", ["subjunctive", "nominal-clauses", "nonfinite"]),
     ("非谓语、易混词和时间参照", ["nonfinite", "pronouns", "subjunctive"]),
     ("固定搭配、完成式与主谓一致", ["nonfinite", "nominal-clauses", "comparison", "inversion"]),
+    ("搭配、时间关系与职业词汇", ["subjunctive", "nonfinite", "comparison"]),
+    ("熟词僻义、倒装与虚拟语气", ["subjunctive", "inversion", "comparison"]),
+    ("虚拟语气、从句与词汇搭配", ["subjunctive", "determiners", "pronouns"]),
 ]
 def text(x):
     return isinstance(x, str) and x.strip()
@@ -25,8 +28,8 @@ def main():
     for n, (summary, related) in enumerate(META, 1):
         x = json.loads((SRC / f"test-{n}.json").read_text(encoding="utf-8"))
         id = f"test-{n}"
-        name = f"Test {n}"
-        assert 6 <= len(x["notes"]) <= 16 and 6 <= len(x["questions"]) <= 16, id
+        name = x.get("name", f"Test {n}")
+        assert 6 <= len(x["notes"]) <= 30 and 6 <= len(x["questions"]) <= 20, id
         notes = []
         titles = set()
         for y in x["notes"]:

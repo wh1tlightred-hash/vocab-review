@@ -1,0 +1,507 @@
+{
+  "name": "标准模拟 · 124–125 页",
+  "notes": [
+    {
+      "title": "1. 将来假设 were to",
+      "rule": "对未来作较为遥远的假设，if 从句用 were to do，主句用 would do。",
+      "example": "If the rent were to rise, I would move.",
+      "trap": "had done 通常指过去反事实。"
+    },
+    {
+      "title": "2. 双重所有格",
+      "rule": "that report of Allen’s 既指明是哪一份，又说明所属。",
+      "example": "That idea of yours worked well.",
+      "trap": "a friend of mine 也成立。单凭已被接受发表无法严格排除 a，教材取特指读法。"
+    },
+    {
+      "title": "3. 过去虚拟与被动",
+      "rule": "条件为过去未发生的被动动作，用 had been done。",
+      "example": "If the gate had not been locked, we would have entered.",
+      "trap": "先用 would have done 定位过去，再看主语是否承受动作。"
+    },
+    {
+      "title": "4. It is high time",
+      "rule": "表示早该做某事，从句用过去式或 should 加原形。",
+      "example": "It is high time we left.",
+      "trap": "过去式表达语气，动作指现在。should 结构一般保留 should。"
+    },
+    {
+      "title": "5. where 还是 that",
+      "rule": "表示在我们工作过的工厂，用 where 修饰 factory。",
+      "example": "It was at the school where we met that I found it.",
+      "trap": "若强调工作地点，It was in the factory that we worked 也成立，需看问句问的是哪件事。"
+    },
+    {
+      "title": "6. 名词前修饰语顺序",
+      "rule": "先给评价，再限定课程层级，最后用学科限定名词。",
+      "example": "This is a classic introductory physics problem.",
+      "trap": "先看 introductory physics 构成入门物理这一整体。"
+    },
+    {
+      "title": "7. cannot but",
+      "rule": "不得不做某事用 cannot but do。",
+      "example": "I cannot but admire her courage.",
+      "trap": "cannot help doing 与 cannot help but do 都常见。"
+    },
+    {
+      "title": "8. 进行时的感情色彩",
+      "rule": "be constantly doing 可表达对反复行为的态度。",
+      "example": "He is always interrupting me!",
+      "trap": "抱怨来自语境。She is always helping others 也能表达赞赏。"
+    },
+    {
+      "title": "9. 强调性反身代词",
+      "rule": "删去反身代词仍保留原有句子主干和基本意义，常为强调。",
+      "example": "The dean herself replied.",
+      "trap": "introduce oneself 中反身代词作宾语。"
+    },
+    {
+      "title": "10. 关系从句与条件",
+      "rule": "旧式谚语中 that 从句限定人群，可转述为即使有人说好话，也未必是朋友。",
+      "example": "Not everyone who praises you is a friend.",
+      "trap": "all ... not 在此为部分否定。按题意可读出条件意味，语法形式仍是定语从句。"
+    },
+    {
+      "title": "11. worth 与 worthy",
+      "rule": "be worth doing 与 be worthy of being done 都可表值得做。",
+      "example": "The idea is worth testing.",
+      "trap": "worth 后也可接名词，如 worth the effort。worthy of grief 偏指值得哀悼，不能仅凭 grief 排除 worth。"
+    },
+    {
+      "title": "12. aftermath",
+      "rule": "灾难或冲突后的局面及余波。",
+      "example": "In the aftermath of the flood, roads remained closed.",
+      "trap": "outcome 侧重最终结果，consequence 强调因果，result 较中性。"
+    },
+    {
+      "title": "13. temporary",
+      "rule": "暂时存在，与 permanent 相对。",
+      "example": "The closure is temporary.",
+      "trap": "contemporary 当代的，spontaneous 自发的，makeshift 临时凑合的。"
+    },
+    {
+      "title": "14. enormously popular",
+      "rule": "enormously 表程度极高，常修饰 popular。",
+      "example": "The podcast became enormously popular.",
+      "trap": "critically 常见于 critically important。greatly 常见于 greatly admired。"
+    },
+    {
+      "title": "15. testimony",
+      "rule": "证人作出的证言。",
+      "example": "The jury heard her testimony.",
+      "trap": "trial 审判，verdict 裁决，justice 正义。"
+    },
+    {
+      "title": "16. predecessor 与 precedent",
+      "rule": "predecessor 是前任或前身，precedent 是可供参照的先例。",
+      "example": "The sequel is shorter than its predecessor.",
+      "trap": "premise 前提，preference 偏好。"
+    },
+    {
+      "title": "17. erupt",
+      "rule": "火山爆发可直接用 erupt，无需宾语。",
+      "example": "The volcano erupted at dawn.",
+      "trap": "spew ash 和 eject lava 强调喷出物。ignite 点燃。"
+    },
+    {
+      "title": "18. yell for help",
+      "rule": "大声呼救用 yell for help。",
+      "example": "She yelled for help from the window.",
+      "trap": "yank 猛拉，yelp 短促尖叫，yield 屈服或产出。"
+    },
+    {
+      "title": "19. prevalent 与 prevailing",
+      "rule": "prevalent in 强调某地普遍存在。",
+      "example": "This belief is prevalent in the region.",
+      "trap": "prevailing 强调占主导，如 prevailing winds。popular 强调受欢迎。"
+    },
+    {
+      "title": "20. availability",
+      "rule": "资源能否获得以及供应是否充足。",
+      "example": "The availability of water limits growth.",
+      "trap": "suitability 适用性，convenience 便利，benefit 益处。"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "将来假设 were to",
+      "stem": "If the rent ____ next month, I would move.",
+      "options": [
+        "had risen",
+        "were to rise",
+        "will have risen",
+        "has risen"
+      ],
+      "answer": 1,
+      "translation": "如果房租将来上涨，我就搬家。",
+      "explanation": "对未来作较为遥远的假设，if 从句用 were to do，主句用 would do。 had done 通常指过去反事实。",
+      "rationale": [
+        "通常表示过去反事实",
+        "假设将来发生的事",
+        "将来完成时不合此假设",
+        "现在完成时强调已经发生"
+      ]
+    },
+    {
+      "focus": "双重所有格",
+      "stem": "That idea of ____ worked well.",
+      "options": [
+        "you",
+        "your",
+        "yourself",
+        "yours"
+      ],
+      "answer": 3,
+      "translation": "你的那个主意很管用。",
+      "explanation": "that report of Allen’s 既指明是哪一份，又说明所属。 a friend of mine 也成立。单凭已被接受发表无法严格排除 a，教材取特指读法。",
+      "rationale": [
+        "人称代词不表示所属",
+        "后面还需名词",
+        "反身代词不表示所属",
+        "名词性物主代词表示所属"
+      ]
+    },
+    {
+      "focus": "过去虚拟与被动",
+      "stem": "If the gate ____ by the guard, we would have entered.",
+      "options": [
+        "had not been locked",
+        "had not locked",
+        "has not locked",
+        "would not lock"
+      ],
+      "answer": 0,
+      "translation": "如果当时大门没被锁上，我们就进去了。",
+      "explanation": "条件为过去未发生的被动动作，用 had been done。 先用 would have done 定位过去，再看主语是否承受动作。",
+      "rationale": [
+        "过去完成时被动",
+        "缺被动标记，不能表达被人锁上",
+        "现在完成时不合过去反事实",
+        "would 不用于这里的条件从句"
+      ]
+    },
+    {
+      "focus": "It is high time",
+      "stem": "It is high time we ____.",
+      "options": [
+        "leave",
+        "will leave",
+        "left",
+        "have left"
+      ],
+      "answer": 2,
+      "translation": "我们早该走了。",
+      "explanation": "表示早该做某事，从句用过去式或 should 加原形。 过去式表达语气，动作指现在。should 结构一般保留 should。",
+      "rationale": [
+        "按常规考法用过去式",
+        "不直接用将来时",
+        "用过去式催促现在行动",
+        "完成时强调已离开"
+      ]
+    },
+    {
+      "focus": "where 还是 that",
+      "stem": "It was at the school ____ we met that I found it.",
+      "options": [
+        "what",
+        "where",
+        "which",
+        "there"
+      ],
+      "answer": 1,
+      "translation": "我是在我们相识的那所学校找到它的。",
+      "explanation": "表示在我们工作过的工厂，用 where 修饰 factory。 若强调工作地点，It was in the factory that we worked 也成立，需看问句问的是哪件事。",
+      "rationale": [
+        "已有先行词不用 what",
+        "表示相识的地点",
+        "此处需要地点状语，单用 which 不够",
+        "there 不能连接定语从句"
+      ]
+    },
+    {
+      "focus": "名词前修饰语顺序",
+      "stem": "This is ____ problem.",
+      "options": [
+        "a classic introductory physics",
+        "an introductory physics classic",
+        "a physics classic introductory",
+        "a classic physics introductory"
+      ],
+      "answer": 0,
+      "translation": "这是一道经典的入门物理题。",
+      "explanation": "先给评价，再限定课程层级，最后用学科限定名词。 先看 introductory physics 构成入门物理这一整体。",
+      "rationale": [
+        "评价在前，学科贴近 problem",
+        "classic 不宜插在学科和题目之间",
+        "学科被过早拆离",
+        "拆散 introductory physics"
+      ]
+    },
+    {
+      "focus": "cannot but",
+      "stem": "I cannot but ____ her courage.",
+      "options": [
+        "admiring",
+        "to admire",
+        "admired",
+        "admire"
+      ],
+      "answer": 3,
+      "translation": "我不得不佩服她的勇气。",
+      "explanation": "不得不做某事用 cannot but do。 cannot help doing 与 cannot help but do 都常见。",
+      "rationale": [
+        "cannot help 后可用此形式",
+        "此结构不带 to",
+        "不能使用过去式",
+        "but 后接动词原形"
+      ]
+    },
+    {
+      "focus": "进行时的感情色彩",
+      "stem": "He is always ____ me!",
+      "options": [
+        "interrupt",
+        "interrupts",
+        "interrupting",
+        "interrupted"
+      ],
+      "answer": 2,
+      "translation": "他老是打断我！",
+      "explanation": "be constantly doing 可表达对反复行为的态度。 抱怨来自语境。She is always helping others 也能表达赞赏。",
+      "rationale": [
+        "is 后不能直接接原形",
+        "不能叠加两个限定动词",
+        "进行时配 always 表抱怨",
+        "被动形式不应再带 me"
+      ]
+    },
+    {
+      "focus": "强调性反身代词",
+      "stem": "The dean ____ replied.",
+      "options": [
+        "her",
+        "herself",
+        "hers",
+        "she"
+      ],
+      "answer": 1,
+      "translation": "院长亲自回了信。",
+      "explanation": "删去反身代词仍保留原有句子主干和基本意义，常为强调。 introduce oneself 中反身代词作宾语。",
+      "rationale": [
+        "宾格无法在这里强调主语",
+        "强调院长本人",
+        "名词性物主代词不表强调",
+        "不需要重复主语"
+      ]
+    },
+    {
+      "focus": "关系从句与条件",
+      "stem": "Not everyone ____ praises you is a friend.",
+      "options": [
+        "who",
+        "what",
+        "whose",
+        "whom"
+      ],
+      "answer": 0,
+      "translation": "并非每个夸你的人都是朋友。",
+      "explanation": "旧式谚语中 that 从句限定人群，可转述为即使有人说好话，也未必是朋友。 all ... not 在此为部分否定。按题意可读出条件意味，语法形式仍是定语从句。",
+      "rationale": [
+        "关系词作 praises 的主语",
+        "what 不接已有先行词",
+        "whose 后需名词",
+        "whom 作宾语"
+      ]
+    },
+    {
+      "focus": "worth 与 worthy",
+      "stem": "The idea is worth ____.",
+      "options": [
+        "to test",
+        "of testing",
+        "test",
+        "testing"
+      ],
+      "answer": 3,
+      "translation": "这个想法值得一试。",
+      "explanation": "be worth doing 与 be worthy of being done 都可表值得做。 worth 后也可接名词，如 worth the effort。worthy of grief 偏指值得哀悼，不能仅凭 grief 排除 worth。",
+      "rationale": [
+        "worth 不直接接不定式",
+        "应换为 worthy of",
+        "此处需动名词",
+        "主动形式表达被测试"
+      ]
+    },
+    {
+      "focus": "aftermath",
+      "stem": "In the ____ of the flood, roads remained closed.",
+      "options": [
+        "forecast",
+        "premise",
+        "aftermath",
+        "prevention"
+      ],
+      "answer": 2,
+      "translation": "洪灾过后，道路仍然封闭。",
+      "explanation": "灾难或冲突后的局面及余波。 outcome 侧重最终结果，consequence 强调因果，result 较中性。",
+      "rationale": [
+        "预报在灾害前",
+        "前提无法表示时期",
+        "指灾后余波",
+        "预防在灾前"
+      ]
+    },
+    {
+      "focus": "temporary",
+      "stem": "The closure is ____: the road will reopen in an hour.",
+      "options": [
+        "temporary",
+        "contemporary",
+        "spontaneous",
+        "makeshift"
+      ],
+      "answer": 0,
+      "translation": "这次关闭只是暂时的。",
+      "explanation": "暂时存在，与 permanent 相对。 contemporary 当代的，spontaneous 自发的，makeshift 临时凑合的。",
+      "rationale": [
+        "持续时间有限",
+        "当代的",
+        "自发的",
+        "临时拼凑的，通常描述替代用品"
+      ]
+    },
+    {
+      "focus": "enormously popular",
+      "stem": "The podcast became ____ popular.",
+      "options": [
+        "hard",
+        "enormously",
+        "sharply",
+        "closely"
+      ],
+      "answer": 1,
+      "translation": "这个播客大受欢迎。",
+      "explanation": "enormously 表程度极高，常修饰 popular。 critically 常见于 critically important。greatly 常见于 greatly admired。",
+      "rationale": [
+        "努力地",
+        "表示非常，搭配自然",
+        "常修饰变化幅度",
+        "表示紧密地"
+      ]
+    },
+    {
+      "focus": "testimony",
+      "stem": "The jury heard her eyewitness ____ about the crash.",
+      "options": [
+        "verdict",
+        "justice",
+        "trial",
+        "testimony"
+      ],
+      "answer": 3,
+      "translation": "陪审团听取了她的证词。",
+      "explanation": "证人作出的证言。 trial 审判，verdict 裁决，justice 正义。",
+      "rationale": [
+        "陪审团作出裁决",
+        "正义不是证人所述内容",
+        "审判是整个过程",
+        "证人在庭上的陈述"
+      ]
+    },
+    {
+      "focus": "predecessor 与 precedent",
+      "stem": "The sequel is shorter than its ____.",
+      "options": [
+        "premise",
+        "preference",
+        "predecessor",
+        "precedence"
+      ],
+      "answer": 2,
+      "translation": "续集比上一部短。",
+      "explanation": "predecessor 是前任或前身，precedent 是可供参照的先例。 premise 前提，preference 偏好。",
+      "rationale": [
+        "前提",
+        "偏好",
+        "系列中较早的作品",
+        "优先地位"
+      ]
+    },
+    {
+      "focus": "erupt",
+      "stem": "The volcano ____ at dawn.",
+      "options": [
+        "erupted",
+        "ejected",
+        "evacuated",
+        "ignited"
+      ],
+      "answer": 0,
+      "translation": "火山在黎明时喷发。",
+      "explanation": "火山爆发可直接用 erupt，无需宾语。 spew ash 和 eject lava 强调喷出物。ignite 点燃。",
+      "rationale": [
+        "火山自身爆发",
+        "喷出物未说明",
+        "疏散通常针对人群",
+        "点火不等于火山爆发"
+      ]
+    },
+    {
+      "focus": "yell for help",
+      "stem": "She leaned out of the window and ____ for help at the top of her voice.",
+      "options": [
+        "yielded",
+        "yelled",
+        "yanked",
+        "yearned"
+      ],
+      "answer": 1,
+      "translation": "她从窗口大声呼救。",
+      "explanation": "大声呼救用 yell for help。 yank 猛拉，yelp 短促尖叫，yield 屈服或产出。",
+      "rationale": [
+        "让步",
+        "大喊求救",
+        "猛拉",
+        "渴望，不能表达喊声"
+      ]
+    },
+    {
+      "focus": "prevalent 与 prevailing",
+      "stem": "This belief is ____ in the region: nine out of ten residents share it.",
+      "options": [
+        "persuasive",
+        "temporary",
+        "edible",
+        "prevalent"
+      ],
+      "answer": 3,
+      "translation": "这种看法在当地很普遍。",
+      "explanation": "prevalent in 强调某地普遍存在。 prevailing 强调占主导，如 prevailing winds。popular 强调受欢迎。",
+      "rationale": [
+        "有说服力不表分布",
+        "短暂不表普及程度",
+        "可食用的",
+        "在某地广泛存在"
+      ]
+    },
+    {
+      "focus": "availability",
+      "stem": "During the drought, the limited ____ of clean water slowed crop growth.",
+      "options": [
+        "convenience",
+        "suitability",
+        "availability",
+        "benefit"
+      ],
+      "answer": 2,
+      "translation": "水的供应量限制了生长。",
+      "explanation": "资源能否获得以及供应是否充足。 suitability 适用性，convenience 便利，benefit 益处。",
+      "rationale": [
+        "便利程度",
+        "适用程度",
+        "能获得的水量",
+        "好处"
+      ]
+    }
+  ]
+}
