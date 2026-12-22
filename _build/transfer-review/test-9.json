@@ -1,0 +1,237 @@
+{
+  "name": "Test 8",
+  "notes": [
+    {
+      "title": "scope 与 space",
+      "rule": "scope for 表示可以施展的余地。",
+      "example": "The rules leave little scope for creative interpretation.",
+      "trap": "space 也可表示抽象空间，如 space to grow。另记 give full scope to 才能。"
+    },
+    {
+      "title": "out of place",
+      "rule": "人与场合不协调用 feel out of place。",
+      "example": "In muddy boots at a formal reception, I felt out of place.",
+      "trap": "out of the question 表示完全不可能。"
+    },
+    {
+      "title": "pour 的引申义",
+      "rule": "把人群比作水流，大量涌入用 pour into。",
+      "example": "When the gates opened, fans poured into the stadium like a river.",
+      "trap": "投诉纷至沓来也可说 Complaints poured in."
+    },
+    {
+      "title": "on 表示一……就",
+      "rule": "Upon doing 相当于 as soon as 引导的时间从句。",
+      "example": "Upon receiving the alert, the pilot immediately changed course.",
+      "trap": "on my return 表示一回来。with 常引出伴随背景。"
+    },
+    {
+      "title": "传达观点",
+      "rule": "get a point across to sb 强调听者理解。",
+      "example": "A diagram helped me get the main point across to the class.",
+      "trap": "get a message over 也能表示传达。两者同时出现时，不能仅凭 over 判错。"
+    },
+    {
+      "title": "替代关系",
+      "rule": "代替某物用 take its place。",
+      "example": "When the oak table broke, a folding desk took its place.",
+      "trap": "take place 表发生。take on a role 表承担角色。"
+    },
+    {
+      "title": "occasion 与 situation",
+      "rule": "on rare occasions 表示极少数时候。",
+      "example": "She visits only on rare occasions, usually for a wedding.",
+      "trap": "occasions when 和 situations where 很常见。强调时间时 situations when 也可以成立。"
+    },
+    {
+      "title": "独立主格",
+      "rule": "each 可独立作 carrying 或 wearing 的逻辑主语。",
+      "example": "The twins entered the lab, each wearing a badge.",
+      "trap": "every 后须接单数名词。each of the twins 则可以独立作主语。"
+    },
+    {
+      "title": "only 与倒装",
+      "rule": "only 修饰句首状语时，主句助动词提前。",
+      "example": "Only after the bell rang did we leave.",
+      "trap": "Only Kim left 中 only 修饰主语，正常语序。"
+    },
+    {
+      "title": "many a",
+      "rule": "many a 加单数名词，谓语用单数。",
+      "example": "Many a visitor has missed the turn.",
+      "trap": "many visitors 后接 have。"
+    },
+    {
+      "title": "if only 与 only if",
+      "rule": "If only 表愿望，only if 引出必要条件。",
+      "example": "If only I knew the code!",
+      "trap": "Only if you register can you vote. 主句倒装。"
+    },
+    {
+      "title": "exceedingly 与 excessively",
+      "rule": "前者强调程度极高，后者强调超过合理限度。",
+      "example": "The path was exceedingly narrow.",
+      "trap": "extensively 指范围广，exclusively 表仅限。"
+    },
+    {
+      "title": "see to it that",
+      "rule": "see that 可表示负责确保某事。",
+      "example": "Please see to it that the gate is locked.",
+      "trap": "sure 是形容词，要说 make sure。"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "scope 与 space",
+      "stem": "The rules leave little ____ for creative interpretation.",
+      "options": [
+        "width",
+        "volume",
+        "distance",
+        "scope"
+      ],
+      "answer": 3,
+      "translation": "这些规则几乎没有留出创造性解读的余地。",
+      "explanation": "scope for 表示可以施展的余地。space 也可表示抽象空间，如 space to grow。另记 give full scope to 才能。",
+      "rationale": [
+        "宽度",
+        "体积或音量",
+        "距离",
+        "scope for 表示可以施展的余地。"
+      ]
+    },
+    {
+      "focus": "out of place",
+      "stem": "In muddy boots at a formal reception, I felt ____.",
+      "options": [
+        "out of order",
+        "out of print",
+        "out of place",
+        "out of stock"
+      ],
+      "answer": 2,
+      "translation": "穿着沾泥的靴子参加正式招待会，我觉得格格不入。",
+      "explanation": "人与场合不协调用 feel out of place。out of the question 表示完全不可能。",
+      "rationale": [
+        "设备故障或行为不合规矩",
+        "书籍绝版",
+        "人与场合不协调用 feel out of place。",
+        "商品缺货"
+      ]
+    },
+    {
+      "focus": "pour 的引申义",
+      "stem": "When the gates opened, fans ____ into the stadium like a river.",
+      "options": [
+        "dissolved",
+        "poured",
+        "melted",
+        "dismissed"
+      ],
+      "answer": 1,
+      "translation": "大门打开，球迷如潮水般涌进体育场。",
+      "explanation": "把人群比作水流，大量涌入用 pour into。投诉纷至沓来也可说 Complaints poured in.",
+      "rationale": [
+        "溶解或解散",
+        "把人群比作水流，大量涌入用 pour into。",
+        "melt away 表示消散",
+        "解散某人通常需要宾语"
+      ]
+    },
+    {
+      "focus": "on 表示一……就",
+      "stem": "____ receiving the alert, the pilot immediately changed course.",
+      "options": [
+        "During",
+        "At",
+        "Until",
+        "Upon"
+      ],
+      "answer": 3,
+      "translation": "飞行员一收到警报就立即改变了航向。",
+      "explanation": "Upon doing 相当于 as soon as 引导的时间从句。on my return 表示一回来。with 常引出伴随背景。",
+      "rationale": [
+        "during 后常接一段时间",
+        "at 不能这样引出动作",
+        "直到某时",
+        "Upon doing 相当于 as soon as 引导的时间从句。"
+      ]
+    },
+    {
+      "focus": "传达观点",
+      "stem": "A diagram helped me get the main point ____ to the class.",
+      "options": [
+        "down",
+        "along",
+        "away",
+        "across"
+      ],
+      "answer": 3,
+      "translation": "一张图帮我把要点给全班讲明白了。",
+      "explanation": "get a point across to sb 强调听者理解。get a message over 也能表示传达。两者同时出现时，不能仅凭 over 判错。",
+      "rationale": [
+        "get down 常指记下",
+        "相处用 get along with",
+        "get away 表示离开",
+        "get a point across to sb 强调听者理解。"
+      ]
+    },
+    {
+      "focus": "替代关系",
+      "stem": "When the oak table broke, a folding desk took its ____.",
+      "options": [
+        "share",
+        "shape",
+        "part",
+        "place"
+      ],
+      "answer": 3,
+      "translation": "橡木桌坏了，折叠桌临时顶替了它。",
+      "explanation": "代替某物用 take its place。take place 表发生。take on a role 表承担角色。",
+      "rationale": [
+        "份额",
+        "形状",
+        "部分或戏剧角色",
+        "代替某物用 take its place。"
+      ]
+    },
+    {
+      "focus": "occasion 与 situation",
+      "stem": "She visits only on rare ____, usually for a wedding.",
+      "options": [
+        "conditions",
+        "circumstances",
+        "occasions",
+        "environments"
+      ],
+      "answer": 2,
+      "translation": "她极少来访，通常是来参加婚礼。",
+      "explanation": "on rare occasions 表示极少数时候。occasions when 和 situations where 很常见。强调时间时 situations when 也可以成立。",
+      "rationale": [
+        "常搭配 under",
+        "常用 under 或 in",
+        "on rare occasions 表示极少数时候。",
+        "环境不指到访次数"
+      ]
+    },
+    {
+      "focus": "独立主格",
+      "stem": "The twins entered the lab, ____ wearing a badge.",
+      "options": [
+        "every of",
+        "every",
+        "each",
+        "either of"
+      ],
+      "answer": 2,
+      "translation": "双胞胎走进实验室，各自戴着胸牌。",
+      "explanation": "each 可独立作 carrying 或 wearing 的逻辑主语。every 后须接单数名词。each of the twins 则可以独立作主语。",
+      "rationale": [
+        "应为 every one of",
+        "every 不能单独指人",
+        "each 可独立作 carrying 或 wearing 的逻辑主语。",
+        "of 后缺宾语"
+      ]
+    }
+  ]
+}

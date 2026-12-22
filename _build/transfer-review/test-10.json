@@ -1,0 +1,237 @@
+{
+  "name": "标准模拟 · 128–129 页",
+  "notes": [
+    {
+      "title": "敬意与顺从",
+      "rule": "out of deference to 表示出于敬重而遵从。",
+      "example": "Out of deference to the host, we waited for her signal.",
+      "trap": "注意 imminent 表迫近，eminent 表杰出。"
+    },
+    {
+      "title": "自主与匿名",
+      "rule": "自主决策用 autonomously。",
+      "example": "With no remote commands, the rover chose its path autonomously.",
+      "trap": "autonomy 自主权，anonymity 匿名，anatomy 解剖学，analogy 类比。"
+    },
+    {
+      "title": "injurious 的方向",
+      "rule": "造成损害用 be injurious to。",
+      "example": "Long exposure to this solvent can be injurious to the skin.",
+      "trap": "近义表达有 harmful to 和 detrimental to。"
+    },
+    {
+      "title": "嘴唇动作",
+      "rule": "声音线索 noisily 提示 smack one's lips。",
+      "example": "After tasting the jam, he smacked his lips noisily in approval.",
+      "trap": "grit one's teeth 是咬紧牙关，shrug one's shoulders 是耸肩。"
+    },
+    {
+      "title": "relieve 与 decline",
+      "rule": "relieve 可直接接 tension 或 pain。",
+      "example": "The massage helped relieve the tension in my shoulders.",
+      "trap": "suppress 表克制外在表现，如 suppress a laugh。"
+    },
+    {
+      "title": "prior to 的时间参照",
+      "rule": "prior to 表早于，前面可放时间差。",
+      "example": "The archive closed on Friday. Two days prior to the closure, I copied the records.",
+      "trap": "过去完成时本身不能排除原因状语，先找时间参照点。"
+    },
+    {
+      "title": "含蓄虚拟",
+      "rule": "But for 引出与过去事实相反的条件。",
+      "example": "But for your timely warning, we would have missed the exit.",
+      "trap": "主句 would have done 配合语境可还原为 if it had not been for。"
+    },
+    {
+      "title": "委婉语气",
+      "rule": "试探性措辞为对方留下回应余地。",
+      "example": "In “I was wondering if I might borrow your notes”, the progressive mainly signals tentativeness.",
+      "trap": "hesitation 表内心迟疑。委婉提出请求并不意味着拿不定主意。"
+    },
+    {
+      "title": "同位语与定语从句",
+      "rule": "解释名词内容时，that 后的句子成分完整。",
+      "example": "The claim that prices fell was disputed.",
+      "trap": "the claim that we checked 中 checked 缺宾语。"
+    },
+    {
+      "title": "not until",
+      "rule": "否定时间状语前置时，主句部分倒装。",
+      "example": "Not until dawn did the rain stop.",
+      "trap": "助动词 did 后用原形。"
+    },
+    {
+      "title": "iron out 的隐喻",
+      "rule": "将熨平褶皱引申为解决分歧或处理细节。",
+      "example": "We ironed out the last few details.",
+      "trap": "a steam iron 中 iron 仍指实物。"
+    },
+    {
+      "title": "appraise 与 ascertain",
+      "rule": "估价用 appraise，查明事实用 ascertain。",
+      "example": "A dealer appraised the violin.",
+      "trap": "apprise someone of a change 表告知变化。"
+    },
+    {
+      "title": "adapt 与 adopt",
+      "rule": "适应环境用 adapt to，采纳方案用 adopt。",
+      "example": "The team adapted to the new rules.",
+      "trap": "adaptable 表适应性强，adoptable 表可收养或采纳。"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "敬意与顺从",
+      "stem": "Out of ____ to the host, we waited for her signal.",
+      "options": [
+        "prominence",
+        "deference",
+        "imminence",
+        "homage"
+      ],
+      "answer": 1,
+      "translation": "出于对主人的尊重，我们等她示意。",
+      "explanation": "out of deference to 表示出于敬重而遵从。注意 imminent 表迫近，eminent 表杰出。",
+      "rationale": [
+        "显著或声望",
+        "out of deference to 表示出于敬重而遵从。",
+        "即将发生",
+        "致敬常用 pay homage to"
+      ]
+    },
+    {
+      "focus": "自主与匿名",
+      "stem": "With no remote commands, the rover chose its path ____.",
+      "options": [
+        "anonymously",
+        "analogously",
+        "anatomically",
+        "autonomously"
+      ],
+      "answer": 3,
+      "translation": "没有遥控指令，探测车自主选择了路线。",
+      "explanation": "自主决策用 autonomously。autonomy 自主权，anonymity 匿名，anatomy 解剖学，analogy 类比。",
+      "rationale": [
+        "匿名地",
+        "类比地",
+        "从解剖结构来看",
+        "自主决策用 autonomously。"
+      ]
+    },
+    {
+      "focus": "injurious 的方向",
+      "stem": "Long exposure to this solvent can be ____ to the skin.",
+      "options": [
+        "injurious",
+        "injury",
+        "injure",
+        "injured"
+      ],
+      "answer": 0,
+      "translation": "长时间接触这种溶剂可能损伤皮肤。",
+      "explanation": "造成损害用 be injurious to。近义表达有 harmful to 和 detrimental to。",
+      "rationale": [
+        "造成损害用 be injurious to。",
+        "名词伤害",
+        "动词不能直接跟在 be 后",
+        "受伤的"
+      ]
+    },
+    {
+      "focus": "嘴唇动作",
+      "stem": "After tasting the jam, he ____ his lips noisily in approval.",
+      "options": [
+        "pursed",
+        "smacked",
+        "sealed",
+        "parted"
+      ],
+      "answer": 1,
+      "translation": "尝过果酱，他满意地咂了咂嘴。",
+      "explanation": "声音线索 noisily 提示 smack one's lips。grit one's teeth 是咬紧牙关，shrug one's shoulders 是耸肩。",
+      "rationale": [
+        "抿嘴",
+        "声音线索 noisily 提示 smack one's lips。",
+        "闭口不言",
+        "微微张开"
+      ]
+    },
+    {
+      "focus": "relieve 与 decline",
+      "stem": "The massage helped ____ the tension in my shoulders.",
+      "options": [
+        "quench",
+        "relieve",
+        "decline",
+        "refuse"
+      ],
+      "answer": 1,
+      "translation": "按摩缓解了我肩部的紧绷感。",
+      "explanation": "relieve 可直接接 tension 或 pain。suppress 表克制外在表现，如 suppress a laugh。",
+      "rationale": [
+        "quench 常接 thirst",
+        "relieve 可直接接 tension 或 pain。",
+        "表示下降时一般不及物",
+        "拒绝请求"
+      ]
+    },
+    {
+      "focus": "prior to 的时间参照",
+      "stem": "The archive closed on Friday. Two days ____ to the closure, I copied the records.",
+      "options": [
+        "thanks",
+        "related",
+        "prior",
+        "due"
+      ],
+      "answer": 2,
+      "translation": "档案馆周五闭馆。闭馆前两天，我复制了记录。",
+      "explanation": "prior to 表早于，前面可放时间差。过去完成时本身不能排除原因状语，先找时间参照点。",
+      "rationale": [
+        "表示归因",
+        "表示相关",
+        "prior to 表早于，前面可放时间差。",
+        "表示原因"
+      ]
+    },
+    {
+      "focus": "含蓄虚拟",
+      "stem": "____ your timely warning, we would have missed the exit.",
+      "options": [
+        "But for",
+        "Besides",
+        "Despite",
+        "Regardless of"
+      ],
+      "answer": 0,
+      "translation": "要不是你及时提醒，我们就会错过出口。",
+      "explanation": "But for 引出与过去事实相反的条件。主句 would have done 配合语境可还原为 if it had not been for。",
+      "rationale": [
+        "But for 引出与过去事实相反的条件。",
+        "除了……还",
+        "尽管",
+        "不管"
+      ]
+    },
+    {
+      "focus": "委婉语气",
+      "stem": "In “I was wondering if I might borrow your notes”, the progressive mainly signals ____.",
+      "options": [
+        "a deadline",
+        "an order",
+        "a prediction",
+        "tentativeness"
+      ],
+      "answer": 3,
+      "translation": "说话者用进行体委婉地提出借笔记的请求。",
+      "explanation": "试探性措辞为对方留下回应余地。hesitation 表内心迟疑。委婉提出请求并不意味着拿不定主意。",
+      "rationale": [
+        "没有截止日期",
+        "对方可以拒绝",
+        "没有预测",
+        "试探性措辞为对方留下回应余地。"
+      ]
+    }
+  ]
+}

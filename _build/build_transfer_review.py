@@ -15,6 +15,9 @@ META = [
     ("搭配、时间关系与职业词汇", ["subjunctive", "nonfinite", "comparison"]),
     ("熟词僻义、倒装与虚拟语气", ["subjunctive", "inversion", "comparison"]),
     ("虚拟语气、从句与词汇搭配", ["subjunctive", "determiners", "pronouns"]),
+    ("目的状语、宾补与动词搭配", ["nonfinite","subjunctive","comparison"]),
+    ("熟词生义、独立主格与固定搭配", ["nonfinite","pronouns"]),
+    ("近形词、委婉语气与时间关系", ["subjunctive","comparison"]),
 ]
 def text(x):
     return isinstance(x, str) and x.strip()
