@@ -1,0 +1,231 @@
+{
+  "name": "Test 7",
+  "notes": [
+    {
+      "title": "目的与结果",
+      "rule": "有意达成的目的用 to do。",
+      "example": "We moved closer to hear the guide better.",
+      "trap": "doing 可写自然结果，如 The pipe burst, flooding the kitchen."
+    },
+    {
+      "title": "身体部位",
+      "rule": "leg 表部位，muscles 表多块肌肉。",
+      "example": "The coach asked us to stretch our leg muscles.",
+      "trap": "所有格可以表示具体归属。分类时常说 arm muscles、knee joints。"
+    },
+    {
+      "title": "entitle 与 grant",
+      "rule": "entitle sb to sth 表示赋予资格。",
+      "example": "A day pass entitles visitors to two free workshops.",
+      "trap": "留意 to 的位置。grant access to visitors 中 to 后面是人。"
+    },
+    {
+      "title": "take up",
+      "rule": "开始学一门技艺用 take up。",
+      "example": "At sixty, Leo decided to take up pottery as a hobby.",
+      "trap": "take up 也可表示占用时间或空间。"
+    },
+    {
+      "title": "感官动词",
+      "rule": "hear sth do 表示听到完整动作。",
+      "example": "We heard the lock click twice before the door opened.",
+      "trap": "被动形式恢复 to，如 The singer was heard to laugh."
+    },
+    {
+      "title": "建议与被动",
+      "rule": "建议从句用 (should) be done。",
+      "example": "The editor proposed that the last paragraph be deleted before publication.",
+      "trap": "suggest 表明事实时按正常时态处理。"
+    },
+    {
+      "title": "状语省略",
+      "rule": "还原为 although it was written。",
+      "example": "Although written in haste, the letter was clear.",
+      "trap": "主动关系可用 while walking，被动关系可用 when asked。"
+    },
+    {
+      "title": "比较级介词",
+      "rule": "superior to 表优于，far 加强程度。",
+      "example": "The revised map is far superior to the old one in accuracy.",
+      "trap": "同类还有 inferior to、prior to、preferable to。"
+    },
+    {
+      "title": "need doing",
+      "rule": "主语承受动作时，need doing 与 need to be done 同义。",
+      "example": "The hinges need oiling.",
+      "trap": "人需要做某事用 need to do。"
+    },
+    {
+      "title": "分词的逻辑主语",
+      "rule": "先找动作执行者，再决定主动或被动。",
+      "example": "Walking home, I spotted a fox.",
+      "trap": "若主句主语是 the street，就不能让它执行 walking。"
+    },
+    {
+      "title": "have sth done",
+      "rule": "宾语承受动作，常表示请人处理。",
+      "example": "We had the sensor replaced.",
+      "trap": "指定执行者时可说 have a technician replace it。"
+    },
+    {
+      "title": "介词加 which",
+      "rule": "先还原搭配，再把介词与关系代词一起前置。",
+      "example": "We need a shelf on which to display the models.",
+      "trap": "依据 display models on a shelf 选择 on。"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "目的与结果",
+      "stem": "We moved closer ____ the guide better.",
+      "options": [
+        "to have heard",
+        "to hear",
+        "heard",
+        "hear"
+      ],
+      "answer": 1,
+      "translation": "我们靠近了些，以便听清导游的话。",
+      "explanation": "有意达成的目的用 to do。doing 可写自然结果，如 The pipe burst, flooding the kitchen.",
+      "rationale": [
+        "完成式把听见放到了移动之前",
+        "有意达成的目的用 to do。",
+        "过去式无法直接接在这里",
+        "这里没有许可裸不定式的动词"
+      ]
+    },
+    {
+      "focus": "身体部位",
+      "stem": "The coach asked us to stretch our ____.",
+      "options": [
+        "legs muscles",
+        "leg muscles",
+        "legs muscle",
+        "muscles of leg"
+      ],
+      "answer": 1,
+      "translation": "教练让我们拉伸腿部肌肉。",
+      "explanation": "leg 表部位，muscles 表多块肌肉。所有格可以表示具体归属。分类时常说 arm muscles、knee joints。",
+      "rationale": [
+        "分类定语通常用单数",
+        "leg 表部位，muscles 表多块肌肉。",
+        "两部分的数都不合语境",
+        "单数 leg 缺限定词"
+      ]
+    },
+    {
+      "focus": "entitle 与 grant",
+      "stem": "A day pass ____ visitors to two free workshops.",
+      "options": [
+        "offers",
+        "grants",
+        "awards",
+        "entitles"
+      ],
+      "answer": 3,
+      "translation": "日票让游客有资格免费参加两场工作坊。",
+      "explanation": "entitle sb to sth 表示赋予资格。留意 to 的位置。grant access to visitors 中 to 后面是人。",
+      "rationale": [
+        "offer sb sth 直接接物",
+        "grant visitors access 不加这个 to",
+        "award sb sth 不接 to 加奖品",
+        "entitle sb to sth 表示赋予资格。"
+      ]
+    },
+    {
+      "focus": "take up",
+      "stem": "At sixty, Leo decided to ____ pottery as a hobby.",
+      "options": [
+        "take in",
+        "take after",
+        "take over",
+        "take up"
+      ],
+      "answer": 3,
+      "translation": "六十岁时，利奥决定开始学陶艺。",
+      "explanation": "开始学一门技艺用 take up。take up 也可表示占用时间或空间。",
+      "rationale": [
+        "理解或吸收信息",
+        "外貌或性格像长辈",
+        "接管已有事务",
+        "开始学一门技艺用 take up。"
+      ]
+    },
+    {
+      "focus": "感官动词",
+      "stem": "We heard the lock ____ twice before the door opened.",
+      "options": [
+        "to have clicked",
+        "clicked",
+        "click",
+        "to click"
+      ],
+      "answer": 2,
+      "translation": "门打开前，我们听见锁响了两声。",
+      "explanation": "hear sth do 表示听到完整动作。被动形式恢复 to，如 The singer was heard to laugh.",
+      "rationale": [
+        "完成不定式不能直接作这里的补语",
+        "锁主动发声",
+        "hear sth do 表示听到完整动作。",
+        "主动结构省去 to"
+      ]
+    },
+    {
+      "focus": "建议与被动",
+      "stem": "The editor proposed that the last paragraph ____ before publication.",
+      "options": [
+        "has deleted",
+        "delete",
+        "be deleted",
+        "deleting"
+      ],
+      "answer": 2,
+      "translation": "编辑建议出版前删掉最后一段。",
+      "explanation": "建议从句用 (should) be done。suggest 表明事实时按正常时态处理。",
+      "rationale": [
+        "主动完成时不合语义",
+        "段落是被删的对象",
+        "建议从句用 (should) be done。",
+        "缺少谓语"
+      ]
+    },
+    {
+      "focus": "状语省略",
+      "stem": "Although ____ in haste, the letter was clear.",
+      "options": [
+        "to write",
+        "written",
+        "wrote",
+        "writing"
+      ],
+      "answer": 1,
+      "translation": "这封信虽然写得仓促，意思却很清楚。",
+      "explanation": "还原为 although it was written。主动关系可用 while walking，被动关系可用 when asked。",
+      "rationale": [
+        "不表达目的",
+        "还原为 although it was written。",
+        "不能只留下过去式",
+        "信不能主动写"
+      ]
+    },
+    {
+      "focus": "比较级介词",
+      "stem": "The revised map is far ____ the old one in accuracy.",
+      "options": [
+        "superior to",
+        "more superior to",
+        "superior than",
+        "superior as"
+      ],
+      "answer": 0,
+      "translation": "修订版地图的精度远高于旧版。",
+      "explanation": "superior to 表优于，far 加强程度。同类还有 inferior to、prior to、preferable to。",
+      "rationale": [
+        "superior to 表优于，far 加强程度。",
+        "已有比较义，无需 more",
+        "比较对象用 to",
+        "不接 as"
+      ]
+    }
+  ]
+}
