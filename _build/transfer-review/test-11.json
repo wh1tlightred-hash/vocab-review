@@ -1,0 +1,507 @@
+{
+  "name": "Model Test 3 · 132–133 页",
+  "notes": [
+    {
+      "title": "such…as 与 such…that",
+      "rule": "结果从句用 that，句内成分完整。关系词 as 自己可以作宾语。",
+      "example": "It was such a heavy box that I could not move it.",
+      "trap": "第1题按书选 D。对比 such a box as I could not move，as 已作 move 的宾语。"
+    },
+    {
+      "title": "whatever 的双重作用",
+      "rule": "whatever 表示凡是……的事物。整个从句作宾语，内部再找主语或宾语。",
+      "example": "We will do whatever lies in our power.",
+      "trap": "whichever 通常要有可供选择的范围。"
+    },
+    {
+      "title": "分词短语作状语",
+      "rule": "先找主句谓语，再看分词动作的发出者。",
+      "example": "Hearing the bell, the pupils ran outside.",
+      "trap": "Hearing 后面的内容是它的宾语，整个短语在主句中作状语。"
+    },
+    {
+      "title": "比例类比句",
+      "rule": "A is to B what C is to D 表示两组关系相似。",
+      "example": "A compass is to a sailor what a map is to a hiker.",
+      "trap": "先把两组对应关系配好，别把 to 当不定式标志。"
+    },
+    {
+      "title": "推测句的反意疑问",
+      "rule": "must have done 表过去推测，有明确过去时间时按一般过去时反问。",
+      "example": "Leo must have left yesterday, didn’t he?",
+      "trap": "先还原为 Leo left yesterday。无明确过去时间且关注现在结果时可用 hasn’t he。"
+    },
+    {
+      "title": "多重定语排序",
+      "rule": "先找名词的类别，再把描述状态的形容词放在外层。",
+      "example": "We need a reliable solar-powered heating system.",
+      "trap": "第6题 career-related 标明教育类别，fragmented 和 underfunded 并列描述现状。"
+    },
+    {
+      "title": "无生命先行词与 whose",
+      "rule": "whose 可指物，后接名词表示所属关系。",
+      "example": "We visited a hall under whose roof a river flows.",
+      "trap": "原题 under whose roof 前置，后面 lives 的主语是 a large family。"
+    },
+    {
+      "title": "can 表一般可能性",
+      "rule": "can 加形容词常表示某事有时会如此。",
+      "example": "Even short trips can be exhausting.",
+      "trap": "第8题的倒装强调程度，can 的功能仍是表达可能性。"
+    },
+    {
+      "title": "profess to do",
+      "rule": "profess to do 表示自称做某事，不定式补充所声称的内容。",
+      "example": "She professed to know the answer.",
+      "trap": "第9题若按语义勉强选 C，是自称能记住。句法上不定式是动词补足语，本身不表示能力。"
+    },
+    {
+      "title": "倍数的位置",
+      "rule": "倍数放在第一个 as 之前，也可用倍数加 the size of。",
+      "example": "The new lab is twice as large as the old one.",
+      "trap": "as twice big as 语序错误。表达两倍优先用 twice as big as，避免 twice bigger than 的歧义。"
+    },
+    {
+      "title": "on the run",
+      "rule": "在追捕语境中，be on the run 表示在逃。",
+      "example": "The suspect was still on the run.",
+      "trap": "也可表示忙个不停，要看上下文。"
+    },
+    {
+      "title": "edge out",
+      "rule": "edge out 表示以微弱优势胜出，也可表示逐渐挤走。",
+      "example": "We edged out the hosts by one point.",
+      "trap": "名词 edge 表优势，have an edge over 表比……占优。"
+    },
+    {
+      "title": "code of conduct",
+      "rule": "code 可指成套规范，a code of conduct 是行为准则。",
+      "example": "All staff must follow our code of conduct.",
+      "trap": "rule 多指单条规定，principle 强调原则。"
+    },
+    {
+      "title": "revoke a licence",
+      "rule": "revoke 撤销已授予的权利、许可或资格。",
+      "example": "The court had his licence revoked.",
+      "trap": "reject an application 是拒绝申请。have sth done 也可表示遭遇某事。"
+    },
+    {
+      "title": "buoy 与 offset",
+      "rule": "be buoyed by 表示受到提振。offset 表示抵消某种影响。",
+      "example": "Higher pay helped offset rising rents.",
+      "trap": "cut rents 是租金本身下降，offset rising rents 是租金仍涨，负担被部分抵消。"
+    },
+    {
+      "title": "until further notice",
+      "rule": "表示现行安排一直有效，直至另行通知。",
+      "example": "The gate is closed until further notice.",
+      "trap": "final notice 是最后通告，强调最后一次。"
+    },
+    {
+      "title": "evident in",
+      "rule": "某种特质在行为或作品中体现，用 be evident in。",
+      "example": "Her patience was evident in every lesson.",
+      "trap": "be indicative of 后接所暗示的事物，注意介词和指向。"
+    },
+    {
+      "title": "invariably 表频率",
+      "rule": "invariably 强调每次都如此，近义表达为 without fail。",
+      "example": "She invariably sits by the window.",
+      "trap": "unalterably 强调状态无法改变，不能代替每次都。"
+    },
+    {
+      "title": "remains 的语境义",
+      "rule": "burial、interment、grave 等词提示 remains 指遗骸。",
+      "example": "The remains were returned for burial.",
+      "trap": "作遗骸时用复数。debris 是碎片，ruins 多指废墟，wreck 常指失事交通工具残骸。"
+    },
+    {
+      "title": "specially 与 especially",
+      "rule": "specially 强调为了特定目的，especially 常突出程度或某一对象。",
+      "example": "A meeting was specially called to discuss the vote.",
+      "trap": "specifically 强调明确或具体。部分语境可以重叠，原题 specially called 是自然搭配。"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "such…as 与 such…that",
+      "stem": "It was such a faint sound ____ nobody could hear it clearly.",
+      "options": [
+        "as",
+        "that",
+        "what",
+        "which"
+      ],
+      "answer": 1,
+      "translation": "声音太轻，没人能听清。",
+      "explanation": "it 已作 hear 的宾语，that 引出结果。第1题按书选 D。对比 such a box as I could not move，as 已作 move 的宾语。",
+      "rationale": [
+        "as 作宾语会与 it 重复",
+        "it 已作 hear 的宾语，that 引出结果",
+        "what 自带先行词",
+        "which 作宾语也会重复"
+      ]
+    },
+    {
+      "focus": "whatever 的双重作用",
+      "stem": "Keep ____ is useful and discard the rest.",
+      "options": [
+        "however",
+        "wherever",
+        "whatever",
+        "why"
+      ],
+      "answer": 2,
+      "translation": "留下有用的东西，其余丢掉。",
+      "explanation": "whatever 作 is 的主语，整个从句作 keep 的宾语。whichever 通常要有可供选择的范围。",
+      "rationale": [
+        "方式副词不能作主语",
+        "地点副词不能作主语",
+        "whatever 作 is 的主语，整个从句作 keep 的宾语",
+        "原因副词不能作主语"
+      ]
+    },
+    {
+      "focus": "分词短语作状语",
+      "stem": "In “Seeing the smoke, Eva called for help”, the opening phrase is an ____.",
+      "options": [
+        "adverbial",
+        "object",
+        "appositive",
+        "indirect object"
+      ],
+      "answer": 0,
+      "translation": "看见烟后，伊娃呼救了。",
+      "explanation": "交代呼救的背景，逻辑主语是 Eva。Hearing 后面的内容是它的宾语，整个短语在主句中作状语。",
+      "rationale": [
+        "交代呼救的背景，逻辑主语是 Eva",
+        "没有动词支配整个短语",
+        "没有解释同一事物的名词",
+        "并非接受者"
+      ]
+    },
+    {
+      "focus": "比例类比句",
+      "stem": "Roots are to a tree ____ foundations are to a building.",
+      "options": [
+        "when",
+        "which",
+        "that",
+        "what"
+      ],
+      "answer": 3,
+      "translation": "根之于树，犹如地基之于楼。",
+      "explanation": "what 连接两组对应关系。先把两组对应关系配好，别把 to 当不定式标志。",
+      "rationale": [
+        "没有时间关系",
+        "没有先行词供其修饰",
+        "此类比句用 what",
+        "what 连接两组对应关系"
+      ]
+    },
+    {
+      "focus": "推测句的反意疑问",
+      "stem": "Mia must have called last night, ____?",
+      "options": [
+        "mustn’t she",
+        "didn’t she",
+        "hasn’t she",
+        "isn’t she"
+      ],
+      "answer": 1,
+      "translation": "米娅昨晚一定打过电话，对吧？",
+      "explanation": "last night 锁定过去，called 对应 did。先还原为 Leo left yesterday。无明确过去时间且关注现在结果时可用 hasn’t he。",
+      "rationale": [
+        "这里是推测",
+        "last night 锁定过去，called 对应 did",
+        "此处有明确过去时间",
+        "实义动词 called 不用 is"
+      ]
+    },
+    {
+      "focus": "多重定语排序",
+      "stem": "Which order keeps “medical research” together as a field? A ____ project.",
+      "options": [
+        "medical costly research",
+        "research costly medical",
+        "costly medical research",
+        "medical research costly"
+      ],
+      "answer": 2,
+      "translation": "一项耗资巨大的医学研究项目。",
+      "explanation": "medical research 修饰 project，costly 评价整体。第6题 career-related 标明教育类别，fragmented 和 underfunded 并列描述现状。",
+      "rationale": [
+        "costly 拆开领域名称",
+        "类别顺序颠倒",
+        "medical research 修饰 project，costly 评价整体",
+        "costly 应放在整个名词组前"
+      ]
+    },
+    {
+      "focus": "无生命先行词与 whose",
+      "stem": "They restored a chapel, on ____ walls old maps were painted.",
+      "options": [
+        "whose",
+        "which",
+        "that",
+        "whom"
+      ],
+      "answer": 0,
+      "translation": "他们修复了一座墙上绘有古地图的小教堂。",
+      "explanation": "whose walls 即 the walls of the chapel。原题 under whose roof 前置，后面 lives 的主语是 a large family。",
+      "rationale": [
+        "whose walls 即 the walls of the chapel",
+        "which 单独无法表示所属",
+        "介词后不能这样用 that",
+        "whom 指人且不表所属"
+      ]
+    },
+    {
+      "focus": "can 表一般可能性",
+      "stem": "In “Fog can be dangerous”, can expresses ____.",
+      "options": [
+        "permission",
+        "obligation",
+        "skill",
+        "possibility"
+      ],
+      "answer": 3,
+      "translation": "雾有时会带来危险。",
+      "explanation": "表示某些情况下可能有危险。第8题的倒装强调程度，can 的功能仍是表达可能性。",
+      "rationale": [
+        "没有授予许可",
+        "没有强制要求",
+        "雾没有习得技能",
+        "表示某些情况下可能有危险"
+      ]
+    },
+    {
+      "focus": "profess to do",
+      "stem": "He professed to understand the theory. This means he ____ it.",
+      "options": [
+        "refused to study",
+        "claimed to understand",
+        "was forced to learn",
+        "forgot"
+      ],
+      "answer": 1,
+      "translation": "他自称理解这套理论。",
+      "explanation": "只转述其说法，未证实真假。第9题若按语义勉强选 C，是自称能记住。句法上不定式是动词补足语，本身不表示能力。",
+      "rationale": [
+        "没有拒绝之意",
+        "只转述其说法，未证实真假",
+        "无被迫之意",
+        "未表示遗忘"
+      ]
+    },
+    {
+      "focus": "倍数的位置",
+      "stem": "The new tank is ____ the old one.",
+      "options": [
+        "as twice deep as",
+        "twice as deep than",
+        "twice as deep as",
+        "twice deeper as"
+      ],
+      "answer": 2,
+      "translation": "新水箱的深度是旧水箱的两倍。",
+      "explanation": "twice 放在完整的 as…as 前。as twice big as 语序错误。表达两倍优先用 twice as big as，避免 twice bigger than 的歧义。",
+      "rationale": [
+        "倍数需前置",
+        "as 与 than 混用",
+        "twice 放在完整的 as…as 前",
+        "比较级不能在此接 as"
+      ]
+    },
+    {
+      "focus": "on the run",
+      "stem": "The escaped prisoner spent a week ____ the run.",
+      "options": [
+        "at",
+        "in",
+        "off",
+        "on"
+      ],
+      "answer": 3,
+      "translation": "越狱者逃亡了一周。",
+      "explanation": "on the run 是在逃。也可表示忙个不停，要看上下文。",
+      "rationale": [
+        "at 不构成该搭配",
+        "in the run 不表示在逃",
+        "off 不符合逃亡义",
+        "on the run 是在逃"
+      ]
+    },
+    {
+      "focus": "edge out",
+      "stem": "A late goal helped us ____ out the champions.",
+      "options": [
+        "edge",
+        "rim",
+        "brink",
+        "blade"
+      ],
+      "answer": 0,
+      "translation": "最后时刻的进球帮我们险胜冠军。",
+      "explanation": "edge out 可表示险胜。名词 edge 表优势，have an edge over 表比……占优。",
+      "rationale": [
+        "edge out 可表示险胜",
+        "rim 多指圆形物的边缘",
+        "brink 指边缘或关头",
+        "blade 指刀刃等"
+      ]
+    },
+    {
+      "focus": "code of conduct",
+      "stem": "The club adopted a written ____ of conduct for players.",
+      "options": [
+        "habit",
+        "code",
+        "manner",
+        "custom"
+      ],
+      "answer": 1,
+      "translation": "俱乐部为球员制定了书面行为准则。",
+      "explanation": "code of conduct 指成套行为规范。rule 多指单条规定，principle 强调原则。",
+      "rationale": [
+        "个人习惯",
+        "code of conduct 指成套行为规范",
+        "方式或举止",
+        "习俗"
+      ]
+    },
+    {
+      "focus": "revoke a licence",
+      "stem": "The board ____ her existing licence for fraud.",
+      "options": [
+        "evicted",
+        "evacuated",
+        "revoked",
+        "declined"
+      ],
+      "answer": 2,
+      "translation": "委员会因欺诈吊销了她已有的执照。",
+      "explanation": "existing 表明已经发证，故用 revoke。reject an application 是拒绝申请。have sth done 也可表示遭遇某事。",
+      "rationale": [
+        "evict 驱逐住户",
+        "evacuate 疏散人员",
+        "existing 表明已经发证，故用 revoke",
+        "decline 通常拒绝请求或邀请"
+      ]
+    },
+    {
+      "focus": "buoy 与 offset",
+      "stem": "Confidence was ____ by pay rises that helped ____ higher bills.",
+      "options": [
+        "buoyed – offset",
+        "offered – offset",
+        "buoyed – issue",
+        "offered – issue"
+      ],
+      "answer": 0,
+      "translation": "涨薪提振了信心，也帮助抵消了账单上涨的影响。",
+      "explanation": "信心被提振，新增开支被抵消。cut rents 是租金本身下降，offset rising rents 是租金仍涨，负担被部分抵消。",
+      "rationale": [
+        "信心被提振，新增开支被抵消",
+        "offer confidence 不符合此处因果",
+        "issue bills 是开账单",
+        "两处均不符合涨薪的作用"
+      ]
+    },
+    {
+      "focus": "until further notice",
+      "stem": "The pool will remain closed until ____ notice.",
+      "options": [
+        "extra",
+        "surplus",
+        "spare",
+        "further"
+      ],
+      "answer": 3,
+      "translation": "泳池关闭，直至另行通知。",
+      "explanation": "further notice 指后续通知。final notice 是最后通告，强调最后一次。",
+      "rationale": [
+        "extra 指额外的",
+        "surplus 指过剩的",
+        "spare 指备用的",
+        "further notice 指后续通知"
+      ]
+    },
+    {
+      "focus": "evident in",
+      "stem": "His kindness was clearly ____ in the way he treated newcomers.",
+      "options": [
+        "indicative",
+        "evident",
+        "confirming",
+        "revealing"
+      ],
+      "answer": 1,
+      "translation": "从他对待新人的方式中能明显看出他的善意。",
+      "explanation": "evident in 指能从中看出。be indicative of 后接所暗示的事物，注意介词和指向。",
+      "rationale": [
+        "indicative of 才表示是……的迹象",
+        "evident in 指能从中看出",
+        "confirming 在此缺少被证实的内容",
+        "revealing 表揭示信息的，不合逻辑方向"
+      ]
+    },
+    {
+      "focus": "invariably 表频率",
+      "stem": "Every time we met, he ____ asked about my dog.",
+      "options": [
+        "immovably",
+        "irreversibly",
+        "invariably",
+        "permanently"
+      ],
+      "answer": 2,
+      "translation": "我们每次见面，他总会问起我的狗。",
+      "explanation": "Every time 提示反复发生。unalterably 强调状态无法改变，不能代替每次都。",
+      "rationale": [
+        "强调纹丝不动",
+        "强调不可逆",
+        "Every time 提示反复发生",
+        "强调永久持续"
+      ]
+    },
+    {
+      "focus": "remains 的语境义",
+      "stem": "The soldier’s ____ were buried with military honours.",
+      "options": [
+        "remains",
+        "debris",
+        "ruins",
+        "wreck"
+      ],
+      "answer": 0,
+      "translation": "这名士兵的遗骸以军礼安葬。",
+      "explanation": "安葬语境且与 were 一致。作遗骸时用复数。debris 是碎片，ruins 多指废墟，wreck 常指失事交通工具残骸。",
+      "rationale": [
+        "安葬语境且与 were 一致",
+        "不可数的碎片",
+        "建筑废墟",
+        "失事交通工具等的残骸"
+      ]
+    },
+    {
+      "focus": "specially 与 especially",
+      "stem": "Choose the closest meaning of “specially” in “a specially commissioned portrait”. It was ordered ____.",
+      "options": [
+        "by accident",
+        "at a discount",
+        "in secret",
+        "for a particular purpose"
+      ],
+      "answer": 3,
+      "translation": "这幅肖像画是出于特定目的专门委托创作的。",
+      "explanation": "强调特意安排。specifically 强调明确或具体。部分语境可以重叠，原题 specially called 是自然搭配。",
+      "rationale": [
+        "没有偶然之意",
+        "不涉及价格",
+        "不涉及保密",
+        "强调特意安排"
+      ]
+    }
+  ]
+}
