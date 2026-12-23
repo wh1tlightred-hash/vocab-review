@@ -19,6 +19,8 @@ META = [
     ("熟词生义、独立主格与固定搭配", ["nonfinite","pronouns"]),
     ("近形词、委婉语气与时间关系", ["subjunctive","comparison"]),
     ("从句缺项、推测反问与语境搭配", ["nominal-clauses","nonfinite","comparison","inversion"]),
+    ("短语辨析、条件倒装与完成被动", ["inversion","subjunctive","nonfinite","comparison"]),
+    ("动词搭配、主谓一致与分词的逻辑主语", ["nonfinite","subjunctive","comparison"]),
 ]
 def text(x):
     return isinstance(x, str) and x.strip()

@@ -1,0 +1,377 @@
+{
+  "name": "Test 9",
+  "notes": [
+    {
+      "title": "1. adjust 调节",
+      "rule": "改变设备参数用 adjust。",
+      "example": "Adjust the lens before filming.",
+      "trap": "adapt 改编或适应，adopt 采用，be geared to 面向。"
+    },
+    {
+      "title": "2. flexible 灵活变通",
+      "rule": "随条件变化而调整，强调适应能力。",
+      "example": "We need a flexible timetable.",
+      "trap": "changeable 强调多变，movable 指可移动。"
+    },
+    {
+      "title": "3. in favour of 赞成",
+      "rule": "介词短语可直接修饰 those。",
+      "example": "Those in favour of the plan nodded.",
+      "trap": "in relation to 关于，in excess of 超过，in contrast to 与之相对。"
+    },
+    {
+      "title": "4. available 可用",
+      "rule": "名词后可接 available 表示可供使用。",
+      "example": "Only two seats are available tonight.",
+      "trap": "acceptable 可接受，advisable 明智，adaptable 适应性强。"
+    },
+    {
+      "title": "5. call off 取消",
+      "rule": "取消原定活动，代词放中间。",
+      "example": "The referee called it off.",
+      "trap": "call for 要求，call forth 激起，call up 唤起或打电话。"
+    },
+    {
+      "title": "6. admit 准入",
+      "rule": "be admitted to 可指获准进入或被录取。",
+      "example": "She was admitted to medical school.",
+      "trap": "allow 和 permit 常接人再接 to do，也可说 allowed into the hall。"
+    },
+    {
+      "title": "7. alternatively 另一选择",
+      "rule": "给前一个方案提供替代办法。",
+      "example": "Walk home. Alternatively, take a bus.",
+      "trap": "alternately 轮流，accordingly 因此，incidentally 顺便说。"
+    },
+    {
+      "title": "8. ever so 非常",
+      "rule": "ever so much 加强感谢语气。",
+      "example": "I’m ever so grateful for your help.",
+      "trap": "obliged to you for ... 表感谢，obliged to do 表义务。"
+    },
+    {
+      "title": "9. concise 简明扼要",
+      "rule": "线索是篇幅短且要点齐全。",
+      "example": "Her concise account covered every step in fifty words.",
+      "trap": "precise 精确，clear 清楚，terse 可能简短生硬。"
+    },
+    {
+      "title": "10. however 转折插语",
+      "rule": "主语和谓语之间用逗号隔开。",
+      "example": "The price, however, remained high.",
+      "trap": "yet 作并列连词通常放在第二分句开头，although 引导从句。"
+    },
+    {
+      "title": "11. either … or 就近一致",
+      "rule": "传统试题按较近主语选择谓语。",
+      "example": "Either the nurses or the doctor is on duty.",
+      "trap": "both A and B 通常用复数。A together with B 以 A 为准。"
+    },
+    {
+      "title": "12. position 职位",
+      "rule": "谈机构内的职务高低用 position。",
+      "example": "She holds a senior position at the bank.",
+      "trap": "profession 职业，situation 处境，income 收入。"
+    },
+    {
+      "title": "13. in which 事件中的关系",
+      "rule": "先还原介词搭配，再把介词移到 which 前。",
+      "example": "They investigated a crash in which two cars collided.",
+      "trap": "从 two cars collided in the crash 推出 in which。"
+    },
+    {
+      "title": "14. likely 形容词",
+      "rule": "It is likely that 与 sb is likely to do 可互换。",
+      "example": "It is very likely that prices will rise.",
+      "trap": "surely 和 certainly 是副词，不能直接替代这里的表语。"
+    },
+    {
+      "title": "15. now that 既然",
+      "rule": "把已成立的事实作为行动依据。",
+      "example": "Now that everyone is here, let’s vote.",
+      "trap": "as long as 提条件，so that 可表目的。"
+    },
+    {
+      "title": "16. carry on with 继续",
+      "rule": "后接名词用 with，也可以直接接 doing。",
+      "example": "Carry on with the experiment while I take notes.",
+      "trap": "get through 完成，turn to 转向或求助。"
+    },
+    {
+      "title": "17. care about 在意",
+      "rule": "表示重视某个因素。",
+      "example": "I care about the quality of the recording.",
+      "trap": "care for 可指照顾、喜欢或想要。"
+    },
+    {
+      "title": "18. catch sb out 难倒",
+      "rule": "出其不意的问题让人露出知识漏洞。",
+      "example": "The final question caught me out.",
+      "trap": "catch on 明白或流行，catch me up on the news 告诉我最新消息。"
+    },
+    {
+      "title": "19. or else 否则",
+      "rule": "祈使句后说明不照做的后果。",
+      "example": "Save your file, or else you may lose it.",
+      "trap": "or rather 更确切地说，in no way 绝不，置于句首常倒装。"
+    },
+    {
+      "title": "20. with 具有某种条件",
+      "rule": "句首 with 加名词可描述主语具备的特点，暗含原因。",
+      "example": "With its wide paths, the park is ideal for cycling.",
+      "trap": "可还原为 because the park has wide paths。"
+    },
+    {
+      "title": "21. Little 否定倒装",
+      "rule": "little 表几乎不，前置后助动词移到主语前。",
+      "example": "Little did we know how far we had walked.",
+      "trap": "did 后用原形。little 修饰名词作主语时无需倒装。"
+    },
+    {
+      "title": "22. should 条件倒装",
+      "rule": "If there should be 省去 if 后变为 Should there be，意为万一出现。",
+      "example": "Should there be a delay, call the office.",
+      "trap": "对照 Were I you 和 Had I known。there being 是独立主格。"
+    },
+    {
+      "title": "23. keep an eye on 留意",
+      "rule": "去掉 watchful 等修饰语即可看清介词。",
+      "example": "Keep a watchful eye on the temperature.",
+      "trap": "keep an eye out for 留心寻找，have an eye for 有鉴赏力。"
+    },
+    {
+      "title": "24. for fear that 唯恐",
+      "rule": "传统考法用 should 加原形，should 不译为应该。",
+      "example": "He whispered for fear that he should wake the baby.",
+      "trap": "lest 也可用原形。根据语境还可见 might 等形式，避免多加否定。"
+    },
+    {
+      "title": "25. to have been done 完成被动",
+      "rule": "报道前已发生且主语承受动作。",
+      "example": "The painting is believed to have been stolen overnight.",
+      "trap": "to be doing 表正在进行，to have done 表主动且先发生。"
+    },
+    {
+      "title": "26. escape being done",
+      "rule": "escape 接动名词，主语承受动作用 being done。",
+      "example": "The driver narrowly escaped being fined.",
+      "trap": "having been done 强调已发生，逃过处罚意味着处罚未发生。"
+    },
+    {
+      "title": "27. 独立主格与完成被动",
+      "rule": "前后主语不同，保留前半句逻辑主语。",
+      "example": "All roads having been blocked, we stayed home.",
+      "trap": "道路先被封。若用 had been blocked，需加 because 等连词。"
+    },
+    {
+      "title": "28. not so much A as B",
+      "rule": "与其说是 A，不如说是 B，重心在后者。",
+      "example": "It was not so much a speech as a conversation.",
+      "trap": "not so much as say goodbye 表示甚至没道别。"
+    },
+    {
+      "title": "29. cannot help but do",
+      "rule": "无法不做。Nobody can help but ... 表示人人都会。",
+      "example": "Nobody could help but smile.",
+      "trap": "cannot help doing 也表忍不住，help someone do 表帮助。"
+    },
+    {
+      "title": "30. back up 支持",
+      "rule": "支持某人或用证据佐证判断。",
+      "example": "The records back up her claim.",
+      "trap": "hold up 耽搁或支撑，step up 加强，bear up 振作。"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "call off 取消",
+      "stem": "The concert was canceled. In other words, it was called ____.",
+      "options": [
+        "in",
+        "off",
+        "up",
+        "for"
+      ],
+      "answer": 1,
+      "translation": "音乐会取消了。",
+      "explanation": "取消原定活动，代词放中间。call for 要求，call forth 激起，call up 唤起或打电话。",
+      "rationale": [
+        "召来",
+        "取消",
+        "打电话",
+        "要求"
+      ]
+    },
+    {
+      "focus": "ever so 非常",
+      "stem": "I’m ____ so thankful for your advice.",
+      "options": [
+        "ever",
+        "even",
+        "as",
+        "too"
+      ],
+      "answer": 0,
+      "translation": "非常感谢你的建议。",
+      "explanation": "ever so much 加强感谢语气。obliged to you for ... 表感谢，obliged to do 表义务。",
+      "rationale": [
+        "非常",
+        "即便如此",
+        "如同",
+        "过于"
+      ]
+    },
+    {
+      "focus": "catch sb out 难倒",
+      "stem": "I knew every date, but a question about names caught me ____.",
+      "options": [
+        "up",
+        "on",
+        "away",
+        "out"
+      ],
+      "answer": 3,
+      "translation": "我记得所有日期，却被人名问题难住了。",
+      "explanation": "出其不意的问题让人露出知识漏洞。catch on 明白或流行，catch me up on the news 告诉我最新消息。",
+      "rationale": [
+        "赶上",
+        "理解时不用宾语me",
+        "带走",
+        "难倒"
+      ]
+    },
+    {
+      "focus": "or else 否则",
+      "stem": "Back up the file, ____ you may lose your only copy.",
+      "options": [
+        "or rather",
+        "on the contrary",
+        "or else",
+        "in no way"
+      ],
+      "answer": 2,
+      "translation": "备份文件，否则可能丢失唯一的副本。",
+      "explanation": "祈使句后说明不照做的后果。or rather 更确切地说，in no way 绝不，置于句首常倒装。",
+      "rationale": [
+        "更确切地说",
+        "恰恰相反",
+        "否则",
+        "绝不"
+      ]
+    },
+    {
+      "focus": "Little 否定倒装",
+      "stem": "Little ____ how costly the repair would be until the bill arrived.",
+      "options": [
+        "I realized",
+        "did I realize",
+        "did I realized",
+        "I realize"
+      ],
+      "answer": 1,
+      "translation": "收到账单前我完全没料到维修会这么贵。",
+      "explanation": "little 表几乎不，前置后助动词移到主语前。did 后用原形。little 修饰名词作主语时无需倒装。",
+      "rationale": [
+        "缺倒装",
+        "过去时倒装",
+        "助动词后用原形",
+        "语序和时态不合"
+      ]
+    },
+    {
+      "focus": "should 条件倒装",
+      "stem": "____ a power cut tonight, use the emergency lights.",
+      "options": [
+        "Should there be",
+        "Should there is",
+        "There should be",
+        "If should there be"
+      ],
+      "answer": 0,
+      "translation": "今晚万一停电，请使用应急灯。",
+      "explanation": "If there should be 省去 if 后变为 Should there be，意为万一出现。对照 Were I you 和 Had I known。there being 是独立主格。",
+      "rationale": [
+        "条件倒装",
+        "情态动词后用原形",
+        "缺连词",
+        "保留if时不倒装"
+      ]
+    },
+    {
+      "focus": "keep an eye on 留意",
+      "stem": "Keep a close eye ____ the pressure gauge.",
+      "options": [
+        "at 用于look",
+        "for",
+        "in",
+        "on"
+      ],
+      "answer": 3,
+      "translation": "密切留意压力表。",
+      "explanation": "去掉 watchful 等修饰语即可看清介词。keep an eye out for 留心寻找，have an eye for 有鉴赏力。",
+      "rationale": [
+        "at",
+        "寻找时需加out",
+        "不表监测对象",
+        "固定搭配"
+      ]
+    },
+    {
+      "focus": "for fear that 唯恐",
+      "stem": "She hid the letter for fear that he should ____ it.",
+      "options": [
+        "found",
+        "to find",
+        "find",
+        "finding"
+      ],
+      "answer": 2,
+      "translation": "她藏起信，唯恐他发现。",
+      "explanation": "传统考法用 should 加原形，should 不译为应该。lest 也可用原形。根据语境还可见 might 等形式，避免多加否定。",
+      "rationale": [
+        "过去式不合",
+        "多了to",
+        "情态动词后用原形",
+        "不能直接接分词"
+      ]
+    },
+    {
+      "focus": "独立主格与完成被动",
+      "stem": "All applications ____ by the committee by noon, we had to cancel our evening plans.",
+      "options": [
+        "having rejected",
+        "having been rejected",
+        "had been rejected",
+        "have been rejected"
+      ],
+      "answer": 1,
+      "translation": "到中午委员会已驳回所有申请，我们只好取消晚上的计划。",
+      "explanation": "前后主语不同，保留前半句逻辑主语。道路先被封。若用 had been blocked，需加 because 等连词。",
+      "rationale": [
+        "申请不能主动拒绝",
+        "申请被拒",
+        "两句缺连词",
+        "两句缺连词"
+      ]
+    },
+    {
+      "focus": "back up 支持",
+      "stem": "Which phrase means “support” in “The data ____ our conclusion”?",
+      "options": [
+        "back up",
+        "hold up",
+        "step up",
+        "give up"
+      ],
+      "answer": 0,
+      "translation": "数据支持我们的结论。",
+      "explanation": "支持某人或用证据佐证判断。hold up 耽搁或支撑，step up 加强，bear up 振作。",
+      "rationale": [
+        "佐证",
+        "耽搁",
+        "加强",
+        "放弃"
+      ]
+    }
+  ]
+}

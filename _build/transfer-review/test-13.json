@@ -1,0 +1,377 @@
+{
+  "name": "Test 10",
+  "notes": [
+    {
+      "title": "1. spill 洒出",
+      "rule": "不慎把液体洒到外面用 spill。",
+      "example": "I spilled tea on my notes.",
+      "trap": "pour 主动倒，stir 搅拌，overturn 打翻容器。"
+    },
+    {
+      "title": "2. intermediate 中间的",
+      "rule": "位于起点与终点之间的阶段。",
+      "example": "The project passed through several intermediate stages.",
+      "trap": "immediate 立即或直接的，indirect 间接的。"
+    },
+    {
+      "title": "3. in common 共同点",
+      "rule": "have something in common with 表示与某人有共同点。",
+      "example": "We have little in common despite our shared interests.",
+      "trap": "in general 总体上，in detail 详细地，in short 简言之。"
+    },
+    {
+      "title": "4. sick and tired of 受够了",
+      "rule": "强烈厌烦也可用 fed up with。",
+      "example": "I’m sick and tired of these delays.",
+      "trap": "tired from 表疲劳的原因。bored of 也见于口语。"
+    },
+    {
+      "title": "5. display 陈列",
+      "rule": "有意让人看到展品或商品，过去分词可作后置定语。",
+      "example": "The scarves displayed in the window sold out.",
+      "trap": "located 说明所在位置，exposed 强调暴露，spread out 铺开。"
+    },
+    {
+      "title": "6. initiative 举措",
+      "rule": "launch an initiative 发起倡议，take the initiative 主动行动。",
+      "example": "The city launched a recycling initiative.",
+      "trap": "initiator 发起人，initial 最初的，initiation 启动或入会仪式。"
+    },
+    {
+      "title": "7. retire 退休",
+      "rule": "结束职业生涯常用 retire from。",
+      "example": "She retired from teaching last spring.",
+      "trap": "resign 辞职，withdraw 退出，retreat 撤退。原题年龄仅作语言素材。"
+    },
+    {
+      "title": "8. insulate 绝缘",
+      "rule": "电线做绝缘处理用 insulate，绝缘体为 insulator。",
+      "example": "The cable was insulated with rubber.",
+      "trap": "induce a current 感应产生电流，incur losses 遭受损失，intensify 加剧。"
+    },
+    {
+      "title": "9. approximately 大约",
+      "rule": "直接修饰估算数值。",
+      "example": "Approximately 400 people attended.",
+      "trap": "considerably 强调变化幅度，sufficiently 充分地，properly 恰当地。"
+    },
+    {
+      "title": "10. wish 过去遗憾",
+      "rule": "现在惋惜过去的事，从句用 had done。",
+      "example": "I do wish I had saved a copy yesterday.",
+      "trap": "do 表强调。与现在相反用过去式，期待改变可用 would。"
+    },
+    {
+      "title": "11. before 趁尚未",
+      "rule": "表示赶在某种后果出现之前行动。",
+      "example": "We left before the storm reached town.",
+      "trap": "before I could reply 可译为我还没来得及回答。"
+    },
+    {
+      "title": "12. give off 散发",
+      "rule": "主语是释放气味、热或烟雾的来源。",
+      "example": "The paint gives off a strong smell.",
+      "trap": "give in 屈服，give away 泄露，give out 还可指耗尽。"
+    },
+    {
+      "title": "13. fight for 与定语从句",
+      "rule": "为目标奋斗用 fight for，介词可随 which 前移。",
+      "example": "Freedom was the ideal for which she fought.",
+      "trap": "fight against 对抗，fight over 争夺。"
+    },
+    {
+      "title": "14. regret doing 后悔做过",
+      "rule": "否定词放在动名词前，not going 和 not having gone 均可指过去缺席。",
+      "example": "I regret not taking that course.",
+      "trap": "regret to inform 是遗憾地通知。一次性事件通常无需完成进行式。"
+    },
+    {
+      "title": "15. as good as or better than",
+      "rule": "同级和比较级共享比较对象，各自保留介词或连词。",
+      "example": "This copy is as good as or better than the original.",
+      "trap": "拆成 as good as X 和 better than X。as good as finished 意为几乎完成。"
+    },
+    {
+      "title": "16. affect 影响",
+      "rule": "直接接宾语，名词结构为 have an effect on。",
+      "example": "Noise affects how well we sleep.",
+      "trap": "effect 作动词可指促成。原题 us 后加破折号可引出具体影响。"
+    },
+    {
+      "title": "17. permit doing",
+      "rule": "直接接行为用动名词，接人再用 to do。",
+      "example": "The museum permits sketching but does not permit visitors to use flash.",
+      "trap": "allow 和 forbid 也有这两种结构。"
+    },
+    {
+      "title": "18. take up 占用",
+      "rule": "谈有限的时间、空间被占据。",
+      "example": "The weekly meeting takes up half my morning.",
+      "trap": "take away 拿走，take over 接管，take in 理解或欺骗。"
+    },
+    {
+      "title": "19. enough 的位置",
+      "rule": "表示程度放在形容词后，表示数量通常放在名词前。",
+      "example": "We need a large enough room.",
+      "trap": "enough large rooms 指大房间数量够，large enough rooms 指面积够。"
+    },
+    {
+      "title": "20. ashamed of 羞愧",
+      "rule": "为自己的行为感到难堪可接 having done。",
+      "example": "She was ashamed of having mocked him.",
+      "trap": "guilty of 指犯有某种过错，feel guilty about 强调内疚，shameful 令人羞耻。"
+    },
+    {
+      "title": "21. dissatisfied with 原因状语",
+      "rule": "主语感到不满，可用形容词短语或加 Being。",
+      "example": "Dissatisfied with the draft, Jo rewrote it.",
+      "trap": "dissatisfying 形容引起不满的事物。to do 表目的在此不合逻辑。"
+    },
+    {
+      "title": "22. 分数与主谓一致",
+      "rule": "three fourths of 后看所指整体的单复数，再判断语态。",
+      "example": "Three fourths of the roof is covered with snow.",
+      "trap": "换成 the roofs 就用 are covered。百分数也按此判断。"
+    },
+    {
+      "title": "23. object to doing 反对",
+      "rule": "object 是主动动词，to 为介词。",
+      "example": "They objected to paying an extra fee.",
+      "trap": "be opposed to doing 和 oppose doing 也表反对。不要混成 were objected to doing。"
+    },
+    {
+      "title": "24. 独立主格与技术研发",
+      "rule": "技术被研发，产量提高，两个主语都要保留。",
+      "example": "A new method having been developed, output rose.",
+      "trap": "对照 Test 9 第27题。increase by 指增量，increase to 指终值。"
+    },
+    {
+      "title": "25. even though 让步",
+      "rule": "承认已有事实并说明出乎预期的行动。",
+      "example": "Even though costs rose, we went through with the plan.",
+      "trap": "even if 假设让步，as though 仿佛。go through with 指坚持完成。"
+    },
+    {
+      "title": "26. in that 原因和依据",
+      "rule": "说明某项判断在何处成立，可译为在于。",
+      "example": "The design is safer in that it has no sharp edges.",
+      "trap": "provided that 表条件，so that 可表目的或结果。"
+    },
+    {
+      "title": "27. recall 与 remember",
+      "rule": "两者都能接 where 从句。recall 偏重主动回想，remember 更通用。",
+      "example": "I remember his voice but can’t recall where we met.",
+      "trap": "原题 A、C 均可，不作唯一答案训练。remind sb of sth 表使人想起。"
+    },
+    {
+      "title": "28. having lost 完成主动",
+      "rule": "将军损失兵力后重新评估，两动作主语相同。",
+      "example": "Having lost two key players, the coach changed tactics.",
+      "trap": "since 加名词通常指时间。明确表原因可用 because of the loss。对照第24题。"
+    },
+    {
+      "title": "29. literal 字面的",
+      "rule": "literal meaning 与 figurative meaning 比喻义相对。",
+      "example": "The literal meaning of the phrase puzzled me.",
+      "trap": "literary 文学的，literature 文献或文学，literate 有读写能力的。"
+    },
+    {
+      "title": "30. landscape 景观",
+      "rule": "地形等共同构成的整体景观可用 a landscape。",
+      "example": "The river and hills formed a peaceful landscape.",
+      "trap": "scenery 不可数，view 强调视角，sightseeing 指观光活动。"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "display 陈列",
+      "stem": "The gallery ____ the winning photographs for visitors to admire.",
+      "options": [
+        "incurred",
+        "withdrew",
+        "displayed",
+        "insulated"
+      ],
+      "answer": 2,
+      "translation": "画廊展出了获奖照片供游客欣赏。",
+      "explanation": "有意让人看到展品或商品，过去分词可作后置定语。located 说明所在位置，exposed 强调暴露，spread out 铺开。",
+      "rationale": [
+        "招致",
+        "撤下",
+        "公开陈列",
+        "绝缘"
+      ]
+    },
+    {
+      "focus": "insulate 绝缘",
+      "stem": "To prevent electric shocks, the wires were ____ with plastic.",
+      "options": [
+        "induced",
+        "insulated",
+        "incurred",
+        "intensified"
+      ],
+      "answer": 1,
+      "translation": "电线用塑料做了绝缘处理以防触电。",
+      "explanation": "电线做绝缘处理用 insulate，绝缘体为 insulator。induce a current 感应产生电流，incur losses 遭受损失，intensify 加剧。",
+      "rationale": [
+        "诱导",
+        "绝缘",
+        "招致",
+        "加强"
+      ]
+    },
+    {
+      "focus": "wish 过去遗憾",
+      "stem": "I forgot to apply. I wish I ____ the form before yesterday’s deadline.",
+      "options": [
+        "had submitted",
+        "submit",
+        "have submitted",
+        "will submit"
+      ],
+      "answer": 0,
+      "translation": "我忘了申请，真希望昨天截止前交了表。",
+      "explanation": "现在惋惜过去的事，从句用 had done。do 表强调。与现在相反用过去式，期待改变可用 would。",
+      "rationale": [
+        "对过去的虚拟",
+        "原形不合",
+        "现在完成时不合",
+        "截止日期已过"
+      ]
+    },
+    {
+      "focus": "regret doing 后悔做过",
+      "stem": "I regret ____ her secret yesterday. I should have kept quiet.",
+      "options": [
+        "to reveal",
+        "reveal",
+        "to revealing",
+        "revealing"
+      ],
+      "answer": 3,
+      "translation": "我后悔昨天说出了她的秘密。",
+      "explanation": "否定词放在动名词前，not going 和 not having gone 均可指过去缺席。regret to inform 是遗憾地通知。一次性事件通常无需完成进行式。",
+      "rationale": [
+        "遗憾地将要说",
+        "缺动名词",
+        "这里不接介词to",
+        "后悔做过"
+      ]
+    },
+    {
+      "focus": "take up 占用",
+      "stem": "Which phrase means “occupies” in “The piano ____ nearly half the room”?",
+      "options": [
+        "takes in",
+        "takes over",
+        "takes up",
+        "takes after"
+      ],
+      "answer": 2,
+      "translation": "钢琴占了近半个房间。",
+      "explanation": "谈有限的时间、空间被占据。take away 拿走，take over 接管，take in 理解或欺骗。",
+      "rationale": [
+        "吸收",
+        "接管",
+        "占据",
+        "像长辈"
+      ]
+    },
+    {
+      "focus": "分数与主谓一致",
+      "stem": "Two thirds of the equipment ____ by the same supplier each year.",
+      "options": [
+        "are inspected",
+        "is inspected",
+        "inspect",
+        "inspects"
+      ],
+      "answer": 1,
+      "translation": "每年三分之二的设备由同一家供应商检查。",
+      "explanation": "three fourths of 后看所指整体的单复数，再判断语态。换成 the roofs 就用 are covered。百分数也按此判断。",
+      "rationale": [
+        "错用复数",
+        "不可数且被检查",
+        "主动不合",
+        "设备不是检查者"
+      ]
+    },
+    {
+      "focus": "object to doing 反对",
+      "stem": "At yesterday’s vote, residents ____ a new parking fee.",
+      "options": [
+        "objected to paying",
+        "objected to pay",
+        "were objected to paying 混淆be opposed",
+        "objected paying"
+      ],
+      "answer": 0,
+      "translation": "昨天投票时居民反对缴纳新停车费。",
+      "explanation": "object 是主动动词，to 为介词。be opposed to doing 和 oppose doing 也表反对。不要混成 were objected to doing。",
+      "rationale": [
+        "主动反对且to是介词",
+        "误用不定式",
+        "to",
+        "缺介词to"
+      ]
+    },
+    {
+      "focus": "in that 原因和依据",
+      "stem": "The twins differ ____ one prefers jazz while the other loves opera.",
+      "options": [
+        "so that",
+        "as though",
+        "provided that",
+        "in that"
+      ],
+      "answer": 3,
+      "translation": "双胞胎的不同在于一个爱爵士，一个爱歌剧。",
+      "explanation": "说明某项判断在何处成立，可译为在于。provided that 表条件，so that 可表目的或结果。",
+      "rationale": [
+        "不是目的",
+        "不是比喻",
+        "不是条件",
+        "具体差异在于"
+      ]
+    },
+    {
+      "focus": "recall 与 remember",
+      "stem": "That melody ____ me of my first trip abroad.",
+      "options": [
+        "recalls 不接me",
+        "remembers 不接me",
+        "reminds",
+        "remarks"
+      ],
+      "answer": 2,
+      "translation": "那段旋律让我想起第一次出国。",
+      "explanation": "两者都能接 where 从句。recall 偏重主动回想，remember 更通用。原题 A、C 均可，不作唯一答案训练。remind sb of sth 表使人想起。",
+      "rationale": [
+        "of",
+        "of",
+        "使某人想起",
+        "表示评论"
+      ]
+    },
+    {
+      "focus": "having lost 完成主动",
+      "stem": "____ both maps the previous day, we had to ask for directions.",
+      "options": [
+        "Having been lost",
+        "Having lost",
+        "Lost",
+        "Had lost"
+      ],
+      "answer": 1,
+      "translation": "前一天丢了两张地图，我们只好问路。",
+      "explanation": "将军损失兵力后重新评估，两动作主语相同。since 加名词通常指时间。明确表原因可用 because of the loss。对照第24题。",
+      "rationale": [
+        "我们并非被遗失的对象",
+        "主动且先发生",
+        "不能这样接宾语",
+        "缺主语和连词"
+      ]
+    }
+  ]
+}
