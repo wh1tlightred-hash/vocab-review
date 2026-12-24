@@ -1,0 +1,491 @@
+{
+  "name": "Test 11 · 82–84 页",
+  "notes": [
+    {
+      "title": "9. call it a day · 收工，今天到此为止",
+      "rule": "tomorrow 说明工作留待明天继续。call it a day 指停止今天的工作。",
+      "example": "We can finish tomorrow. Let’s call it a day.",
+      "trap": "break · 休息用 take a break。rest · 休息用 have a rest。stop · 叫停用 put a stop to"
+    },
+    {
+      "title": "11. bored to death · 无聊透顶",
+      "rule": "数砖体现听众的无聊感。人感到无聊用 bored，to death 加强程度。",
+      "example": "The talk was so repetitive that I was bored to death and started counting ceiling tiles.",
+      "trap": "在谈理解时指完全弄不懂，可换成 make no sense of。 I could make nothing of the faded handwriting. make out 可指辨认出。make little of 常表示轻视或不重视。"
+    },
+    {
+      "title": "15. sound judgment · 可靠的判断力",
+      "rule": "sound 修饰判断时表示明智、有根据。同义用法还有 sound advice 和 sound reasoning。",
+      "example": "In “The panel showed sound judgment”, sound is closest to sensible.",
+      "trap": "audible · 听得见的。severe · 严厉的。rapid · 迅速的"
+    },
+    {
+      "title": "17. bring out · 激发潜在特质",
+      "rule": "the best in someone 指一个人的潜在长处。bring out 表示让这些长处显现。",
+      "example": "A good mentor brings out the best in a shy student.",
+      "trap": "about · bring about changes 引起变化。up · bring up a topic 提出话题。along · bring along a friend 带朋友同行"
+    },
+    {
+      "title": "25. make oneself understood · 使别人明白自己的意思",
+      "rule": "理解我们的是对方。ourselves 是被理解的对象，故用过去分词 understood 作宾补。",
+      "example": "Without a shared language, we used sketches to make ourselves understood.",
+      "trap": "understanding · 现在分词表达主动。understand · 原形会变成让自己去理解。to understand · 主动使役结构不用带 to 的不定式"
+    },
+    {
+      "title": "26. If only · 追悔过去",
+      "rule": "yesterday 和 missed 表明结果已无法改变，If only 后用过去完成时回顾未实现的愿望。",
+      "example": "We missed the last train yesterday. If only we had left earlier!",
+      "trap": "leave · 一般现在时。will leave · 将来时。are leaving · 正在进行的动作"
+    },
+    {
+      "title": "27. Be it … or … · 无论是……还是……",
+      "rule": "large or small 列出两种情况，主句结论不变。Be it … or … 是正式让步结构，相当于 Whether it is … or …。",
+      "example": "Be it large or small, every donation helps.",
+      "trap": "Has · has 不能直接接这组形容词。Does · does 后缺实义动词。Is · 疑问句语序不能直接作让步从句"
+    },
+    {
+      "title": "1. keep pace with · 跟上变化速度",
+      "rule": "doubled 提示比较增长速度。keep pace with 指以相应的速度发展。",
+      "example": "Demand doubled, but production failed to keep pace with it.",
+      "trap": "touch · 保持联系用 keep in touch with。progress · 取得进步用 make progress。track · 掌握动态用 keep track of"
+    },
+    {
+      "title": "2. sting / bite / scratch",
+      "rule": "蜜蜂蜇用 sting，蚊虫叮咬常用 bite，爪子抓伤用 scratch。",
+      "example": "A wasp stung me on the wrist.",
+      "trap": "sting 的过去式和过去分词都是 stung。stick 则变成 stuck。"
+    },
+    {
+      "title": "3. rewarding / lucrative · 成就感与金钱回报",
+      "rule": "unpaid 排除高收入，学生的进步带来精神满足，故用 rewarding。",
+      "example": "The unpaid tutoring was deeply rewarding because I could see my pupils gaining confidence.",
+      "trap": "payable · 款项应付的。lucrative · 报酬丰厚的。grateful · 感激的，描述人"
+    },
+    {
+      "title": "4. alike / similar / like",
+      "rule": "两者相像用 be alike，说像谁用 be like sb 或 be similar to sb。",
+      "example": "The keys look so much alike that I can’t tell them apart.",
+      "trap": "similar 可放在名词前。区分两者还可用 tell A from B。"
+    },
+    {
+      "title": "5. powerful / potent / vigorous",
+      "rule": "powerful 和 potent 都能形容效力强。vigorous 强调动作有力、精力充沛。",
+      "example": "The team launched a vigorous campaign.",
+      "trap": "influential 指影响力大，常修饰人物或著作。hardly 表几乎不。"
+    },
+    {
+      "title": "6. flutter / flicker",
+      "rule": "翅膀轻快扑动或旗帜飘动用 flutter，光线忽明忽暗用 flicker。",
+      "example": "A curtain fluttered as the candle flickered.",
+      "trap": "hover 悬停，glide 滑行，glare at 怒视。"
+    },
+    {
+      "title": "7. drop a subtle hint",
+      "rule": "drop a hint 表示暗示。subtle 表含蓄、不易察觉，字母 b 不发音。",
+      "example": "Jo dropped a subtle hint about her birthday.",
+      "trap": "a delicate issue 是需要谨慎处理的问题，a fine distinction 是细微区别。"
+    },
+    {
+      "title": "8. speak one’s mind",
+      "rule": "直言自己的想法。frank 侧重坦率，straightforward 侧重表达直接。",
+      "example": "She spoke her mind in a frank but courteous manner.",
+      "trap": "两者都能修饰 manner。honest 强调诚实，sincere 强调真心。"
+    },
+    {
+      "title": "10. 评价、颜色与材质",
+      "rule": "多项修饰语通常先表达主观评价，再写颜色，材质靠近名词。",
+      "example": "She picked a lovely green wool scarf.",
+      "trap": "lovely 评价整体，green 指颜色，wool 说明材质。"
+    },
+    {
+      "title": "12. exposure to / undergo changes",
+      "rule": "exposure to 表接触或暴露于某物。experience 和 undergo 都可表示经历变化。",
+      "example": "After years of exposure to sunlight, the fabric underwent a change in colour.",
+      "trap": "undergo 的过去式是 underwent，过去分词是 undergone。"
+    },
+    {
+      "title": "13. glimpse / glance · 短暂看见与主动瞥视",
+      "rule": "缝隙和熄灯限制了视野与时间。catch a glimpse of 指短暂看见。",
+      "example": "Through a gap in the curtains, I caught a glimpse of the dancer before the lights went out.",
+      "trap": "glance · 主动瞥一眼用 glance at。stare · 盯着看。gaze · 长时间凝视"
+    },
+    {
+      "title": "14. for a living · 以某事谋生",
+      "rule": "修复古书是收入来源。do something for a living 指以这项工作谋生。",
+      "example": "When asked what she did for a living, Eva said she restored old books.",
+      "trap": "career · 职业生涯。profession · 专业职业。business · 商业活动"
+    },
+    {
+      "title": "16. There is no point in doing",
+      "rule": "做某事没有意义。in 可以省略，复习时按这个结构记。",
+      "example": "There is no point in blaming the receptionist.",
+      "trap": "疑问句可说 What’s the point of blaming her? 不要把这里的 of 搬到前一个结构中。"
+    },
+    {
+      "title": "18. prevalent / latent · 普遍存在与潜伏",
+      "rule": "nearly every shop 表示覆盖范围广。prevalent 强调某地普遍存在的现象。",
+      "example": "Nearly every shop now accepts mobile payments. The practice is prevalent across the city.",
+      "trap": "latent · 潜在的。patent · 显而易见的。violent · 暴力的"
+    },
+    {
+      "title": "19. in no case",
+      "rule": "绝不。放在句首时，助动词或情态动词移到主语前。",
+      "example": "In no case should staff share passwords.",
+      "trap": "in any case 表无论如何，in case 表以防，两者本身不触发否定倒装。"
+    },
+    {
+      "title": "20. no matter what … may have done",
+      "rule": "让步从句中，may have done 表示此前可能做过某事。",
+      "example": "No matter what you may have heard, listen to both sides.",
+      "trap": "must have done 强调推断把握大。should have done 可表示过去本应做。"
+    },
+    {
+      "title": "21. be patient with",
+      "rule": "对某人有耐心。失去耐心说 lose patience with sb。",
+      "example": "Please be patient with new volunteers.",
+      "trap": "try someone’s patience 是考验某人的耐心，patient 是形容词，patience 是名词。"
+    },
+    {
+      "title": "22. set about doing · 着手做",
+      "rule": "recruiting 是动名词。set about 后直接接动名词，也可改成 set out to recruit。",
+      "example": "With the budget approved, we set about recruiting volunteers.",
+      "trap": "out · 开始做需接 to do。up · 建立机构或安排活动。aside · 留出时间或钱"
+    },
+    {
+      "title": "23. in terms of · 就某一指标而言",
+      "rule": "先比较价格，再换成续航这一指标。in terms of 引出比较的方面。",
+      "example": "The two models cost the same, but in terms of battery life, the smaller one wins.",
+      "trap": "in place of · 代替。by means of · 借助手段。in spite of · 尽管，需有让步关系"
+    },
+    {
+      "title": "24. object to doing",
+      "rule": "反对某事。to 是介词，可接名词或动名词。",
+      "example": "Residents objected to closing the park.",
+      "trap": "同义表达有 oppose closing 和 be opposed to closing。oppose 直接接宾语。"
+    },
+    {
+      "title": "28. know sb by sight · 只觉得面熟",
+      "rule": "never spoken 说明仅凭外貌认得。know someone by sight 即见面能认出。",
+      "example": "I know our new librarian by sight, though we have never spoken.",
+      "trap": "in · in sight 在视野内。from · disappear from sight 从视野里消失。on · on sight 一见就"
+    },
+    {
+      "title": "29. influence / affect / effect",
+      "rule": "have an influence on 和 have an effect on 都表示对某事有影响。",
+      "example": "Sleep affects concentration and has an influence on memory.",
+      "trap": "affect 作动词直接接宾语。effect 作动词时可表示促成，如 effect a change。"
+    },
+    {
+      "title": "30. shortage / vacancy · 供应不足与具体空缺",
+      "rule": "两名司机无法满足十辆车的用人需求。a driver shortage 强调供不应求。",
+      "example": "With only two drivers available for ten buses, the company faces a driver shortage.",
+      "trap": "rarity · 稀有事物。vacancy · 具体空缺职位。decline · 下降，需有前后比较"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "call it a day",
+      "stem": "We can finish tomorrow. Let’s call it a ____.",
+      "options": [
+        "break",
+        "day",
+        "rest",
+        "stop"
+      ],
+      "answer": 1,
+      "translation": "我们可以明天做完，今天就到这儿吧。",
+      "explanation": "tomorrow 说明工作留待明天继续。call it a day 指停止今天的工作。",
+      "rationale": [
+        "休息用 take a break",
+        "今天收工",
+        "休息用 have a rest",
+        "叫停用 put a stop to"
+      ]
+    },
+    {
+      "focus": "bored to death",
+      "stem": "The talk was so repetitive that I was ____ to death and started counting ceiling tiles.",
+      "options": [
+        "boring",
+        "bore",
+        "bored",
+        "boredom"
+      ],
+      "answer": 2,
+      "translation": "讲话不断重复，我无聊得开始数天花板上的砖。",
+      "explanation": "数砖体现听众的无聊感。人感到无聊用 bored，to death 加强程度。",
+      "rationale": [
+        "形容令人无聊的人或事",
+        "动词原形或可数名词",
+        "描述听众的感受",
+        "名词，表示无聊"
+      ]
+    },
+    {
+      "focus": "sound judgment",
+      "stem": "In “The panel showed sound judgment”, sound is closest to ____.",
+      "options": [
+        "sensible",
+        "audible",
+        "severe",
+        "rapid"
+      ],
+      "answer": 0,
+      "translation": "评审组表现出了明智的判断力。",
+      "explanation": "sound 修饰判断时表示明智、有根据。同义用法还有 sound advice 和 sound reasoning。",
+      "rationale": [
+        "明智合理的",
+        "听得见的",
+        "严厉的",
+        "迅速的"
+      ]
+    },
+    {
+      "focus": "bring out",
+      "stem": "A good mentor brings ____ the best in a shy student.",
+      "options": [
+        "about",
+        "up",
+        "along",
+        "out"
+      ],
+      "answer": 3,
+      "translation": "好导师能激发害羞学生最好的一面。",
+      "explanation": "the best in someone 指一个人的潜在长处。bring out 表示让这些长处显现。",
+      "rationale": [
+        "bring about changes 引起变化",
+        "bring up a topic 提出话题",
+        "bring along a friend 带朋友同行",
+        "bring out the best in 激发长处"
+      ]
+    },
+    {
+      "focus": "make oneself understood",
+      "stem": "Without a shared language, we used sketches to make ourselves ____.",
+      "options": [
+        "understanding",
+        "understood",
+        "understand",
+        "to understand"
+      ],
+      "answer": 1,
+      "translation": "我们语言不通，便画草图让对方明白我们的意思。",
+      "explanation": "理解我们的是对方。ourselves 是被理解的对象，故用过去分词 understood 作宾补。",
+      "rationale": [
+        "现在分词表达主动",
+        "过去分词表达被动",
+        "原形会变成让自己去理解",
+        "主动使役结构不用带 to 的不定式"
+      ]
+    },
+    {
+      "focus": "If only",
+      "stem": "We missed the last train yesterday. If only we ____ earlier!",
+      "options": [
+        "leave",
+        "will leave",
+        "had left",
+        "are leaving"
+      ],
+      "answer": 2,
+      "translation": "昨天没赶上末班车。要是当时早点出发就好了！",
+      "explanation": "yesterday 和 missed 表明结果已无法改变，If only 后用过去完成时回顾未实现的愿望。",
+      "rationale": [
+        "一般现在时",
+        "将来时",
+        "过去未实现的愿望",
+        "正在进行的动作"
+      ]
+    },
+    {
+      "focus": "Be it … or …",
+      "stem": "____ it large or small, every donation helps.",
+      "options": [
+        "Be",
+        "Has",
+        "Does",
+        "Is"
+      ],
+      "answer": 0,
+      "translation": "每一笔捐款无论多少都有用。",
+      "explanation": "large or small 列出两种情况，主句结论不变。Be it … or … 是正式让步结构，相当于 Whether it is … or …。",
+      "rationale": [
+        "原形 be 前置表让步",
+        "has 不能直接接这组形容词",
+        "does 后缺实义动词",
+        "疑问句语序不能直接作让步从句"
+      ]
+    },
+    {
+      "focus": "keep pace with",
+      "stem": "Demand doubled, but production failed to keep ____ with it.",
+      "options": [
+        "touch",
+        "progress",
+        "track",
+        "pace"
+      ],
+      "answer": 3,
+      "translation": "需求翻番，生产却没跟上。",
+      "explanation": "doubled 提示比较增长速度。keep pace with 指以相应的速度发展。",
+      "rationale": [
+        "保持联系用 keep in touch with",
+        "取得进步用 make progress",
+        "掌握动态用 keep track of",
+        "跟上增长速度"
+      ]
+    },
+    {
+      "focus": "rewarding / lucrative",
+      "stem": "The unpaid tutoring was deeply ____ because I could see my pupils gaining confidence.",
+      "options": [
+        "payable",
+        "lucrative",
+        "rewarding",
+        "grateful"
+      ],
+      "answer": 2,
+      "translation": "看到学生越来越自信，我觉得无偿辅导很有成就感。",
+      "explanation": "unpaid 排除高收入，学生的进步带来精神满足，故用 rewarding。",
+      "rationale": [
+        "款项应付的",
+        "报酬丰厚的",
+        "给人满足感的",
+        "感激的，描述人"
+      ]
+    },
+    {
+      "focus": "glimpse / glance",
+      "stem": "Through a gap in the curtains, I caught a ____ of the dancer before the lights went out.",
+      "options": [
+        "glimpse",
+        "glance",
+        "stare",
+        "gaze"
+      ],
+      "answer": 0,
+      "translation": "熄灯前，我从幕布缝里瞥见了舞者。",
+      "explanation": "缝隙和熄灯限制了视野与时间。catch a glimpse of 指短暂看见。",
+      "rationale": [
+        "短暂看到",
+        "主动瞥一眼用 glance at",
+        "盯着看",
+        "长时间凝视"
+      ]
+    },
+    {
+      "focus": "for a living",
+      "stem": "When asked what she did for a ____, Eva said she restored old books.",
+      "options": [
+        "career",
+        "living",
+        "profession",
+        "business"
+      ],
+      "answer": 1,
+      "translation": "有人问伊娃靠什么谋生，她说自己修复古书。",
+      "explanation": "修复古书是收入来源。do something for a living 指以这项工作谋生。",
+      "rationale": [
+        "职业生涯",
+        "生计",
+        "专业职业",
+        "商业活动"
+      ]
+    },
+    {
+      "focus": "prevalent / latent",
+      "stem": "Nearly every shop now accepts mobile payments. The practice is ____ across the city.",
+      "options": [
+        "latent",
+        "patent",
+        "violent",
+        "prevalent"
+      ],
+      "answer": 3,
+      "translation": "如今几乎每家店都接受移动支付，这种做法在全市很普遍。",
+      "explanation": "nearly every shop 表示覆盖范围广。prevalent 强调某地普遍存在的现象。",
+      "rationale": [
+        "潜在的",
+        "显而易见的",
+        "暴力的",
+        "普遍的"
+      ]
+    },
+    {
+      "focus": "set about doing",
+      "stem": "With the budget approved, we set ____ recruiting volunteers.",
+      "options": [
+        "about",
+        "out",
+        "up",
+        "aside"
+      ],
+      "answer": 0,
+      "translation": "预算获批后，我们着手招募志愿者。",
+      "explanation": "recruiting 是动名词。set about 后直接接动名词，也可改成 set out to recruit。",
+      "rationale": [
+        "着手做某事",
+        "开始做需接 to do",
+        "建立机构或安排活动",
+        "留出时间或钱"
+      ]
+    },
+    {
+      "focus": "in terms of",
+      "stem": "The two models cost the same, but ____ battery life, the smaller one wins.",
+      "options": [
+        "in place of",
+        "by means of",
+        "in terms of",
+        "in spite of"
+      ],
+      "answer": 2,
+      "translation": "两款价格相同，就续航而言，小款更胜一筹。",
+      "explanation": "先比较价格，再换成续航这一指标。in terms of 引出比较的方面。",
+      "rationale": [
+        "代替",
+        "借助手段",
+        "就某方面而言",
+        "尽管，需有让步关系"
+      ]
+    },
+    {
+      "focus": "know sb by sight",
+      "stem": "I know our new librarian ____ sight, though we have never spoken.",
+      "options": [
+        "in",
+        "by",
+        "from",
+        "on"
+      ],
+      "answer": 1,
+      "translation": "我对新来的图书管理员有些面熟，虽然从没说过话。",
+      "explanation": "never spoken 说明仅凭外貌认得。know someone by sight 即见面能认出。",
+      "rationale": [
+        "in sight 在视野内",
+        "凭外貌认得",
+        "disappear from sight 从视野里消失",
+        "on sight 一见就"
+      ]
+    },
+    {
+      "focus": "shortage / vacancy",
+      "stem": "With only two drivers available for ten buses, the company faces a driver ____.",
+      "options": [
+        "rarity",
+        "vacancy",
+        "decline",
+        "shortage"
+      ],
+      "answer": 3,
+      "translation": "十辆车只有两名司机可用，公司面临司机短缺。",
+      "explanation": "两名司机无法满足十辆车的用人需求。a driver shortage 强调供不应求。",
+      "rationale": [
+        "稀有事物",
+        "具体空缺职位",
+        "下降，需有前后比较",
+        "供应不足"
+      ]
+    }
+  ]
+}
