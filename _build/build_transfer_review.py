@@ -23,6 +23,7 @@ META = [
     ("动词搭配、主谓一致与分词的逻辑主语", ["nonfinite","subjunctive","comparison"]),
     ("词义辨析与固定搭配", ["nonfinite","subjunctive"]),
     ("词汇辨析、固定搭配与错题巩固", ["nonfinite","subjunctive","inversion"]),
+    ("词义辨析、固定搭配与分词结构", ["nonfinite","subjunctive","inversion"]),
 ]
 def text(x):
     return isinstance(x, str) and x.strip()

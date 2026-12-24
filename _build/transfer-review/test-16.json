@@ -1,0 +1,491 @@
+{
+  "name": "Test 12 · 85–87 页",
+  "notes": [
+    {
+      "title": "10. vocal / verbal",
+      "rule": "vocal 指公开表达立场，常见 a vocal minority，对照 the silent majority。",
+      "example": "She became a vocal opponent of the merger.",
+      "trap": "verbal 强调语言形式，如 verbal agreement 口头协议。"
+    },
+    {
+      "title": "11. so long as / as far as",
+      "rule": "so long as 和 as long as 都可引出条件，意为只要。",
+      "example": "You can borrow it so long as you return it by Friday.",
+      "trap": "as far as I know 限定认知范围。in case 表以防。"
+    },
+    {
+      "title": "15. reinforce / multiply",
+      "rule": "reinforce a belief 强化信念。两种趋势相互推动可说 reinforce each other。",
+      "example": "Trust and cooperation reinforce each other.",
+      "trap": "multiply 强调数量倍增。the one reinforcing the other 中 the one 是分词的逻辑主语。"
+    },
+    {
+      "title": "19. with + 名词 + doing",
+      "rule": "名词主动发出动作，用现在分词。若描述被动结果，可用过去分词。",
+      "example": "With the sun setting, we headed home.",
+      "trap": "若用 as 或 since，补出谓语，如 As the sun was setting。"
+    },
+    {
+      "title": "28. wish 与现在事实相反",
+      "rule": "希望眼下情况不同，用过去式。强调正在持续的状态可用 were doing。",
+      "example": "I wish I were studying abroad right now.",
+      "trap": "对照 Test 11 的 If only I had left earlier，后悔过去用 had done。would 常表示盼望某种改变。"
+    },
+    {
+      "title": "30. a burst of anger",
+      "rule": "一阵情绪或声音突然爆发，用 a burst of anger、laughter 或 applause。",
+      "example": "A burst of applause filled the hall.",
+      "trap": "burst into tears 和 burst out crying 都是突然哭起来。split 指裂口或分歧。"
+    },
+    {
+      "title": "1. count on / draw on",
+      "rule": "count on 指望、依靠。bear in mind 意为牢记。",
+      "example": "Don’t count on a reply tonight.",
+      "trap": "draw on experience 是利用经验。hang on 可表示稍等。"
+    },
+    {
+      "title": "2. all the information",
+      "rule": "information 表信息时不可数。特指时可说 all the information 或 all of the information。",
+      "example": "I found all the information we needed.",
+      "trap": "一条信息用 a piece of information。all of 后接普通名词时注意限定词。"
+    },
+    {
+      "title": "3. Not until 倒装",
+      "rule": "Not until 引导的时间状语前置，主句部分倒装，从句照常排列。",
+      "example": "Not until the lights came on did I recognise him.",
+      "trap": "强调句 It was not until … that … 中 that 后用正常语序。"
+    },
+    {
+      "title": "4. be content to do",
+      "rule": "满足于做某事。接名词常用 be content with。",
+      "example": "She wasn’t content to watch from the sidelines.",
+      "trap": "content 作形容词重音在后，作名词表示内容时重音在前。"
+    },
+    {
+      "title": "5. maintain / exaggerate",
+      "rule": "maintain that 表坚持认为。exaggerate 表夸大程度或事实。",
+      "example": "They maintain that the risks have been exaggerated.",
+      "trap": "overestimate 高估，understate 轻描淡写。medium 表媒介，复数常用 media。"
+    },
+    {
+      "title": "6. go unnoticed",
+      "rule": "go 加过去分词形式的形容词，常表示某事一直未得到处理或关注。",
+      "example": "The error went unnoticed for weeks.",
+      "trap": "go unrecorded 未被记录，go unanswered 未获回应。did not go unnoticed 表有人注意到了。"
+    },
+    {
+      "title": "7. have no objection to doing",
+      "rule": "不介意做某事。与 object to doing 一样，to 是介词。",
+      "example": "I have no objection to meeting again.",
+      "trap": "having done 强调此前已发生，约定下一次会面用 meeting。"
+    },
+    {
+      "title": "8. status / stature",
+      "rule": "social status 指社会地位。stature 可指身高或声望。",
+      "example": "The prize raised her international stature.",
+      "trap": "statue 雕像，statute 成文法，the status quo 现状。"
+    },
+    {
+      "title": "9. adequate / ample",
+      "rule": "adequate 表足以满足要求，ample 强调绰绰有余。",
+      "example": "We had adequate time to check the figures.",
+      "trap": "accurate 强调准确。make a purchase 购物，change one’s mind 改变主意。"
+    },
+    {
+      "title": "12. scarce / short",
+      "rule": "资源本身稀缺用 scarce，某人缺某物用 be short of。",
+      "example": "Fresh fruit was scarce that winter.",
+      "trap": "也可说 in short supply。scarcity 和 shortage 都可描述短缺。"
+    },
+    {
+      "title": "13. seeing that",
+      "rule": "seeing that 可引出理由，意为既然、考虑到。",
+      "example": "Seeing that the hall was empty, we left.",
+      "trap": "given that 和 now that 也可引出原因。to see 常引出目的。"
+    },
+    {
+      "title": "14. comparable to / with",
+      "rule": "先还原为 B is comparable to A，再把 A 换成 which，得到 to which。",
+      "example": "We need a standard to which both samples are comparable.",
+      "trap": "comparable with 也成立。subsequently 表随后。"
+    },
+    {
+      "title": "16. about there being",
+      "rule": "介词后用 there being 表存在，整个结构作介词宾语。",
+      "example": "They worried about there being too few seats.",
+      "trap": "去掉 about 可以说 They worried that there would be too few seats。"
+    },
+    {
+      "title": "17. leave sb exhausted",
+      "rule": "leave 加宾语和补语表示使某人处于某种状态。",
+      "example": "The long climb left us exhausted.",
+      "trap": "exhausted 形容人的感受，exhausting 形容令人疲惫的事。leave sb waiting 让人一直等。"
+    },
+    {
+      "title": "18. when / while",
+      "rule": "when 可引出某一时刻发生的新事件。while 常强调一段持续时间。",
+      "example": "I was halfway home when the bus caught up with me.",
+      "trap": "catch up with 追上，keep up with 保持同样速度。"
+    },
+    {
+      "title": "20. hand down",
+      "rule": "家族物件或传统代代相传用 hand down。",
+      "example": "This recipe was handed down by my grandmother.",
+      "trap": "hand over 移交，hand out 分发，hand round 传阅。heirloom 指传家宝。"
+    },
+    {
+      "title": "21. leave a lasting impression on",
+      "rule": "给某人留下持久印象。lasting 强调影响延续至今。",
+      "example": "His kindness left a lasting impression on me.",
+      "trap": "lively 生动的，durable 耐用的。be impressed by 表对某事印象深刻。"
+    },
+    {
+      "title": "22. insist that sb not do",
+      "rule": "坚决要求时用动词原形，否定用 not do 或 should not do。",
+      "example": "The editor insisted that we not publish the draft.",
+      "trap": "坚持认为某事属实时按实际时态表达，如 He insisted that he was right。"
+    },
+    {
+      "title": "23. spare tyre",
+      "rule": "备用轮胎。pump up a tyre 表给轮胎打气。",
+      "example": "We checked the spare tyre before setting off.",
+      "trap": "extra 强调额外，spare 强调留作备用。spare no effort 不遗余力。"
+    },
+    {
+      "title": "24. consistent / continuous / continual",
+      "rule": "consistent 强调一贯或相符。be consistent with 表与……一致。",
+      "example": "The results are consistent with our prediction.",
+      "trap": "continuous rain 连绵不停的雨，continual interruptions 反复打断。considerate 体贴的。"
+    },
+    {
+      "title": "25. rise by / rise to",
+      "rule": "by 引出变化幅度，to 引出最终数值。",
+      "example": "Attendance rose by 20%, from 50 to 60.",
+      "trap": "比例从 10% 到 15% 是上升 5 个百分点，相对增长 50%。"
+    },
+    {
+      "title": "26. in that",
+      "rule": "说明某项评价成立的具体原因或方面，可译为在于。",
+      "example": "The tool is useful in that it flags duplicate entries.",
+      "trap": "so that 引出目的或结果。relative merits 指各自相对的优点。"
+    },
+    {
+      "title": "27. optimistic about",
+      "rule": "对前景持乐观态度。chances of doing 指做成某事的可能性。",
+      "example": "She is optimistic about her chances of qualifying.",
+      "trap": "pessimistic 悲观的，optional 可选的。outstanding 还可指未解决的。"
+    },
+    {
+      "title": "29. critical of / critical to",
+      "rule": "be critical of 表对某事持批评态度，be critical to 表对某事至关重要。",
+      "example": "The coach was critical of our defence.",
+      "trap": "in critical condition 表情况危急。critical thinking 强调分析和评估。"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "vocal / verbal",
+      "stem": "Only five residents spoke publicly, but this ____ minority dominated the debate.",
+      "options": [
+        "verbal",
+        "vocal",
+        "silent",
+        "passive"
+      ],
+      "answer": 1,
+      "translation": "只有五位居民公开发言，这少数积极发声的人却主导了辩论。",
+      "explanation": "spoke publicly 和 dominated 指向主动表达立场的 vocal。",
+      "rationale": [
+        "强调语言形式",
+        "公开发声",
+        "与发言矛盾",
+        "被动与主导辩论不符"
+      ]
+    },
+    {
+      "focus": "so long as / as far as",
+      "stem": "You may renew the loan ____ no one else has reserved the book.",
+      "options": [
+        "as far as",
+        "rather than",
+        "in case",
+        "so long as"
+      ],
+      "answer": 3,
+      "translation": "只要没人预约这本书，你就能续借。",
+      "explanation": "无人预约是允许续借的条件，so long as 相当于 provided that。",
+      "rationale": [
+        "限定范围",
+        "不能这样连接两个分句",
+        "以防某事发生",
+        "设定续借条件"
+      ]
+    },
+    {
+      "focus": "reinforce / multiply",
+      "stem": "The second witness gave the same account, further ____ our belief that the gate was open.",
+      "options": [
+        "reinforcing",
+        "multiplying",
+        "emphasizing",
+        "replacing"
+      ],
+      "answer": 0,
+      "translation": "第二位证人陈述一致，让我们更加相信门当时开着。",
+      "explanation": "证词一致让已有判断更可信，reinforce a belief 表加强信念。",
+      "rationale": [
+        "增强确信程度",
+        "强调数量成倍增长",
+        "突出某个观点",
+        "替换已有判断"
+      ]
+    },
+    {
+      "focus": "with + 名词 + doing",
+      "stem": "____ the clock ticking loudly, I found it hard to concentrate.",
+      "options": [
+        "Since",
+        "As",
+        "With",
+        "Although"
+      ],
+      "answer": 2,
+      "translation": "时钟滴答声很响，我很难集中精力。",
+      "explanation": "ticking 前没有 was，the clock ticking loudly 是 with 引出的复合结构。",
+      "rationale": [
+        "引出原因从句需要谓语",
+        "可改成 As the clock was ticking",
+        "名词加主动分词",
+        "让步从句缺少谓语"
+      ]
+    },
+    {
+      "focus": "wish 与现在事实相反",
+      "stem": "I’m stuck in a queue. I wish I ____ on the beach right now.",
+      "options": [
+        "had relaxed",
+        "were relaxing",
+        "will relax",
+        "would have relaxed"
+      ],
+      "answer": 1,
+      "translation": "我困在队伍里，真希望此刻正在海滩上休息。",
+      "explanation": "right now 和排队的现实形成对照。对眼下正在进行的情形表达愿望，用 were relaxing。",
+      "rationale": [
+        "回顾过去",
+        "与当前状态相反",
+        "一般将来时",
+        "假设过去的结果"
+      ]
+    },
+    {
+      "focus": "a burst of anger",
+      "stem": "The comedian’s last line drew a sudden ____ of laughter.",
+      "options": [
+        "split",
+        "blast",
+        "attack",
+        "burst"
+      ],
+      "answer": 3,
+      "translation": "喜剧演员最后一句话引发了一阵大笑。",
+      "explanation": "观众同时笑出来，用 a burst of laughter 描写突然响起的笑声。",
+      "rationale": [
+        "裂口或分歧",
+        "常指爆炸或强烈气流",
+        "常指攻击或病症发作",
+        "突然爆发的一阵笑声"
+      ]
+    },
+    {
+      "focus": "count on / draw on",
+      "stem": "We can ____ Leo to keep his promise. He has never let us down.",
+      "options": [
+        "wait on",
+        "draw on",
+        "count on",
+        "hang on"
+      ],
+      "answer": 2,
+      "translation": "我们可以相信利奥会守诺，他从没让我们失望过。",
+      "explanation": "never let us down 表明人可靠，用 count on sb to do。",
+      "rationale": [
+        "服侍或等待",
+        "利用某种资源",
+        "指望某人做某事",
+        "稍等或坚持"
+      ]
+    },
+    {
+      "focus": "go unnoticed",
+      "stem": "Despite three reminders, my email went ____.",
+      "options": [
+        "unanswered",
+        "unanswering",
+        "to answer",
+        "answering"
+      ],
+      "answer": 0,
+      "translation": "尽管催了三次，我的邮件仍未获回复。",
+      "explanation": "邮件是被回复的对象。went unanswered 表示一直无人回复。",
+      "rationale": [
+        "未得到回复",
+        "邮件不能主动答复",
+        "不定式不能描述此状态",
+        "主动分词方向不合"
+      ]
+    },
+    {
+      "focus": "have no objection to doing",
+      "stem": "Would you have any objection ____ the session until Friday?",
+      "options": [
+        "to postpone",
+        "for postponing",
+        "to postponing",
+        "of postponing"
+      ],
+      "answer": 2,
+      "translation": "你介意把这次会议推迟到周五吗？",
+      "explanation": "objection 后接介词 to，推迟会议这一动作要用 postponing。",
+      "rationale": [
+        "误把 to 当不定式标记",
+        "介词应为 to",
+        "介词加动名词",
+        "of 无法引出此处的反对对象"
+      ]
+    },
+    {
+      "focus": "about there being",
+      "stem": "We prepared extra chairs in case of ____ more guests than expected.",
+      "options": [
+        "there being",
+        "there are",
+        "there be",
+        "there will be"
+      ],
+      "answer": 0,
+      "translation": "我们多备了椅子，以防客人超过预期。",
+      "explanation": "in case of 末尾有介词 of，后接 there being。去掉 of 才能直接接 there are。",
+      "rationale": [
+        "动名词结构",
+        "完整分句不能直接接 of",
+        "缺少非谓语标记",
+        "将来时分句不能直接接 of"
+      ]
+    },
+    {
+      "focus": "hand down",
+      "stem": "The craft has been handed ____ from generation to generation for centuries.",
+      "options": [
+        "out",
+        "down",
+        "over",
+        "round"
+      ],
+      "answer": 1,
+      "translation": "这门手艺已经传承了几个世纪。",
+      "explanation": "from generation to generation 表明跨代传承，选 handed down。",
+      "rationale": [
+        "分发给多人",
+        "代代相传",
+        "移交控制权",
+        "在人群中传递"
+      ]
+    },
+    {
+      "focus": "spare tyre",
+      "stem": "I keep a ____ key with my neighbour in case I lock myself out.",
+      "options": [
+        "vacant",
+        "temporary",
+        "loose",
+        "spare"
+      ],
+      "answer": 3,
+      "translation": "我在邻居家留了一把备用钥匙，以防被锁在门外。",
+      "explanation": "in case 指出预留钥匙是为了应急，spare key 表备用钥匙。",
+      "rationale": [
+        "空置的",
+        "临时的",
+        "松动或未固定的",
+        "留作备用"
+      ]
+    },
+    {
+      "focus": "consistent / continuous / continual",
+      "stem": "The two accounts agree in every detail. One is entirely ____ with the other.",
+      "options": [
+        "continual",
+        "continuous",
+        "considerate",
+        "consistent"
+      ],
+      "answer": 3,
+      "translation": "两份陈述细节完全吻合，彼此一致。",
+      "explanation": "agree in every detail 指内容相符，用 consistent with。",
+      "rationale": [
+        "反复出现",
+        "持续不中断",
+        "体贴周到",
+        "彼此相符"
+      ]
+    },
+    {
+      "focus": "rise by / rise to",
+      "stem": "Output rose ____ 25%, from 80 units to 100.",
+      "options": [
+        "to",
+        "by",
+        "at",
+        "for"
+      ],
+      "answer": 1,
+      "translation": "产量由80件增至100件，增长了25%。",
+      "explanation": "增长20件，除以原来的80件得25%，变化幅度用 by。",
+      "rationale": [
+        "应接终值100",
+        "引出相对增幅",
+        "可用于 at a rate of",
+        "不引出变化幅度"
+      ]
+    },
+    {
+      "focus": "in that",
+      "stem": "The two editions differ ____ only the newer one contains an index.",
+      "options": [
+        "in that",
+        "so that",
+        "provided that",
+        "even if"
+      ],
+      "answer": 0,
+      "translation": "两版的区别在于只有新版带索引。",
+      "explanation": "索引说明具体差别，differ in that 后接描述差异的完整分句。",
+      "rationale": [
+        "说明差异所在",
+        "目的或结果",
+        "条件",
+        "让步"
+      ]
+    },
+    {
+      "focus": "critical of / critical to",
+      "stem": "The reviewer was highly critical ____ the novel’s abrupt ending.",
+      "options": [
+        "at",
+        "to",
+        "of",
+        "for"
+      ],
+      "answer": 2,
+      "translation": "评论者对小说突兀的结尾颇有微词。",
+      "explanation": "评论者对结尾提出批评，评价对象用 of 引出。",
+      "rationale": [
+        "at 不搭配该批评义",
+        "to 常表示至关重要",
+        "引出受批评对象",
+        "for 可用于关键性含义"
+      ]
+    }
+  ]
+}
