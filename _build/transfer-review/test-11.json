@@ -134,7 +134,7 @@
       ],
       "answer": 1,
       "translation": "声音太轻，没人能听清。",
-      "explanation": "it 已作 hear 的宾语，that 引出结果。第1题按书选 D。对比 such a box as I could not move，as 已作 move 的宾语。",
+      "explanation": "声音太轻，结果没人听清。hear 已有宾语 it，空格只需连接结果从句，用 such + 名词短语 + that。",
       "rationale": [
         "as 作宾语会与 it 重复",
         "it 已作 hear 的宾语，that 引出结果",
@@ -172,7 +172,7 @@
       ],
       "answer": 0,
       "translation": "看见烟后，伊娃呼救了。",
-      "explanation": "交代呼救的背景，逻辑主语是 Eva。Hearing 后面的内容是它的宾语，整个短语在主句中作状语。",
+      "explanation": "看到烟的人和求助的人都是 Eva。Seeing the smoke 交代她求助的背景，整个分词短语作状语。",
       "rationale": [
         "交代呼救的背景，逻辑主语是 Eva",
         "没有动词支配整个短语",
@@ -210,7 +210,7 @@
       ],
       "answer": 1,
       "translation": "米娅昨晚一定打过电话，对吧？",
-      "explanation": "last night 锁定过去，called 对应 did。先还原为 Leo left yesterday。无明确过去时间且关注现在结果时可用 hasn’t he。",
+      "explanation": "must have called 是对过去的推测。last night 将事件定位到昨晚，还原成 Mia called last night，肯定陈述后接否定反问 didn’t she。",
       "rationale": [
         "这里是推测",
         "last night 锁定过去，called 对应 did",
@@ -229,7 +229,7 @@
       ],
       "answer": 2,
       "translation": "一项耗资巨大的医学研究项目。",
-      "explanation": "medical research 修饰 project，costly 评价整体。第6题 career-related 标明教育类别，fragmented 和 underfunded 并列描述现状。",
+      "explanation": "medical research 是完整的领域名，修饰 project。costly 评价整个医学研究项目，放在这个组合前面。",
       "rationale": [
         "costly 拆开领域名称",
         "类别顺序颠倒",
@@ -248,7 +248,7 @@
       ],
       "answer": 0,
       "translation": "他们修复了一座墙上绘有古地图的小教堂。",
-      "explanation": "whose walls 即 the walls of the chapel。原题 under whose roof 前置，后面 lives 的主语是 a large family。",
+      "explanation": "地图画在教堂的墙上。on whose walls 相当于 on the walls of the chapel，whose 表示所属，也能指物。",
       "rationale": [
         "whose walls 即 the walls of the chapel",
         "which 单独无法表示所属",
@@ -267,7 +267,7 @@
       ],
       "answer": 3,
       "translation": "雾有时会带来危险。",
-      "explanation": "表示某些情况下可能有危险。第8题的倒装强调程度，can 的功能仍是表达可能性。",
+      "explanation": "雾在某些情况下可能造成危险。can 在这里表达一般可能性，没有人向谁授予许可。",
       "rationale": [
         "没有授予许可",
         "没有强制要求",
@@ -286,7 +286,7 @@
       ],
       "answer": 1,
       "translation": "他自称理解这套理论。",
-      "explanation": "只转述其说法，未证实真假。第9题若按语义勉强选 C，是自称能记住。句法上不定式是动词补足语，本身不表示能力。",
+      "explanation": "profess to understand 表示自称理解。说话人只转述他的说法，未确认他是否真的理解理论。",
       "rationale": [
         "没有拒绝之意",
         "只转述其说法，未证实真假",
@@ -305,7 +305,7 @@
       ],
       "answer": 2,
       "translation": "新水箱的深度是旧水箱的两倍。",
-      "explanation": "twice 放在完整的 as…as 前。as twice big as 语序错误。表达两倍优先用 twice as big as，避免 twice bigger than 的歧义。",
+      "explanation": "比较水箱的深度，先构成 as deep as，再把倍数 twice 放在整个结构之前。",
       "rationale": [
         "倍数需前置",
         "as 与 than 混用",
@@ -381,7 +381,7 @@
       ],
       "answer": 2,
       "translation": "委员会因欺诈吊销了她已有的执照。",
-      "explanation": "existing 表明已经发证，故用 revoke。reject an application 是拒绝申请。have sth done 也可表示遭遇某事。",
+      "explanation": "existing licence 表明执照已发放。因欺诈撤销现有执照用 revoke，拒绝新的申请才用 reject an application。",
       "rationale": [
         "evict 驱逐住户",
         "evacuate 疏散人员",
@@ -400,7 +400,7 @@
       ],
       "answer": 0,
       "translation": "涨薪提振了信心，也帮助抵消了账单上涨的影响。",
-      "explanation": "信心被提振，新增开支被抵消。cut rents 是租金本身下降，offset rising rents 是租金仍涨，负担被部分抵消。",
+      "explanation": "加薪提振信心，故第一空用 buoyed。账单仍然上涨，加薪抵消了一部分压力，第二空用 offset。",
       "rationale": [
         "信心被提振，新增开支被抵消",
         "offer confidence 不符合此处因果",
@@ -495,7 +495,7 @@
       ],
       "answer": 3,
       "translation": "这幅肖像画是出于特定目的专门委托创作的。",
-      "explanation": "强调特意安排。specifically 强调明确或具体。部分语境可以重叠，原题 specially called 是自然搭配。",
+      "explanation": "肖像是专门委托创作的。specially 修饰 commissioned，说明委托有特定目的，未提到价格或保密。",
       "rationale": [
         "没有偶然之意",
         "不涉及价格",

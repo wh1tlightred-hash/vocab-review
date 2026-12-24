@@ -213,7 +213,7 @@
       ],
       "answer": 0,
       "translation": "非常感谢你的建议。",
-      "explanation": "ever so much 加强感谢语气。obliged to you for ... 表感谢，obliged to do 表义务。",
+      "explanation": "ever so + 形容词表示“非常”。这里 ever so thankful 加强感谢的语气。",
       "rationale": [
         "非常",
         "即便如此",
@@ -301,16 +301,16 @@
       "focus": "keep an eye on 留意",
       "stem": "Keep a close eye ____ the pressure gauge.",
       "options": [
-        "at 用于look",
+        "at",
         "for",
         "in",
         "on"
       ],
       "answer": 3,
       "translation": "密切留意压力表。",
-      "explanation": "去掉 watchful 等修饰语即可看清介词。keep an eye out for 留心寻找，have an eye for 有鉴赏力。",
+      "explanation": "close 修饰 eye。把它去掉就能看出 keep an eye on sth，指持续留意压力表的读数。",
       "rationale": [
-        "at",
+        "look at 可以接观察对象，keep an eye 后用 on",
         "寻找时需加out",
         "不表监测对象",
         "固定搭配"
@@ -327,7 +327,7 @@
       ],
       "answer": 2,
       "translation": "她藏起信，唯恐他发现。",
-      "explanation": "传统考法用 should 加原形，should 不译为应该。lest 也可用原形。根据语境还可见 might 等形式，避免多加否定。",
+      "explanation": "她把信藏起来，唯恐他发现。for fear that 从句中已有 should，后面直接接动词原形 find。",
       "rationale": [
         "过去式不合",
         "多了to",
@@ -346,7 +346,7 @@
       ],
       "answer": 1,
       "translation": "到中午委员会已驳回所有申请，我们只好取消晚上的计划。",
-      "explanation": "前后主语不同，保留前半句逻辑主语。道路先被封。若用 had been blocked，需加 because 等连词。",
+      "explanation": "申请由委员会驳回，且先于取消计划发生。用完成被动 having been rejected，保留独立主语 All applications，主句主语是 we。",
       "rationale": [
         "申请不能主动拒绝",
         "申请被拒",
@@ -365,7 +365,7 @@
       ],
       "answer": 0,
       "translation": "数据支持我们的结论。",
-      "explanation": "支持某人或用证据佐证判断。hold up 耽搁或支撑，step up 加强，bear up 振作。",
+      "explanation": "数据支持结论，用 back up 表示提供证据。hold up 可以指撑住实物或耽搁进度。",
       "rationale": [
         "佐证",
         "耽搁",

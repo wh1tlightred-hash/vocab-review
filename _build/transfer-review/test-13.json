@@ -194,7 +194,7 @@
       ],
       "answer": 2,
       "translation": "画廊展出了获奖照片供游客欣赏。",
-      "explanation": "有意让人看到展品或商品，过去分词可作后置定语。located 说明所在位置，exposed 强调暴露，spread out 铺开。",
+      "explanation": "for visitors to admire 说明获奖照片被公开展出。displayed 在这里是一般过去时谓语，主语是画廊。",
       "rationale": [
         "招致",
         "撤下",
@@ -232,7 +232,7 @@
       ],
       "answer": 0,
       "translation": "我忘了申请，真希望昨天截止前交了表。",
-      "explanation": "现在惋惜过去的事，从句用 had done。do 表强调。与现在相反用过去式，期待改变可用 would。",
+      "explanation": "昨天的截止日期已过，实际忘了申请。wish 后用 had submitted 表达希望当时已经交表的遗憾。",
       "rationale": [
         "对过去的虚拟",
         "原形不合",
@@ -251,7 +251,7 @@
       ],
       "answer": 3,
       "translation": "我后悔昨天说出了她的秘密。",
-      "explanation": "否定词放在动名词前，not going 和 not having gone 均可指过去缺席。regret to inform 是遗憾地通知。一次性事件通常无需完成进行式。",
+      "explanation": "yesterday 和 I should have kept quiet 表明秘密已经说出。regret revealing 表示后悔做过，regret to inform 用于遗憾地告知消息。",
       "rationale": [
         "遗憾地将要说",
         "缺动名词",
@@ -289,7 +289,7 @@
       ],
       "answer": 1,
       "translation": "每年三分之二的设备由同一家供应商检查。",
-      "explanation": "three fourths of 后看所指整体的单复数，再判断语态。换成 the roofs 就用 are covered。百分数也按此判断。",
+      "explanation": "分数后看 of 的宾语。equipment 是不可数名词，且设备接受检查，each year 表示例行安排，故用 is inspected。",
       "rationale": [
         "错用复数",
         "不可数且被检查",
@@ -303,16 +303,16 @@
       "options": [
         "objected to paying",
         "objected to pay",
-        "were objected to paying 混淆be opposed",
+        "were objected to paying",
         "objected paying"
       ],
       "answer": 0,
       "translation": "昨天投票时居民反对缴纳新停车费。",
-      "explanation": "object 是主动动词，to 为介词。be opposed to doing 和 oppose doing 也表反对。不要混成 were objected to doing。",
+      "explanation": "居民主动反对缴费。object to 中 to 是介词，后接 paying。若用被动形式的形容词搭配，应说 were opposed to paying。",
       "rationale": [
         "主动反对且to是介词",
         "误用不定式",
-        "to",
+        "居民是提出反对的人，不能把 object 变为被动",
         "缺介词to"
       ]
     },
@@ -336,22 +336,22 @@
       ]
     },
     {
-      "focus": "recall 与 remember",
+      "focus": "remind sb of sth",
       "stem": "That melody ____ me of my first trip abroad.",
       "options": [
-        "recalls 不接me",
-        "remembers 不接me",
+        "recalls",
+        "remembers",
         "reminds",
         "remarks"
       ],
       "answer": 2,
       "translation": "那段旋律让我想起第一次出国。",
-      "explanation": "两者都能接 where 从句。recall 偏重主动回想，remember 更通用。原题 A、C 均可，不作唯一答案训练。remind sb of sth 表使人想起。",
+      "explanation": "旋律让“我”想起旅行。空后是人 me，再接 of 和回忆的内容，符合 remind sb of sth。主语 That melody 是单数，用 reminds。",
       "rationale": [
-        "of",
-        "of",
-        "使某人想起",
-        "表示评论"
+        "recall a trip 表示回忆旅行，不能套用 recall me of a trip。",
+        "remember a trip 的主语是记得旅行的人。",
+        "remind me of a trip 表示勾起我对旅行的回忆。",
+        "remark on sth 表示评论某事。"
       ]
     },
     {
@@ -365,7 +365,7 @@
       ],
       "answer": 1,
       "translation": "前一天丢了两张地图，我们只好问路。",
-      "explanation": "将军损失兵力后重新评估，两动作主语相同。since 加名词通常指时间。明确表原因可用 because of the loss。对照第24题。",
+      "explanation": "昨天丢地图的是 we，丢失先于问路发生。用完成式 Having lost 表主动和先后，both maps 是 lost 的宾语。",
       "rationale": [
         "我们并非被遗失的对象",
         "主动且先发生",

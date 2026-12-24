@@ -21,6 +21,7 @@ META = [
     ("从句缺项、推测反问与语境搭配", ["nominal-clauses","nonfinite","comparison","inversion"]),
     ("短语辨析、条件倒装与完成被动", ["inversion","subjunctive","nonfinite","comparison"]),
     ("动词搭配、主谓一致与分词的逻辑主语", ["nonfinite","subjunctive","comparison"]),
+    ("词义辨析与固定搭配", ["nonfinite","subjunctive"]),
 ]
 def text(x):
     return isinstance(x, str) and x.strip()
@@ -55,6 +56,10 @@ def main():
             assert all(isinstance(y[k],list) and len(y[k])==4 and all(text(v) for v in y[k]) for k in ("options","rationale")), y
             assert len({str(v).casefold().strip() for v in y["options"]})==4, y
             assert type(y["answer"]) is int and 0 <= y["answer"] <= 3, y
+            if any(re.search(r"[\u3400-\u9fff✓✔✗✘]", opt) for opt in y["options"]):
+                raise ValueError(f"{id}-{j}: remove hints from choices")
+            if re.search(r"原题|第\s*\d+\s*题|按书选", y["explanation"]):
+                raise ValueError(f"{id}-{j}: explain this exercise directly")
             answers.add(y["answer"])
             questions.append(dict(id=f"transfer-{n}-{j:02d}",scope="transfer",topicId=f"transfer-test-{n}",source=f"{name} · 原创巩固",category=name,
                 focus=y["focus"],stem=y["stem"],options=y["options"],answer=y["answer"],

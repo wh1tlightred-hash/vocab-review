@@ -153,7 +153,7 @@
       ],
       "answer": 3,
       "translation": "你的那个主意很管用。",
-      "explanation": "that report of Allen’s 既指明是哪一份，又说明所属。 a friend of mine 也成立。单凭已被接受发表无法严格排除 a，教材取特指读法。",
+      "explanation": "of 后需要能独立表示所属的代词。yours 相当于 your ideas 中所指的那些想法，that idea of yours 就是“你出的那个主意”。",
       "rationale": [
         "人称代词不表示所属",
         "后面还需名词",
@@ -210,7 +210,7 @@
       ],
       "answer": 1,
       "translation": "我是在我们相识的那所学校找到它的。",
-      "explanation": "表示在我们工作过的工厂，用 where 修饰 factory。 若强调工作地点，It was in the factory that we worked 也成立，需看问句问的是哪件事。",
+      "explanation": "先去掉 It was … that … 的强调框架，剩下 I found it at the school ____ we met。we met 不缺宾语，where 相当于 at which，说明相识地点。",
       "rationale": [
         "已有先行词不用 what",
         "表示相识的地点",
@@ -267,7 +267,7 @@
       ],
       "answer": 2,
       "translation": "他老是打断我！",
-      "explanation": "be constantly doing 可表达对反复行为的态度。 抱怨来自语境。She is always helping others 也能表达赞赏。",
+      "explanation": "is 和空格构成进行时。always 加上 interrupting me 和感叹号，传达“老打断我”的不满。",
       "rationale": [
         "is 后不能直接接原形",
         "不能叠加两个限定动词",
@@ -305,7 +305,7 @@
       ],
       "answer": 0,
       "translation": "并非每个夸你的人都是朋友。",
-      "explanation": "旧式谚语中 that 从句限定人群，可转述为即使有人说好话，也未必是朋友。 all ... not 在此为部分否定。按题意可读出条件意味，语法形式仍是定语从句。",
+      "explanation": "everyone 指人，空格在定语从句里作 praises 的主语，选 who。Not everyone 表示并非每个夸你的人都是朋友。",
       "rationale": [
         "关系词作 praises 的主语",
         "what 不接已有先行词",
@@ -324,7 +324,7 @@
       ],
       "answer": 3,
       "translation": "这个想法值得一试。",
-      "explanation": "be worth doing 与 be worthy of being done 都可表值得做。 worth 后也可接名词，如 worth the effort。worthy of grief 偏指值得哀悼，不能仅凭 grief 排除 worth。",
+      "explanation": "想法是被检验的对象。be worth doing 用主动形式表达被动含义，故填 testing。",
       "rationale": [
         "worth 不直接接不定式",
         "应换为 worthy of",

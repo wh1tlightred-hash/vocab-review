@@ -1,0 +1,431 @@
+{
+  "name": "Model Test 4 · 136–137 页",
+  "notes": [
+    {
+      "title": "at the mercy of",
+      "rule": "没有避险手段意味着局面不受自己控制。at the mercy of 指任由外力摆布。",
+      "example": "With no shelter, the hikers were at the mercy of the storm.",
+      "trap": "risk · 冒着某种风险。request · 应某人要求。expense · 以牺牲某物为代价"
+    },
+    {
+      "title": "follow suit",
+      "rule": "cut theirs too 表明其他银行效仿了第一家。follow suit 表示照着做，suit 前不用冠词。",
+      "example": "One bank cut its fees. Its rivals soon followed suit and cut theirs too.",
+      "trap": "course · 沿着路线用 follow a course。step · 步调一致用 keep in step。example · 效仿某人用 follow their example"
+    },
+    {
+      "title": "versatility",
+      "rule": "三个并列用途跨越不同领域，体现 versatility。versatile 既可形容材料用途广，也可形容人多才多艺。",
+      "example": "Used for bridges, clothing and paper, bamboo is prized for its versatility.",
+      "trap": "scarcity · 稀缺性，未提供应。longevity · 寿命，未提年限。rigidity · 刚性，无法概括三种用途"
+    },
+    {
+      "title": "family heirloom",
+      "rule": "brooch 是一件具体物品，且代代相传，称作 a family heirloom。",
+      "example": "Passed from mother to daughter for six generations, this brooch is a family heirloom.",
+      "trap": "estate · 财产总称或庄园。heritage · 家族文化和传统。legacy · 前人留下的影响或遗赠"
+    },
+    {
+      "title": "dispel doubts",
+      "rule": "宾语 doubts 是要消除的疑虑。dispel 也常接 fears 或 rumours。",
+      "example": "An independent audit helped dispel doubts about the figures.",
+      "trap": "expel · 驱逐成员。repel · 击退攻击。propel · 推动事物前进"
+    },
+    {
+      "title": "a wide array of",
+      "rule": "from … to … 列出相距很远的领域，a wide array of 表示种类繁多。",
+      "example": "The centre offers a wide array of courses, from pottery to robotics.",
+      "trap": "account · 叙述用 an account of。agreement · 协议或一致。arrangement · 排列或安排"
+    },
+    {
+      "title": "in the midst of",
+      "rule": "still 和 half the scenes left 说明排练尚未结束。in the midst of 表示正在经历。",
+      "example": "We were still in the midst of rehearsals, with half the scenes left to practise.",
+      "trap": "wake · 紧随某事之后。aftermath · 事后的余波。event · 若发生某事"
+    },
+    {
+      "title": "in the wake of",
+      "rule": "六月结束，七月才开设，先后次序明确。in its wake 相当于 in the wake of the strike。",
+      "example": "The strike ended in June. In its wake, the union opened a new legal clinic in July.",
+      "trap": "course · 在过程中通常用 in the course of。midst · 事件仍在进行。height · 高峰时常用 at its height"
+    },
+    {
+      "title": "in one’s mind’s eye",
+      "rule": "eyes shut 排除了实际观察。picture 在这里作动词，指在脑中想象画面，搭配 in my mind’s eye。",
+      "example": "With my eyes shut, I could picture the old kitchen in my mind’s eye.",
+      "trap": "sight · 视力或可见范围。view · 观点或景色。vision · 愿景或视觉"
+    },
+    {
+      "title": "remote corners",
+      "rule": "days from the nearest road 衡量地理距离，remote 强调远离交通或人口中心。",
+      "example": "The team reached the most remote corners of the region, days from the nearest road.",
+      "trap": "solitary · 强调单独存在。separated · 强调彼此分开。alone · 通常不放在名词前作定语"
+    },
+    {
+      "title": "distinctly",
+      "rule": "so clear 给出听觉线索。hear distinctly 指听得分明，distinctive 则强调容易辨认的特色。",
+      "example": "The recording was so clear that I could hear each syllable distinctly.",
+      "trap": "differently · 以不同方式。differentially · 有差别地。distinctively · 以有特色的方式"
+    },
+    {
+      "title": "concern about",
+      "rule": "voice concern about 表示对某问题表达担忧。concern 表担忧时可以不加冠词。",
+      "example": "Parents voiced concern about the impact of screen time on sleep.",
+      "trap": "reason · 原因常用 a reason for。attention · 关注常用 pay attention to。objection · 反对常用 an objection to"
+    },
+    {
+      "title": "harness the power of",
+      "rule": "generate electricity 说明目的是把自然力量转化为可用能源。harness 常接 energy 或 the power of。",
+      "example": "Engineers built turbines to harness the power of the tides and generate electricity.",
+      "trap": "dispel · 消除疑虑等。expel · 排出或驱逐。suppress · 压制或抑制"
+    },
+    {
+      "title": "hard up",
+      "rule": "borrow the bus fare 表明缺钱，be hard up 指经济拮据。",
+      "example": "I was so hard up that I had to borrow the bus fare.",
+      "trap": "out · 不构成表达缺钱的习语。off · 境况不好可用 badly off。away · 表示离开或远离"
+    },
+    {
+      "title": "hand in one’s resignation",
+      "rule": "resignation 是正式递交给上级的辞呈，hand in 表示提交。",
+      "example": "After accepting a new job, Nina handed in her resignation to her manager.",
+      "trap": "down · 传给下一代或宣布判决。back · 归还原物。out · 分发给多人"
+    },
+    {
+      "title": "call for reflection",
+      "rule": "examine our own assumptions 强调审视自己的思路。a call for reflection 表示呼吁反思。",
+      "example": "The tutor asked us to examine our own assumptions before acting. This was a call for reflection.",
+      "trap": "compliance · 遵从要求。haste · 急忙行动。imitation · 仿效他人"
+    },
+    {
+      "title": "impel / compel",
+      "rule": "impel 突出推动行动的动机，compel 常强调压力使人别无选择。",
+      "example": "Curiosity impelled Jo to ask. The court compelled him to reply.",
+      "trap": "两者都能接 sb to do，语义会重叠，不能单凭宾语机械排除。"
+    },
+    {
+      "title": "wander / graze / browse / surf",
+      "rule": "wander 指漫无目的地走，也能说思绪游移。",
+      "example": "My mind wandered during the lecture.",
+      "trap": "graze 吃草，browse 随意翻阅或啃嫩叶，surf 冲浪或上网。"
+    },
+    {
+      "title": "distinct / distinctive / distinguished",
+      "rule": "distinct 是清晰或不同，distinctive 是有辨识度，distinguished 表示卓越。",
+      "example": "The distinguished pianist has a distinctive style.",
+      "trap": "be distinct from 表示与另一事物有明显区别。"
+    },
+    {
+      "title": "alleviate / arouse hostility",
+      "rule": "alleviate 强调缓解痛苦或负面情绪，hostility 指敌意。",
+      "example": "A sincere apology helped alleviate the hostility between them.",
+      "trap": "arouse hostility 表示激起敌意，方向相反。"
+    }
+  ],
+  "questions": [
+    {
+      "focus": "at the mercy of",
+      "stem": "With no shelter, the hikers were at the ____ of the storm.",
+      "options": [
+        "risk",
+        "request",
+        "mercy",
+        "expense"
+      ],
+      "answer": 2,
+      "translation": "没有遮蔽处，徒步者只能任凭暴风雨摆布。",
+      "explanation": "没有避险手段意味着局面不受自己控制。at the mercy of 指任由外力摆布。",
+      "rationale": [
+        "冒着某种风险",
+        "应某人要求",
+        "任由某种力量摆布",
+        "以牺牲某物为代价"
+      ]
+    },
+    {
+      "focus": "follow suit",
+      "stem": "One bank cut its fees. Its rivals soon followed ____ and cut theirs too.",
+      "options": [
+        "suit",
+        "course",
+        "step",
+        "example"
+      ],
+      "answer": 0,
+      "translation": "一家银行降低手续费，竞争对手很快也照做了。",
+      "explanation": "cut theirs too 表明其他银行效仿了第一家。follow suit 表示照着做，suit 前不用冠词。",
+      "rationale": [
+        "照着做",
+        "沿着路线用 follow a course",
+        "步调一致用 keep in step",
+        "效仿某人用 follow their example"
+      ]
+    },
+    {
+      "focus": "versatility",
+      "stem": "Used for bridges, clothing and paper, bamboo is prized for its ____.",
+      "options": [
+        "scarcity",
+        "longevity",
+        "rigidity",
+        "versatility"
+      ],
+      "answer": 3,
+      "translation": "竹子能造桥、制衣和造纸，因用途广泛而受重视。",
+      "explanation": "三个并列用途跨越不同领域，体现 versatility。versatile 既可形容材料用途广，也可形容人多才多艺。",
+      "rationale": [
+        "稀缺性，未提供应",
+        "寿命，未提年限",
+        "刚性，无法概括三种用途",
+        "多用途的特性"
+      ]
+    },
+    {
+      "focus": "family heirloom",
+      "stem": "Passed from mother to daughter for six generations, this brooch is a family ____.",
+      "options": [
+        "estate",
+        "heirloom",
+        "heritage",
+        "legacy"
+      ],
+      "answer": 1,
+      "translation": "这枚胸针母女相传六代，是件传家宝。",
+      "explanation": "brooch 是一件具体物品，且代代相传，称作 a family heirloom。",
+      "rationale": [
+        "财产总称或庄园",
+        "世代相传的物件",
+        "家族文化和传统",
+        "前人留下的影响或遗赠"
+      ]
+    },
+    {
+      "focus": "dispel doubts",
+      "stem": "An independent audit helped ____ doubts about the figures.",
+      "options": [
+        "expel",
+        "repel",
+        "dispel",
+        "propel"
+      ],
+      "answer": 2,
+      "translation": "独立审计帮助消除了人们对数据的疑虑。",
+      "explanation": "宾语 doubts 是要消除的疑虑。dispel 也常接 fears 或 rumours。",
+      "rationale": [
+        "驱逐成员",
+        "击退攻击",
+        "消除疑虑",
+        "推动事物前进"
+      ]
+    },
+    {
+      "focus": "a wide array of",
+      "stem": "The centre offers a wide ____ of courses, from pottery to robotics.",
+      "options": [
+        "account",
+        "array",
+        "agreement",
+        "arrangement"
+      ],
+      "answer": 1,
+      "translation": "中心开设的课程种类繁多，从陶艺到机器人技术都有。",
+      "explanation": "from … to … 列出相距很远的领域，a wide array of 表示种类繁多。",
+      "rationale": [
+        "叙述用 an account of",
+        "一系列不同的课程",
+        "协议或一致",
+        "排列或安排"
+      ]
+    },
+    {
+      "focus": "in the midst of",
+      "stem": "We were still in the ____ of rehearsals, with half the scenes left to practise.",
+      "options": [
+        "midst",
+        "wake",
+        "aftermath",
+        "event"
+      ],
+      "answer": 0,
+      "translation": "我们仍在排练，还有一半的场景没练。",
+      "explanation": "still 和 half the scenes left 说明排练尚未结束。in the midst of 表示正在经历。",
+      "rationale": [
+        "处在过程中",
+        "紧随某事之后",
+        "事后的余波",
+        "若发生某事"
+      ]
+    },
+    {
+      "focus": "in the wake of",
+      "stem": "The strike ended in June. In its ____, the union opened a new legal clinic in July.",
+      "options": [
+        "course",
+        "midst",
+        "height",
+        "wake"
+      ],
+      "answer": 3,
+      "translation": "罢工六月结束。随后工会在七月开设了新的法律咨询处。",
+      "explanation": "六月结束，七月才开设，先后次序明确。in its wake 相当于 in the wake of the strike。",
+      "rationale": [
+        "在过程中通常用 in the course of",
+        "事件仍在进行",
+        "高峰时常用 at its height",
+        "紧随事件而来"
+      ]
+    },
+    {
+      "focus": "in one’s mind’s eye",
+      "stem": "With my eyes shut, I could picture the old kitchen in my mind’s ____.",
+      "options": [
+        "sight",
+        "eye",
+        "view",
+        "vision"
+      ],
+      "answer": 1,
+      "translation": "闭上眼，我仍能在脑海里看到旧厨房。",
+      "explanation": "eyes shut 排除了实际观察。picture 在这里作动词，指在脑中想象画面，搭配 in my mind’s eye。",
+      "rationale": [
+        "视力或可见范围",
+        "固定习语中的心眼",
+        "观点或景色",
+        "愿景或视觉"
+      ]
+    },
+    {
+      "focus": "remote corners",
+      "stem": "The team reached the most ____ corners of the region, days from the nearest road.",
+      "options": [
+        "solitary",
+        "separated",
+        "remote",
+        "alone"
+      ],
+      "answer": 2,
+      "translation": "团队抵达了距离最近的公路也要走好几天的偏远地区。",
+      "explanation": "days from the nearest road 衡量地理距离，remote 强调远离交通或人口中心。",
+      "rationale": [
+        "强调单独存在",
+        "强调彼此分开",
+        "强调地处偏远",
+        "通常不放在名词前作定语"
+      ]
+    },
+    {
+      "focus": "distinctly",
+      "stem": "The recording was so clear that I could hear each syllable ____.",
+      "options": [
+        "distinctly",
+        "differently",
+        "differentially",
+        "distinctively"
+      ],
+      "answer": 0,
+      "translation": "录音十分清晰，每个音节我都能听清。",
+      "explanation": "so clear 给出听觉线索。hear distinctly 指听得分明，distinctive 则强调容易辨认的特色。",
+      "rationale": [
+        "清晰地",
+        "以不同方式",
+        "有差别地",
+        "以有特色的方式"
+      ]
+    },
+    {
+      "focus": "concern about",
+      "stem": "Parents voiced ____ about the impact of screen time on sleep.",
+      "options": [
+        "reason",
+        "attention",
+        "objection",
+        "concern"
+      ],
+      "answer": 3,
+      "translation": "家长表达了对屏幕使用时间影响睡眠的担忧。",
+      "explanation": "voice concern about 表示对某问题表达担忧。concern 表担忧时可以不加冠词。",
+      "rationale": [
+        "原因常用 a reason for",
+        "关注常用 pay attention to",
+        "反对常用 an objection to",
+        "表达担忧"
+      ]
+    },
+    {
+      "focus": "harness the power of",
+      "stem": "Engineers built turbines to ____ the power of the tides and generate electricity.",
+      "options": [
+        "dispel",
+        "harness",
+        "expel",
+        "suppress"
+      ],
+      "answer": 1,
+      "translation": "工程师建造涡轮机，利用潮汐能发电。",
+      "explanation": "generate electricity 说明目的是把自然力量转化为可用能源。harness 常接 energy 或 the power of。",
+      "rationale": [
+        "消除疑虑等",
+        "开发并利用",
+        "排出或驱逐",
+        "压制或抑制"
+      ]
+    },
+    {
+      "focus": "hard up",
+      "stem": "I was so hard ____ that I had to borrow the bus fare.",
+      "options": [
+        "out",
+        "off",
+        "up",
+        "away"
+      ],
+      "answer": 2,
+      "translation": "我拮据到连公交车费也得借。",
+      "explanation": "borrow the bus fare 表明缺钱，be hard up 指经济拮据。",
+      "rationale": [
+        "不构成表达缺钱的习语",
+        "境况不好可用 badly off",
+        "手头紧",
+        "表示离开或远离"
+      ]
+    },
+    {
+      "focus": "hand in one’s resignation",
+      "stem": "After accepting a new job, Nina handed ____ her resignation to her manager.",
+      "options": [
+        "in",
+        "down",
+        "back",
+        "out"
+      ],
+      "answer": 0,
+      "translation": "接受新工作后，妮娜向经理递交了辞呈。",
+      "explanation": "resignation 是正式递交给上级的辞呈，hand in 表示提交。",
+      "rationale": [
+        "正式上交",
+        "传给下一代或宣布判决",
+        "归还原物",
+        "分发给多人"
+      ]
+    },
+    {
+      "focus": "call for reflection",
+      "stem": "The tutor asked us to examine our own assumptions before acting. This was a call for ____.",
+      "options": [
+        "compliance",
+        "haste",
+        "imitation",
+        "reflection"
+      ],
+      "answer": 3,
+      "translation": "导师让我们行动前先审视自己的假设，意在促使我们反思。",
+      "explanation": "examine our own assumptions 强调审视自己的思路。a call for reflection 表示呼吁反思。",
+      "rationale": [
+        "遵从要求",
+        "急忙行动",
+        "仿效他人",
+        "重新审视自己的想法"
+      ]
+    }
+  ]
+}

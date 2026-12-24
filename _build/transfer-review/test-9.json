@@ -168,7 +168,7 @@
       ],
       "answer": 3,
       "translation": "一张图帮我把要点给全班讲明白了。",
-      "explanation": "get a point across to sb 强调听者理解。get a message over 也能表示传达。两者同时出现时，不能仅凭 over 判错。",
+      "explanation": "图示帮助全班理解要点。get the main point across to the class 表示把要点讲清楚，to 引出听众。",
       "rationale": [
         "get down 常指记下",
         "相处用 get along with",
@@ -225,11 +225,11 @@
       ],
       "answer": 2,
       "translation": "双胞胎走进实验室，各自戴着胸牌。",
-      "explanation": "each 可独立作 carrying 或 wearing 的逻辑主语。every 后须接单数名词。each of the twins 则可以独立作主语。",
+      "explanation": "双胞胎各戴一枚胸牌。each 能独立指两人中的每一位，作 wearing 的逻辑主语。",
       "rationale": [
         "应为 every one of",
         "every 不能单独指人",
-        "each 可独立作 carrying 或 wearing 的逻辑主语。",
+        "each 单独指两人中的每一位",
         "of 后缺宾语"
       ]
     }
