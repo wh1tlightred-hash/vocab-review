@@ -137,8 +137,8 @@ window.TEM4_TRANSFER.sets.push({
     {
       "title": "第22题 · arrive",
       "rule": "prefer that sb (should) do，省略 should 后用原形。",
-      "trap": "arrives — 第三人称单数属于陈述式。 arrived — 过去式不符合指定的原形虚拟语气。 arriving — 分词不能单独充当从句谓语。",
-      "example": "Use the mandative subjunctive. The director preferred that every actor arrive early. 用要求性虚拟语气。导演希望每位演员早点到。"
+      "trap": "arrives — 第三人称单数属于陈述式。 to arrive — that 从句需要谓语，不能单用不定式。 arriving — 分词不能单独充当从句谓语。",
+      "example": "The director preferred that every actor arrive early. 导演希望每位演员早点到。"
     },
     {
       "title": "第23题 · should be replaced",
@@ -702,11 +702,11 @@ window.TEM4_TRANSFER.questions.push(...[
     "source": "Test 16 · 97–99 页 · 原创巩固",
     "category": "Test 16 · 97–99 页",
     "focus": "语境选择",
-    "stem": "Use the mandative subjunctive. The director preferred that every actor ____ early.",
-    "translation": "用要求性虚拟语气。导演希望每位演员早点到。",
+    "stem": "The director preferred that every actor ____ early.",
+    "translation": "导演希望每位演员早点到。",
     "options": [
       "arrives",
-      "arrived",
+      "to arrive",
       "arriving",
       "arrive"
     ],
@@ -714,7 +714,7 @@ window.TEM4_TRANSFER.questions.push(...[
     "explanation": "prefer that sb (should) do，省略 should 后用原形。",
     "explanations": [
       "第三人称单数属于陈述式。",
-      "过去式不符合指定的原形虚拟语气。",
+      "that 从句需要谓语，不能单用不定式。",
       "分词不能单独充当从句谓语。",
       "prefer that sb (should) do，省略 should 后用原形。"
     ]
